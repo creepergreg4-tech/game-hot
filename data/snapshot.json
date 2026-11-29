@@ -103062,6 +103062,77 @@
     ],
     "digests": [
       {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T01:06:24.419Z",
+        "generatedAt": "2026-11-29T01:06:24.419Z",
+        "windowStart": "2026-11-28T01:00:00Z",
+        "windowEnd": "2026-11-29T01:00:00Z",
+        "dataCutoff": "2026-11-29T00:31:59.601Z",
+        "mode": "中文核查版 ， 尚无核实新动态，附历史参考与榜单 ， 快照截止台北08:31",
+        "entries": [],
+        "briefs": [
+          {
+            "id": "2026-11-29-0",
+            "title": "历史研究，跨应用奖励用不同日期的课程完成次数推动回访",
+            "summary": "Pokémon GO、Duolingo｜Pokémon GO 官方公告，11月17日｜原文11月17日，本期列为历史参考。官方11月17日公告，用户在 Duolingo 不同日期完成至少七次课程后，可取得 Pokémon GO 限时调查兑换码。任务加入、课程完成、游戏内调查各有截止时间。研究首次小奖励到跨应用兑换的等待时长、进度说明和失败反馈，区分完成学习与获得最终游戏奖励。领取未实测。",
+            "url": "https://pokemongo.com/news/duolingo-2026",
+            "publishedAt": null,
+            "discoveredAt": "2026-11-29T01:06:24.419Z",
+            "firstAt": "2026-11-29T01:06:24.419Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "历史研究，跨应用奖励用不同日期的课程完成次数推动回访",
+                "url": "https://pokemongo.com/news/duolingo-2026",
+                "source": "Pokémon GO 官方公告，11月17日",
+                "origin": "official",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-11-29-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、シノビNEXUS ―閃乱カグラ― (シノネク)、ホロライブ麻雀 -ホロじゃん-、王者舰队、三国：冰河时代",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-11-29.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-11-29T01:06:24.419Z",
+            "firstAt": "2026-11-29T01:06:24.419Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-11-29.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-11-29T01:06:24.419Z",
+                "evidenceType": "榜单与待实测问题"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
         "date": "2026-11-28",
         "publishedAt": "2026-11-28T01:04:13.275Z",
         "generatedAt": "2026-11-28T01:04:13.275Z",
