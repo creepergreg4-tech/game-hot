@@ -102843,6 +102843,77 @@
     ],
     "digests": [
       {
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-30T01:02:08.620Z",
+        "generatedAt": "2026-11-30T01:02:08.620Z",
+        "windowStart": "2026-11-29T01:00:00Z",
+        "windowEnd": "2026-11-30T01:00:00Z",
+        "dataCutoff": "2026-11-30T00:03:33.416Z",
+        "mode": "中文核查版 ， 尚无核实新动态，附历史参考与榜单 ， 快照截止台北08:03",
+        "entries": [],
+        "briefs": [
+          {
+            "id": "2026-11-30-0",
+            "title": "历史研究，YouTube 即点即玩目录可用于寻找轻度玩法",
+            "summary": "Playables Radar｜Playables Radar 独立项目原文，11月26日｜已读原文日期11月26日，本期列为历史参考。独立项目11月26日页面记录了 Dream Cakes Baking Games、My House Makeover: ASMR Clean 等增长样本。页面说明游玩计数经过舍入。本期只作为选品线索，需到原游戏平台复核玩法、可访问地区及实际广告触点。该页面日期与搜索摘要不一致，按已读原文日期列为历史参考。",
+            "url": "https://playablesradar.com/zh/blog/weekly-2026-11-29",
+            "publishedAt": null,
+            "discoveredAt": "2026-11-30T01:02:08.620Z",
+            "firstAt": "2026-11-30T01:02:08.620Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "历史研究，YouTube 即点即玩目录可用于寻找轻度玩法",
+                "url": "https://playablesradar.com/zh/blog/weekly-2026-11-29",
+                "source": "Playables Radar 独立项目原文，11月26日",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-11-30-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、Tidy Room!、Bus Fever Party!、我是大东家、三国：冰河时代",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-11-30.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-11-30T01:02:08.620Z",
+            "firstAt": "2026-11-30T01:02:08.620Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-11-30.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-11-30T01:02:08.620Z",
+                "evidenceType": "榜单与待实测问题"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
         "date": "2026-11-29",
         "publishedAt": "2026-11-29T01:06:24.419Z",
         "generatedAt": "2026-11-29T01:06:24.419Z",
