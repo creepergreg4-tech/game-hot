@@ -103127,765 +103127,101 @@
     "digests": [
       {
         "date": "2026-12-01",
-        "publishedAt": "2026-12-01T01:00:00.000Z",
-        "generatedAt": "2026-12-01T01:02:01.492Z",
-        "windowStart": "2026-11-30T01:00:00.000Z",
-        "windowEnd": "2026-12-01T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "publishedAt": "2026-12-01T01:03:54.446Z",
+        "generatedAt": "2026-12-01T01:03:54.446Z",
+        "windowStart": "2026-11-30T01:00:00Z",
+        "windowEnd": "2026-12-01T01:00:00Z",
+        "dataCutoff": "2026-12-01T01:01:52.617Z",
+        "mode": "中文核查版 ， 2条核实动态 ， 快照截止台北09:01",
         "entries": [
           {
-            "id": "b1c1d8cb38962687882a",
-            "title": "Voodoo Lab Launches Amp Selector ABY and Pro - Wisevoter",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRG9zbFpXRG0weWluODNpNlowdDFUNEdKOXkxSy1tY29OTjBWTUMwZW00cVdGT0ZXb19UbHkwN29WbV9KaVcyRV9IOWoxNi1jYW5aUlV4NE9DUVkxc1RONVNENkJ6cGl4X3NzOFFYeGo3MEszLWlvVHM3YzEzMnZRZ0E3SUZVZzg?oc=5",
-            "summary": "Voodoo Lab Launches Amp Selector ABY and Pro Wisevoter",
-            "actorIds": [
-              "voodoo"
-            ],
+            "id": "2026-12-01-0",
+            "title": "Gravity 公布《Ragnarok Monster Marble》，尝试策略游戏内 AI 助手",
+            "summary": "Gravity、Rosewood Studio｜Gravity 官方发行稿／PR Newswire｜原文11月30日（来源当地日期）。11月30日官方发行稿介绍休闲棋盘策略、角色收集与成长。现阶段 AI 提供游戏信息和规则指引；账号连接、战绩分析、牌组调整和经用户批准的动作执行计划逐步推出。研究教学助手是否帮助玩家理解决策与失败原因，功能尚需可玩版本验证。",
+            "url": "https://www.prnewswire.com/apac/news-releases/gravity-begins-development-of-new-ai-powered-ragnarok-ip-game-through-developer-rosewood-studio-302951060.html",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-01T01:03:54.446Z",
+            "firstAt": "2026-12-01T01:03:54.446Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "手游",
-              "休闲"
+              "研究观察"
             ],
-            "publishedAt": "2026-11-30T09:18:36.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T09:18:36.000Z",
-            "heat": 0.635,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 57,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Voodoo Lab Launches Amp Selector ABY and Pro - Wisevoter",
-                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRG9zbFpXRG0weWluODNpNlowdDFUNEdKOXkxSy1tY29OTjBWTUMwZW00cVdGT0ZXb19UbHkwN29WbV9KaVcyRV9IOWoxNi1jYW5aUlV4NE9DUVkxc1RONVNENkJ6cGl4X3NzOFFYeGo3MEszLWlvVHM3YzEzMnZRZ0E3SUZVZzg?oc=5",
-                "source": "Wisevoter",
-                "publisherUrl": "https://wisevoter.com/",
-                "publishedAt": "2026-11-30T09:18:36.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "53e0b2013c94ccf6dec2",
-            "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-            "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
-            "summary": "Hello, PlayStation players! Today, we’re thrilled to share a first look at Jiangnan, the largest expansion for Where Winds Meet since launch. Opening its gates on December 25 with its first gateway, Hangzhou, Jiangnan invites you into an “E",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T15:00:58.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T15:00:58.000Z",
-            "heat": 0.749,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
             "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "编辑核对",
+            "verification": "原文核对",
             "evidence": [
               {
-                "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-                "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-11-30T15:00:58.000Z",
+                "title": "Gravity 公布《Ragnarok Monster Marble》，尝试策略游戏内 AI 助手",
+                "url": "https://www.prnewswire.com/apac/news-releases/gravity-begins-development-of-new-ai-powered-ragnarok-ip-game-through-developer-rosewood-studio-302951060.html",
+                "source": "Gravity 官方发行稿／PR Newswire",
                 "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
+                "publishedAt": null,
+                "evidenceType": "原文核对"
               }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
+            ]
           },
           {
-            "id": "e1284889018433d5f37d",
-            "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-            "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-            "summary": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week. Read more",
-            "actorIds": [
-              "adjoe",
-              "xbox"
-            ],
+            "id": "2026-12-01-1",
+            "title": "《シノビNEXUS》延期后仍待商店审核，新开服时间待公布",
+            "summary": "HONEY∞PARADE GAMES｜4Gamer 原创报道并引用官方进展｜原文11月30日（来源当地日期）。4Gamer 11月30日11:22报道官方当日上午的后续说明，原定29日开服因审核未完成而延期，补偿内容也待明确。此前免费榜名次反映商店表现，可玩状态需另查。研究预下载、等待页、通知和补偿资格如何维持信任，现阶段不将抽卡与奖励机制视为已完成实测。",
+            "url": "https://www.4gamer.net/games/954/G095477/20261130005/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-01T01:03:54.446Z",
+            "firstAt": "2026-12-01T01:03:54.446Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "IAA",
-              "买量",
-              "网赚",
-              "PC主机"
+              "研究观察"
             ],
-            "publishedAt": "2026-11-30T18:35:30.000Z",
-            "discoveredAt": "2026-11-30T21:19:48.230Z",
-            "firstAt": "2026-11-30T18:35:30.000Z",
-            "heat": 0.83,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "编辑核对",
+            "verification": "原文核对",
             "evidence": [
               {
-                "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-                "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-                "source": "GamesIndustry.biz",
-                "publishedAt": "2026-11-30T18:35:30.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "title": "《シノビNEXUS》延期后仍待商店审核，新开服时间待公布",
+                "url": "https://www.4gamer.net/games/954/G095477/20261130005/",
+                "source": "4Gamer 原创报道并引用官方进展",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "8f400cd4670c5016d37c",
-            "title": "Bethesda boss insists \"Nobody's forcing anybody to build anything they don't want to build\" following mass layoffs and reported Avowed 2 shelving",
-            "url": "https://www.eurogamer.net/bethesda-president-nobodys-forcing-anybody-obsidian-avowed-fallout",
-            "summary": "Following mass layoffs and significant restructuring across Xbox studios - which saw Obsidian Entertainment become part of Bethesda amid reports its Avowed sequel had been shelved in favour of a new Fallout game - Jill Braff, president of B",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T18:24:50.000Z",
-            "discoveredAt": "2026-11-30T21:19:48.646Z",
-            "firstAt": "2026-11-30T18:24:50.000Z",
-            "heat": 0.826,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Bethesda boss insists \"Nobody's forcing anybody to build anything they don't want to build\" following mass layoffs and reported Avowed 2 shelving",
-                "url": "https://www.eurogamer.net/bethesda-president-nobodys-forcing-anybody-obsidian-avowed-fallout",
-                "source": "Eurogamer",
-                "publishedAt": "2026-11-30T18:24:50.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "f025e1f10dba74c6213e",
-            "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
-            "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
-            "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November. Just nine days later, one dedicated Xbox player has managed to unlock all 55 in-game achievements, also becoming the first person to earn GTA 6's",
-            "actorIds": [
-              "playstation",
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T13:55:00.000Z",
-            "discoveredAt": "2026-11-30T21:19:48.646Z",
-            "firstAt": "2026-11-30T13:55:00.000Z",
-            "heat": 0.725,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
-                "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
-                "source": "Eurogamer",
-                "publishedAt": "2026-11-30T13:55:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "26a53cd115de84f1d838",
-            "title": "Liftoff Announces Launch of Secondary Offering of Common Stock and Concurrent Share Repurchase - FinancialContent",
-            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOczM1bTFKQzRkdW9mdy1vLUJMa0pHZU9odGR2LXFOYmVNZEs3WVY3XzVmdi1oYTNvWGZUWldtcUR6a19iTV9VOHUyeWVndmlPQTlHOFlhNjZCeERmaHRqT1V5ak9aRWJMamx0WldkQjhFRGtrYlRTSVpJMVZCajhyZ2ZadC1wV2lhMW5ydldvSWtBWHAtRU1TbVBPUU1NdjZfc1ZhV0l5VEtqMDA2Y2Y0dVpRUllJam9mQm1Pc3hjSXdzejFxUFdQUVpEcDVFOE9CRDI4ekJ0OUtvSFQzNk81Yng4SEh0dU10QUt0eVU5RmhXRVk?oc=5",
-            "summary": "Liftoff Announces Launch of Secondary Offering of Common Stock and Concurrent Share Repurchase FinancialContent",
-            "actorIds": [
-              "liftoff"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-11-30T12:54:00.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T12:54:00.000Z",
-            "heat": 0.704,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Liftoff Announces Launch of Secondary Offering of Common Stock and Concurrent Share Repurchase - FinancialContent",
-                "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOczM1bTFKQzRkdW9mdy1vLUJMa0pHZU9odGR2LXFOYmVNZEs3WVY3XzVmdi1oYTNvWGZUWldtcUR6a19iTV9VOHUyeWVndmlPQTlHOFlhNjZCeERmaHRqT1V5ak9aRWJMamx0WldkQjhFRGtrYlRTSVpJMVZCajhyZ2ZadC1wV2lhMW5ydldvSWtBWHAtRU1TbVBPUU1NdjZfc1ZhV0l5VEtqMDA2Y2Y0dVpRUllJam9mQm1Pc3hjSXdzejFxUFdQUVpEcDVFOE9CRDI4ekJ0OUtvSFQzNk81Yng4SEh0dU10QUt0eVU5RmhXRVk?oc=5",
-                "source": "FinancialContent",
-                "publisherUrl": "https://markets.financialcontent.com/",
-                "publishedAt": "2026-11-30T12:54:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "dc5804a909b09d162acb",
-            "title": "Google Play’s new policy raises home invasion risks, warns Bitcoin developer - TheStreet",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWlvZ0RpdkZiV2hEVlVrdXVOU1hNUlIwVi0zdV9oVlRwU2hWY3NxVzFDV0xjbjE3TnZ3S01WQ25GeWNoYkNBb0t1bzlkaWlXXzFDY2FyNENWd25NcVVKTW4wMEk3TmpUa2pGTlE5LXp2SDBNUm1ucWEyTlhITGFGZ0E2TzRJaS1yY0taQzZmaDQ0ajFzT21WMzk5ODBYVVBnX3k0bUxJYjAxYjFmLUFMaW5MN18zZzVpN2c?oc=5",
-            "summary": "Google Play’s new policy raises home invasion risks, warns Bitcoin developer TheStreet",
-            "actorIds": [
-              "googleplay"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-11-30T12:25:10.000Z",
-            "discoveredAt": "2026-11-29T17:44:42.641Z",
-            "firstAt": "2026-11-30T12:25:10.000Z",
-            "heat": 0.695,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Google Play’s new policy raises home invasion risks, warns Bitcoin developer - TheStreet",
-                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWlvZ0RpdkZiV2hEVlVrdXVOU1hNUlIwVi0zdV9oVlRwU2hWY3NxVzFDV0xjbjE3TnZ3S01WQ25GeWNoYkNBb0t1bzlkaWlXXzFDY2FyNENWd25NcVVKTW4wMEk3TmpUa2pGTlE5LXp2SDBNUm1ucWEyTlhITGFGZ0E2TzRJaS1yY0taQzZmaDQ0ajFzT21WMzk5ODBYVVBnX3k0bUxJYjAxYjFmLUFMaW5MN18zZzVpN2c?oc=5",
-                "source": "TheStreet",
-                "publisherUrl": "https://www.thestreet.com/",
-                "publishedAt": "2026-11-30T12:25:10.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "8712a92095164fb1d681",
-            "title": "Sensor Tower: South Korea's Gaming Market in 2026 | GameDev Reports is powered by Mellow - Substack",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3WDZFZGxvN0wtUTJBT2RVWW5Wd1pMMUNUNDFRTjVfbkF4SGJqbmZzSFFXR18yZWtHTV9hT0xkV2hBVDVRUlpEVXVIVE9IcEMyMnNEeXRRS1JSQi1SWFFFZnVBM3Q1VTdmRm93bk1mQldnREN6Yk5hN05n?oc=5",
-            "summary": "Sensor Tower: South Korea's Gaming Market in 2026 | GameDev Reports is powered by Mellow Substack",
-            "actorIds": [
-              "sensor-tower"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-11-30T08:31:02.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T08:31:02.000Z",
-            "heat": 0.621,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Sensor Tower: South Korea's Gaming Market in 2026 | GameDev Reports is powered by Mellow - Substack",
-                "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3WDZFZGxvN0wtUTJBT2RVWW5Wd1pMMUNUNDFRTjVfbkF4SGJqbmZzSFFXR18yZWtHTV9hT0xkV2hBVDVRUlpEVXVIVE9IcEMyMnNEeXRRS1JSQi1SWFFFZnVBM3Q1VTdmRm93bk1mQldnREN6Yk5hN05n?oc=5",
-                "source": "Substack",
-                "publisherUrl": "https://gamedevreports.substack.com/",
-                "publishedAt": "2026-11-30T08:31:02.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "1443a11fd0d37cf538af",
-            "title": "Shinobi Nexus: Senran Kagura release postponed due to delay in Apple App Store review process - AUTOMATON",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVpMYmNXRGpGNTdqUnZRYjVJVU13NF9VVkRscF9BdzlMWlpUNG9kdk1xMksxWjNPV0FxdjAxVTJPT3ZSaUxRRmZfX0E3R29WTjh5dzFlZDdVOE9uWU1hZW0wZHpydFJpU2xIRjdTeTR4RUpNSjFkaW0zcEdKdC11TDB6SE5VaE1JeEJ5SEd1bG9PRFNDYnMtM2EzVE9DN0s2Nl9jT3pyZDhUOXpVdjN3c3JsaFVOUnNxYUg5emkxZDFMRjBOS2FNag?oc=5",
-            "summary": "Shinobi Nexus: Senran Kagura release postponed due to delay in Apple App Store review process AUTOMATON",
-            "actorIds": [
-              "apple-appstore"
-            ],
-            "tags": [
-              "行业",
-              "手游",
-              "技术工具"
-            ],
-            "publishedAt": "2026-11-30T04:17:23.000Z",
-            "discoveredAt": "2026-12-01T01:02:01.492Z",
-            "firstAt": "2026-11-30T04:17:23.000Z",
-            "heat": 0.549,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Shinobi Nexus: Senran Kagura release postponed due to delay in Apple App Store review process - AUTOMATON",
-                "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVpMYmNXRGpGNTdqUnZRYjVJVU13NF9VVkRscF9BdzlMWlpUNG9kdk1xMksxWjNPV0FxdjAxVTJPT3ZSaUxRRmZfX0E3R29WTjh5dzFlZDdVOE9uWU1hZW0wZHpydFJpU2xIRjdTeTR4RUpNSjFkaW0zcEdKdC11TDB6SE5VaE1JeEJ5SEd1bG9PRFNDYnMtM2EzVE9DN0s2Nl9jT3pyZDhUOXpVdjN3c3JsaFVOUnNxYUg5emkxZDFMRjBOS2FNag?oc=5",
-                "source": "AUTOMATON",
-                "publisherUrl": "https://automaton-media.com/",
-                "publishedAt": "2026-11-30T04:17:23.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "e7b4de1d80a0bd7f9e61",
-            "title": "Find a Place for 17,437 Items in Bunker Tidy Up",
-            "url": "https://news.xbox.com/en-us/2026/11/30/find-a-place-for-17437-items/",
-            "summary": "When I started making Bunker Tidy Up, I kept coming back to a simple question. How satisfying would it be to walk into a bunker full of supplies and leave every shelf in order? The result is a game about finding a place for 17,437 items. Wh",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T23:30:00.000Z",
-            "discoveredAt": "2026-12-01T01:02:01.492Z",
-            "firstAt": "2026-11-30T23:30:00.000Z",
-            "heat": 0.957,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Find a Place for 17,437 Items in Bunker Tidy Up",
-                "url": "https://news.xbox.com/en-us/2026/11/30/find-a-place-for-17437-items/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-11-30T23:30:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "a10b36d8106c02ea1f71",
-            "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
-            "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
-            "summary": "Twenty years ago, Gears of War introduced players to Marcus Fenix and Dominic Santiago on XBOX 360. What nobody could have predicted then was how many friendships would form in multiplayer, or how often “one more match” would quickly turn i",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T17:30:00.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T17:30:00.000Z",
-            "heat": 0.804,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
-                "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-11-30T17:30:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "3803ab8c98f9ade7d478",
-            "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
-            "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-            "summary": "Improvements enabling Steam to deal with the deluge will hopefully be in place in time for the June 2027 event.",
-            "actorIds": [
-              "steam"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T23:20:43.000Z",
-            "discoveredAt": "2026-12-01T01:01:56.437Z",
-            "firstAt": "2026-11-30T23:20:43.000Z",
-            "heat": 0.952,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
-                "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-11-30T23:20:43.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
         "briefs": [
           {
-            "id": "613738a04686a8e1962e",
-            "title": "How Hela: of Mice & Magic Turns Its Open World into a Playground",
-            "url": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/",
-            "summary": "Hela: of Mice & Magic begins with a land falling out of harmony. For centuries, a kind-hearted witch has cared for its forests and creatures, but she is growing ill and can no longer set everything right on her own. Unable to make the journ",
-            "actorIds": [
-              "xbox"
-            ],
+            "id": "2026-12-01-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、シノビNEXUS、Bus Fever Party!、百炼英雄、疯狂水世界",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-01.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-01T01:03:54.446Z",
+            "firstAt": "2026-12-01T01:03:54.446Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "PC主机"
+              "研究观察"
             ],
-            "publishedAt": "2026-11-30T17:00:00.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T17:00:00.000Z",
-            "heat": 0.793,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 44,
             "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "编辑核对",
+            "verification": "原文核对",
             "evidence": [
               {
-                "title": "How Hela: of Mice & Magic Turns Its Open World into a Playground",
-                "url": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-11-30T17:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-01.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-01T01:03:54.446Z",
+                "evidenceType": "榜单与待实测问题"
               }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "f6ac58700756d5262faf",
-            "title": "PlayStation 5 consoles and games are finally on sale for Cyber Monday — but not for long - New York Post",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZG9ZTEVUQWpsLWpOSV9kemVTdnd6bFJzekdXOWR5U09oWDZuem93T2o1NGQ3RG04ZHViMXRrY2FsejhyX2JJeWhUa0RrazZkYlo2Q1Znc3M0eUU2ckpJdGlxb1p6QVpvcDJCdEx2QzFhMXBp?oc=5",
-            "summary": "PlayStation 5 consoles and games are finally on sale for Cyber Monday — but not for long New York Post",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T21:02:00.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T21:02:00.000Z",
-            "heat": 0.891,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "PlayStation 5 consoles and games are finally on sale for Cyber Monday — but not for long - New York Post",
-                "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZG9ZTEVUQWpsLWpOSV9kemVTdnd6bFJzekdXOWR5U09oWDZuem93T2o1NGQ3RG04ZHViMXRrY2FsejhyX2JJeWhUa0RrazZkYlo2Q1Znc3M0eUU2ckpJdGlxb1p6QVpvcDJCdEx2QzFhMXBp?oc=5",
-                "source": "New York Post",
-                "publisherUrl": "https://nypost.com/",
-                "publishedAt": "2026-11-30T21:02:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "d140f722281718eb879f",
-            "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
-            "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
-            "summary": "Gears of War: E-Day 's second season is further doubling down on nostalgia with a nice, meaty update. To celebrate the series' 20th anniversary, developer The Coalition is bringing back fan favourite characters from the original Xbox 360 tr",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T19:45:10.000Z",
-            "discoveredAt": "2026-11-30T21:19:48.646Z",
-            "firstAt": "2026-11-30T19:45:10.000Z",
-            "heat": 0.859,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
-                "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
-                "source": "Eurogamer",
-                "publishedAt": "2026-11-30T19:45:10.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "c60e7e738ada0cd83a31",
-            "title": "Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnUjgzbDJ0WURwSENfaEhmVVc0ZV9MWlRheFJlSmhHSGFDb0dKY2VZQTlEY1BPYmhjRzZBV2lqWmdRaW9FY1ZPS09hLUpkT1dLYzdwQmRQNTJTcDMwVzlWYVp1dTBBRFFKS2VMLWM2NjFDR1RF?oc=5",
-            "summary": "Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live Mashable",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T19:26:57.000Z",
-            "discoveredAt": "2026-11-30T00:03:41.688Z",
-            "firstAt": "2026-11-30T19:26:57.000Z",
-            "heat": 0.851,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable",
-                "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnUjgzbDJ0WURwSENfaEhmVVc0ZV9MWlRheFJlSmhHSGFDb0dKY2VZQTlEY1BPYmhjRzZBV2lqWmdRaW9FY1ZPS09hLUpkT1dLYzdwQmRQNTJTcDMwVzlWYVp1dTBBRFFKS2VMLWM2NjFDR1RF?oc=5",
-                "source": "Mashable",
-                "publisherUrl": "https://mashable.com/",
-                "publishedAt": "2026-11-30T19:26:57.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "b8c91c1e448bc504170e",
-            "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns - Search Engine Land",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5",
-            "summary": "Google Ads introduces $5 daily minimum for Demand Gen campaigns Search Engine Land",
-            "actorIds": [
-              "google-ads"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-11-30T17:51:34.000Z",
-            "discoveredAt": "2026-12-01T01:02:01.492Z",
-            "firstAt": "2026-11-30T17:51:34.000Z",
-            "heat": 0.813,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns - Search Engine Land",
-                "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5",
-                "source": "Search Engine Land",
-                "publisherUrl": "https://searchengineland.com/",
-                "publishedAt": "2026-11-30T17:51:34.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "e0a2d3c263b98acb73d8",
-            "title": "Supercell boss Ilkka Paananen on AI, hitmaking, community backlash and thinking differently about failures - Mobilegamer.biz",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeHFIMy1McmxsajVjanV6MzZjVFFPYnNpbjJ4ekRiTWItVHNYYTdpUWJMdFdNZ3RkLVcyMFo0STc5RGxZdVNveTB0WnNCZjF5N0xMVlR3REFZQVZFS0NhNWRZdG9TUEJPbjBEdzhxOEU1VnpXMlVrUGZUOUhQNkZncnhfeUpxQTZJdVI3U0JmSWdqSDNPV01aUzZrbjJMbVlzMGh1c0lUVzc2YWtWX3pjenRtSkt1ZklORHhFRFB3OW9BdVlRblI2Sw?oc=5",
-            "summary": "Supercell boss Ilkka Paananen on AI, hitmaking, community backlash and thinking differently about failures Mobilegamer.biz",
-            "actorIds": [
-              "supercell"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-11-30T16:37:59.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T16:37:59.000Z",
-            "heat": 0.785,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Supercell boss Ilkka Paananen on AI, hitmaking, community backlash and thinking differently about failures - Mobilegamer.biz",
-                "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeHFIMy1McmxsajVjanV6MzZjVFFPYnNpbjJ4ekRiTWItVHNYYTdpUWJMdFdNZ3RkLVcyMFo0STc5RGxZdVNveTB0WnNCZjF5N0xMVlR3REFZQVZFS0NhNWRZdG9TUEJPbjBEdzhxOEU1VnpXMlVrUGZUOUhQNkZncnhfeUpxQTZJdVI3U0JmSWdqSDNPV01aUzZrbjJMbVlzMGh1c0lUVzc2YWtWX3pjenRtSkt1ZklORHhFRFB3OW9BdVlRblI2Sw?oc=5",
-                "source": "Mobilegamer.biz",
-                "publisherUrl": "https://mobilegamer.biz/",
-                "publishedAt": "2026-11-30T16:37:59.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "be9526f37073555eb130",
-            "title": "A $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a stockholder’s share sale closing. - Stock Titan",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1lrdTFvU0pmR1pNenpGemxrd045UmUzQW9zWWlIdHRFa25YMUZBbUk0RVFSazkwVTU5ZDROc3V6OFJsbkxrVG5NOG5WV201bzNUdkVYekVZS0VrNGV2UW05WWRvSHdrT2NiOWVzcnRXTjBieERLNHpfZ0RlMUM1VEF6Y3hMcTJNTXdDMkY3WWhIRlc5MGJQdC15YklkQVJtNjE0Vjd2NVZVZGR2OUs1dUFHdGdRZGtp?oc=5",
-            "summary": "A $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a stockholder’s share sale closing. Stock Titan",
-            "actorIds": [
-              "liftoff"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-11-30T12:40:47.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T12:40:47.000Z",
-            "heat": 0.7,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "A $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a stockholder’s share sale closing. - Stock Titan",
-                "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1lrdTFvU0pmR1pNenpGemxrd045UmUzQW9zWWlIdHRFa25YMUZBbUk0RVFSazkwVTU5ZDROc3V6OFJsbkxrVG5NOG5WV201bzNUdkVYekVZS0VrNGV2UW05WWRvSHdrT2NiOWVzcnRXTjBieERLNHpfZ0RlMUM1VEF6Y3hMcTJNTXdDMkY3WWhIRlc5MGJQdC15YklkQVJtNjE0Vjd2NVZVZGR2OUs1dUFHdGdRZGtp?oc=5",
-                "source": "Stock Titan",
-                "publisherUrl": "https://www.stocktitan.net/",
-                "publishedAt": "2026-11-30T12:40:47.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "c69249d79390ac5ccab6",
-            "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
-            "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
-            "summary": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S. Read more",
-            "actorIds": [
-              "playstation",
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T11:17:20.000Z",
-            "discoveredAt": "2026-11-30T21:19:48.646Z",
-            "firstAt": "2026-11-30T11:17:20.000Z",
-            "heat": 0.672,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
-                "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
-                "source": "Eurogamer",
-                "publishedAt": "2026-11-30T11:17:20.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "4e0d32279b857f41cd3d",
-            "title": "海内外2800+作品角逐多元奖项 2026腾讯游戏创作大赛获奖结果揭晓 - 驱动之家",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZ1I5V0JSTnQxUWtrcXhlVVd1cTROcDdKcE1JRjRZUnNfZ2lMUUpwSzRaci1aeHA0b2hqVXUwdzJwdnJ5Z3U0VG5XNVlCanF3TFJ2Slo1NEQ?oc=5",
-            "summary": "海内外2800+作品角逐多元奖项 2026腾讯游戏创作大赛获奖结果揭晓 驱动之家",
-            "actorIds": [
-              "tencent-games"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-11-30T10:05:00.000Z",
-            "discoveredAt": "2026-11-30T21:19:50.652Z",
-            "firstAt": "2026-11-30T10:05:00.000Z",
-            "heat": 0.649,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "海内外2800+作品角逐多元奖项 2026腾讯游戏创作大赛获奖结果揭晓 - 驱动之家",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZ1I5V0JSTnQxUWtrcXhlVVd1cTROcDdKcE1JRjRZUnNfZ2lMUUpwSzRaci1aeHA0b2hqVXUwdzJwdnJ5Z3U0VG5XNVlCanF3TFJ2Slo1NEQ?oc=5",
-                "source": "驱动之家",
-                "publisherUrl": "https://news.mydrivers.com/",
-                "publishedAt": "2026-11-30T10:05:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "88bd76a06388ec83e30d",
-            "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-            "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-            "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more",
-            "actorIds": [
-              "steam"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-11-30T09:25:50.000Z",
-            "discoveredAt": "2026-11-30T21:19:48.646Z",
-            "firstAt": "2026-11-30T09:25:50.000Z",
-            "heat": 0.637,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-                "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-                "source": "Eurogamer",
-                "publishedAt": "2026-11-30T09:25:50.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
         "quiet": false
