@@ -103265,6 +103265,165 @@
     ],
     "digests": [
       {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T04:44:53.653Z",
+        "generatedAt": "2026-12-02T04:44:53.653Z",
+        "windowStart": "2026-12-01T01:00:00Z",
+        "windowEnd": "2026-12-02T01:00:00Z",
+        "dataCutoff": "2026-12-01T10:48:10.575Z",
+        "mode": "中文核查版 ， 4条核实动态 ， 快照截止台北12月1日18:48",
+        "entries": [
+          {
+            "id": "2026-12-02-0",
+            "title": "Voodoo 将内部广告网络 Helix 向外部发行商开放",
+            "summary": "Voodoo、Helix｜Mobilegamer.biz 原创报道｜原文12月1日（来源当地日期）。Mobilegamer 12月1日报道，Helix 已获 MAX 与 LevelPlay 认证，Voodoo 称合作方数据与其工作室分开运行。研究 IAA 可先记录 SDK、竞价接入与广告格式，再用小流量对比填充率、展示时长、用户收益和留存。接入耗时及收入提升为厂商主张，本期未接入验证。",
+            "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-02T04:44:53.653Z",
+            "firstAt": "2026-12-02T04:44:53.653Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "Voodoo 将内部广告网络 Helix 向外部发行商开放",
+                "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
+                "source": "Mobilegamer.biz 原创报道",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-02-1",
+            "title": "Hungry Exchange 开放旗下库存的程序化广告合作",
+            "summary": "Hungry Studio｜Mobilegamer.biz 原创报道，独立行动者｜原文12月1日（来源当地日期）。同篇12月1日报道介绍另一家厂商的新动作，Block Blast 开发商推出 Hungry Exchange，经 OpenX、Magnite 和 Verve 连接程序化投放。研究买量时需核对库存、地域、归因和反作弊口径，逐项记录首局完成与广告参与，避免从厂商总体活跃人数推算具体产品的获客效果。",
+            "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-02T04:44:53.653Z",
+            "firstAt": "2026-12-02T04:44:53.653Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "Hungry Exchange 开放旗下库存的程序化广告合作",
+                "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
+                "source": "Mobilegamer.biz 原创报道，独立行动者",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-02-2",
+            "title": "《星布谷地》开启预下载，计划12月4日开服",
+            "summary": "米哈游｜IT之家原创报道，官方社区可交叉核对｜原文12月1日（来源当地日期）。12月1日官方社区发布预下载消息，IT之家报道 PC、iOS、安卓同账号进度互通，并称12月4日09:00开服。可先研究安装与首次进入路径，开服后记录第一次播种、首次等待和回访提示。预下载期间的商店名次与开服后可玩状态应分别核验。",
+            "url": "https://m.ithome.com/html/1035055.htm",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-02T04:44:53.653Z",
+            "firstAt": "2026-12-02T04:44:53.653Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "《星布谷地》开启预下载，计划12月4日开服",
+                "url": "https://m.ithome.com/html/1035055.htm",
+                "source": "IT之家原创报道，官方社区可交叉核对",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-02-3",
+            "title": "Niko 更新亚洲及中东北非市场模型",
+            "summary": "Niko Partners｜Niko Partners 研究机构原文｜原文12月1日（来源当地日期）。12月1日原文预测2026年所覆盖市场游戏收入928亿美元、同比增长4.5%，玩家17.6亿。模型使用玩家调查、13国市场追踪及公开披露。此为研究机构预测，可用于提出地区测试假设，具体休闲品类仍需地区榜单、素材反馈和产品数据验证。",
+            "url": "https://nikopartners.com/asia-mena-market-model-2026-half-year-update/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-02T04:44:53.653Z",
+            "firstAt": "2026-12-02T04:44:53.653Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "Niko 更新亚洲及中东北非市场模型",
+                "url": "https://nikopartners.com/asia-mena-market-model-2026-half-year-update/",
+                "source": "Niko Partners 研究机构原文",
+                "origin": "official",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          }
+        ],
+        "briefs": [
+          {
+            "id": "2026-12-02-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、Tidy Room!、Bus Fever Party!、大荒玄奇、三国：冰河时代",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-02.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-02T04:44:53.653Z",
+            "firstAt": "2026-12-02T04:44:53.653Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-02.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-02T04:44:53.653Z",
+                "evidenceType": "榜单与待实测问题"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
         "date": "2026-12-01",
         "publishedAt": "2026-12-01T01:03:54.446Z",
         "generatedAt": "2026-12-01T01:03:54.446Z",
