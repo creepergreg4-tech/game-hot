@@ -103783,6 +103783,136 @@
     ],
     "digests": [
       {
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-04T01:01:11.498Z",
+        "generatedAt": "2026-12-04T01:01:11.498Z",
+        "windowStart": "2026-12-03T01:00:00Z",
+        "windowEnd": "2026-12-04T01:00:00Z",
+        "dataCutoff": "2026-12-03T11:25:57.023Z",
+        "mode": "中文核查版 ， 2条核实动态及1条历史跟踪 ， 快照截止台北12月3日19:25",
+        "entries": [
+          {
+            "id": "2026-12-04-0",
+            "title": "《MONOPOLY GO!》用好友合作与竞争拍摄新一轮素材",
+            "summary": "Scopely｜PocketGamer.biz 原创报道｜本期跟进12月3日，原始消息日期见正文（来源当地日期）。PocketGamer 12月3日报道 Friendship Pays 新篇章，包含30余条原创视频，The Rent Collector 当日发布，另一支广告计划12月6日播出。可研究租金冲突、熟人竞争怎样连接真实玩法，记录素材承诺与进游后首个社交目标的距离。朋友数等效果数字为厂商披露。",
+            "url": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-04T01:01:11.498Z",
+            "firstAt": "2026-12-04T01:01:11.498Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "《MONOPOLY GO!》用好友合作与竞争拍摄新一轮素材",
+                "url": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
+                "source": "PocketGamer.biz 原创报道",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-04-1",
+            "title": "Xsolla 与俱乐部推进无障碍游戏公益合作",
+            "summary": "Xsolla、Stevenage FC、SpecialEffect｜Xsolla 官方发行稿｜本期跟进12月3日，原始消息日期见正文（来源当地日期）。12月3日官方发行稿围绕国际残疾人日介绍支持 SpecialEffect 的活动。研究价值在于把身体操作限制纳入设计，后续可测试单手输入、按键重映射、长按替代连点以及文字提示。公益活动的宣传不能证明具体产品已具备无障碍支持。",
+            "url": "https://xsolla.prezly.com/xsolla-and-stevenage-fc-partner-to-celebrate-international-day-of-persons-with-disabilities-helping-more-people-experience-the-joy-of-video-games",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-04T01:01:11.498Z",
+            "firstAt": "2026-12-04T01:01:11.498Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "Xsolla 与俱乐部推进无障碍游戏公益合作",
+                "url": "https://xsolla.prezly.com/xsolla-and-stevenage-fc-partner-to-celebrate-international-day-of-persons-with-disabilities-helping-more-people-experience-the-joy-of-video-games",
+                "source": "Xsolla 官方发行稿",
+                "origin": "official",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          }
+        ],
+        "briefs": [
+          {
+            "id": "2026-12-04-2",
+            "title": "历史跟踪，媒体报道 Playtika 计划进一步裁员",
+            "summary": "Playtika｜Mobilegamer 跟进，Globes 原始报道12月2日｜本期跟进12月3日，原始消息日期见正文（来源当地日期）。Mobilegamer 12月3日跟进 Globes 12月2日的原始报道，称约400岗位或受影响，具体团队和办公室未明确。可持续跟踪后续产品停更、买量和项目投入调整；目前无法由公司裁员直接判断某款产品的收入或去留。该消息按原始日期归入历史。",
+            "url": "https://mobilegamer.biz/playtika-to-cut-another-400-jobs-says-report/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-04T01:01:11.498Z",
+            "firstAt": "2026-12-04T01:01:11.498Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "历史跟踪，媒体报道 Playtika 计划进一步裁员",
+                "url": "https://mobilegamer.biz/playtika-to-cut-another-400-jobs-says-report/",
+                "source": "Mobilegamer 跟进，Globes 原始报道12月2日",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-04-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、Tidy Room!、シノビNEXUS ー閃乱カグラー (シノネク)、塔塔冒险队、灵画师",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-04.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-04T01:01:11.498Z",
+            "firstAt": "2026-12-04T01:01:11.498Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-04.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-04T01:01:11.498Z",
+                "evidenceType": "榜单与待实测问题"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
         "date": "2026-12-03",
         "publishedAt": "2026-12-03T01:00:00.000Z",
         "generatedAt": "2026-12-03T11:26:04.179Z",
