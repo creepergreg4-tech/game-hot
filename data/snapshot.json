@@ -104159,6 +104159,252 @@
     ],
     "digests": [
       {
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T01:01:21.762Z",
+        "generatedAt": "2026-12-05T01:01:21.762Z",
+        "windowStart": "2026-12-04T01:00:00Z",
+        "windowEnd": "2026-12-05T01:00:00Z",
+        "dataCutoff": "2026-12-04T23:51:56.905Z",
+        "mode": "中文核查版 ， 7条核实动态 ， 快照截止台北07:51",
+        "entries": [
+          {
+            "id": "2026-12-05-0",
+            "title": "《星布谷地》开服，奖励领取与首日回访值得拆解",
+            "summary": "米哈游｜米哈游官方社区／TapTap｜原文12月4日（来源当地日期）。12月4日公测开服，官方 FAQ 和媒体发行报道可交叉核对 PC、iOS、安卓支持。官方另说明十连福利需解锁飞件箱后领取。研究首次播种到首次回访的等待，奖励入口的可见性与领取步骤。总抽数宣传和实际到账分别记录，未试玩或领取。",
+            "url": "https://www.taptap.cn/app/776320/topic?type=official",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-05T01:01:21.762Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "《星布谷地》开服，奖励领取与首日回访值得拆解",
+                "url": "https://www.taptap.cn/app/776320/topic?type=official",
+                "source": "米哈游官方社区／TapTap",
+                "origin": "official",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-05-1",
+            "title": "Century Games 两款合并新品出现 Google Play 页面",
+            "summary": "Century Games｜Mobilegamer 原创汇总，引用AppMagic｜原文12月4日（来源当地日期）。Mobilegamer 12月4日引用 AppMagic 发现 Revenge Coast 与 Lily Manor: Merge & Story，均为合并加改造，叙事分别偏分手后生活和悬疑。研究选品可先核验地区、开发商和可玩状态，再记录首轮订单、体力消耗与剧情回报。此为商店线索，下载量与收入未披露。",
+            "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-05T01:01:21.762Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "Century Games 两款合并新品出现 Google Play 页面",
+                "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more/",
+                "source": "Mobilegamer 原创汇总，引用AppMagic",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-05-2",
+            "title": "《Cut the Rope Remastered》转向单独付费发行",
+            "summary": "ZeptoLab｜Mobilegamer 原创汇总，独立产品动作｜原文12月4日（来源当地日期）。同篇12月4日新品汇总称作品已在 App Store 与 Google Play 以2.99美元发行，此前为 Apple Arcade 独占。可比较买断入口、前几关教学与失败重试，研究核心谜题能否支撑独立购买。实际地区定价和购买状态须在当地商店核验。",
+            "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more/",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-05T01:01:21.762Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "《Cut the Rope Remastered》转向单独付费发行",
+                "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more/",
+                "source": "Mobilegamer 原创汇总，独立产品动作",
+                "origin": "media",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-05-3",
+            "title": "W4 捐赠主机移植技术，基金会计划2027年逐步开放",
+            "summary": "Godot Foundation、W4 Games｜Godot 基金会官方公告｜原文12月4日（来源当地日期）。12月4日官方公告确认技术、源码和相关工具转移，未来可向获主机厂商许可的开发者免费提供。当前处于过渡阶段，计划2027年推出。研究小团队多平台成本时应保留平台适配、认证和验收预算。尚未在本任务使用该工具。",
+            "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+            "publishedAt": "2026-12-04T10:00:00.000Z",
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-04T10:00:00.000Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "W4 捐赠主机移植技术，基金会计划2027年逐步开放",
+                "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+                "source": "Godot 基金会官方公告",
+                "origin": "official",
+                "publishedAt": "2026-12-04T10:00:00.000Z",
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-05-4",
+            "title": "Godot 4.8 发布 RC2",
+            "summary": "Godot｜Godot 官方公告｜原文12月4日（来源当地日期）。12月4日官方发布第二个候选版本，继续处理回归问题。可在项目副本验证导入、字体、触摸拖动、音频与目标平台启动，再决定是否升级。候选版本未在本任务运行验收。",
+            "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/",
+            "publishedAt": "2026-12-04T12:00:00.000Z",
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-04T12:00:00.000Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "Godot 4.8 发布 RC2",
+                "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/",
+                "source": "Godot 官方公告",
+                "origin": "official",
+                "publishedAt": "2026-12-04T12:00:00.000Z",
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-05-5",
+            "title": "《金刚狼》更新把高难挑战与操作反馈一起调整",
+            "summary": "Insomniac Games｜Insomniac 开发者原文／PlayStation Blog｜原文12月4日（来源当地日期）。12月4日官方文章介绍无尽试炼、永久死亡模式及外观解锁，并改进完美闪避动画、允许闪避延续连招和调整镜头。研究轻度玩法时可拆开观察反馈清晰度、熟练玩家目标与失败损失。更新内容尚未实测。",
+            "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+            "publishedAt": "2026-12-04T16:00:45.000Z",
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-04T16:00:45.000Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "《金刚狼》更新把高难挑战与操作反馈一起调整",
+                "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+                "source": "Insomniac 开发者原文／PlayStation Blog",
+                "origin": "official",
+                "publishedAt": "2026-12-04T16:00:45.000Z",
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-05-6",
+            "title": "《Survival Machine》把生存基地放到移动载具上",
+            "summary": "Grape Pickers｜开发者原文／Xbox Wire｜原文12月4日（来源当地日期）。12月4日开发者公告 Xbox 上线，可单人或最多四人合作。白天探索采集与制造，夜晚从移动基地防守。可研究采集、建设、防守三段如何形成短循环，以及基地移动对玩家安全预期的影响。未体验多人或目标平台启动。",
+            "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
+            "publishedAt": "2026-12-04T23:00:00.000Z",
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-04T23:00:00.000Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "《Survival Machine》把生存基地放到移动载具上",
+                "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
+                "source": "开发者原文／Xbox Wire",
+                "origin": "official",
+                "publishedAt": "2026-12-04T23:00:00.000Z",
+                "evidenceType": "原文核对"
+              }
+            ]
+          }
+        ],
+        "briefs": [
+          {
+            "id": "2026-12-05-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、Tidy Room!、Mahjong Blast、塔塔冒险队、疯狂水世界",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-05.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-05T01:01:21.762Z",
+            "firstAt": "2026-12-05T01:01:21.762Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-05.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-05T01:01:21.762Z",
+                "evidenceType": "榜单与待实测问题"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
         "date": "2026-12-04",
         "publishedAt": "2026-12-04T01:01:11.498Z",
         "generatedAt": "2026-12-04T01:01:11.498Z",
