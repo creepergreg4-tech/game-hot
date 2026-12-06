@@ -103808,6 +103808,106 @@
     ],
     "digests": [
       {
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T00:59:24.120Z",
+        "generatedAt": "2026-12-06T00:59:24.120Z",
+        "windowStart": "2026-12-05T01:00:00Z",
+        "windowEnd": "2026-12-06T01:00:00Z",
+        "dataCutoff": "2026-12-05T23:11:00.664Z",
+        "mode": "中文核查版 ， 尚无核实新动态，附历史研究 ， 快照截止台北07:11",
+        "entries": [],
+        "briefs": [
+          {
+            "id": "2026-12-06-0",
+            "title": "历史研究，Freecash 收入里程碑仍需核对奖励成本口径",
+            "summary": "Almedia、Freecash｜Almedia 官方原公告，12月3日｜历史材料，原始日期见正文。Almedia 12月3日原公告称2026年累计收入已超过10亿美元，PPC Land 12月5日跟进指出奖励支付是否计入收入口径仍不清楚。研究网赚产品应记录广告主任务、用户完成条件、领奖门槛和平台收益，分别核查流水、净收入与用户实际到账。金额是公司主张，未取得审计或兑付证据。",
+            "url": "https://almedia.co/resource-hub/newsroom/almedia-passes-1-billion-revenue-2026",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-06T00:59:24.120Z",
+            "firstAt": "2026-12-06T00:59:24.120Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "历史研究，Freecash 收入里程碑仍需核对奖励成本口径",
+                "url": "https://almedia.co/resource-hub/newsroom/almedia-passes-1-billion-revenue-2026",
+                "source": "Almedia 官方原公告，12月3日",
+                "origin": "official",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-06-1",
+            "title": "历史选品，五分钟自动射击肉鸽展示短局成长设计",
+            "summary": "Melon Monsters｜开发者论坛原帖，12月4日｜历史材料，原始日期见正文。开发者12月4日在 Godot 论坛介绍 Melon Monsters Heroes，日本 iOS 首发，每局约五分钟、单手移动、升级选武器卡，满槽后释放清场。可研究前30秒选择、首个组合、失败后永久解锁和不同关卡规则。该帖子为开发者自述，玩法及地区商店尚待实测。",
+            "url": "https://forum.godotengine.org/t/melon-monsters-heroes-a-5-minute-action-roguelite-for-mobile-out-now-in-japan/148076",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-06T00:59:24.120Z",
+            "firstAt": "2026-12-06T00:59:24.120Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "历史选品，五分钟自动射击肉鸽展示短局成长设计",
+                "url": "https://forum.godotengine.org/t/melon-monsters-heroes-a-5-minute-action-roguelite-for-mobile-out-now-in-japan/148076",
+                "source": "开发者论坛原帖，12月4日",
+                "origin": "official",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-06-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、Tidy Room!、Mahjong Blast、天境传说、向僵尸开炮",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-06.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-06T00:59:24.120Z",
+            "firstAt": "2026-12-06T00:59:24.120Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 1,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-06.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-06T00:59:24.120Z",
+                "evidenceType": "榜单与待实测问题"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
         "date": "2026-12-05",
         "publishedAt": "2026-12-05T01:01:21.762Z",
         "generatedAt": "2026-12-05T01:01:21.762Z",
