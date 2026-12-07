@@ -103561,6 +103561,106 @@
     ],
     "digests": [
       {
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T01:02:44.350Z",
+        "generatedAt": "2026-12-07T01:02:44.350Z",
+        "windowStart": "2026-12-06T01:00:00Z",
+        "windowEnd": "2026-12-07T01:00:00Z",
+        "dataCutoff": "2026-12-06T21:48:19.613Z",
+        "mode": "中文核查版 ， 尚无核实新动态，附榜单观察 ， 快照截止台北05:48",
+        "entries": [],
+        "briefs": [
+          {
+            "id": "2026-12-07-0",
+            "title": "榜单观察，MONOPOLY GO! 重回美国 iOS 畅销首位",
+            "summary": "Scopely、MONOPOLY GO!｜Game Hot 两期快照，七麦可读入口｜12月7日榜单观察，具体采集时间见正文。对比12月6日07:11与12月7日05:48的留存快照，美国 iOS 畅销首位从 Roblox 变为 MONOPOLY GO!。近期社交营销和漫威赛季可作为研究背景，但榜位变化的原因尚未核实。实测可记录回流入口、好友互动和赛季收集目标出现的顺序。",
+            "url": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-07T01:02:44.350Z",
+            "firstAt": "2026-12-07T01:02:44.350Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "榜单观察，MONOPOLY GO! 重回美国 iOS 畅销首位",
+                "url": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014",
+                "source": "Game Hot 两期快照，七麦可读入口",
+                "origin": "editorial",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-07-1",
+            "title": "榜单观察，日本 iOS 畅销首位从 eFootball 变为 Monster Hunter Outlanders",
+            "summary": "TiMi、Monster Hunter Outlanders｜Game Hot 两期快照，七麦可读入口｜12月7日榜单观察，具体采集时间见正文。同一对比窗口，日本 iOS 畅销榜首发生变化，日本 Google Play 畅销首位仍为 Zenless Zone Zero。可研究限时内容、角色养成与付费入口的关系，并分别记录两个商店的活动和版本。名次快照没有提供真实下载或收入金额。",
+            "url": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-07T01:02:44.350Z",
+            "firstAt": "2026-12-07T01:02:44.350Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "榜单观察，日本 iOS 畅销首位从 eFootball 变为 Monster Hunter Outlanders",
+                "url": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014",
+                "source": "Game Hot 两期快照，七麦可读入口",
+                "origin": "editorial",
+                "publishedAt": null,
+                "evidenceType": "原文核对"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-07-research",
+            "title": "14张榜单与5款竞品",
+            "summary": "JustPlay: Earn Money or Donate、Tidy Room!、Mahjong Blast、小兵有前途、镇邪人",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-07.md",
+            "publishedAt": null,
+            "discoveredAt": "2026-12-07T01:02:44.350Z",
+            "firstAt": "2026-12-07T01:02:44.350Z",
+            "actorIds": [],
+            "tags": [
+              "研究观察"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "officialCount": 0,
+            "grouping": "编辑核对",
+            "verification": "原文核对",
+            "evidence": [
+              {
+                "title": "完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-07.md",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-07T01:02:44.350Z",
+                "evidenceType": "榜单与待实测问题"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
         "date": "2026-12-06",
         "publishedAt": "2026-12-06T00:59:24.120Z",
         "generatedAt": "2026-12-06T00:59:24.120Z",
