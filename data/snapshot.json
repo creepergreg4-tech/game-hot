@@ -104178,148 +104178,299 @@
     "digests": [
       {
         "date": "2026-12-14",
-        "publishedAt": "2026-12-14T01:00:00.000Z",
-        "generatedAt": "2026-12-14T04:59:35.193Z",
-        "windowStart": "2026-12-13T01:00:00.000Z",
-        "windowEnd": "2026-12-14T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-13T14:00:00Z",
+        "windowEnd": "2026-12-14T14:00:00Z",
+        "publishedAt": "2026-12-14T14:15:16.273156+00:00",
+        "generatedAt": "2026-12-14T14:15:16.273156+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-14T14:08:35.779Z",
         "entries": [
           {
-            "id": "0e1911e7b74b64b8ba2e",
-            "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-            "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
-            "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
+            "id": "gh1214-0",
+            "title": "美国高参与休闲玩家中，45 岁及以上占 44%",
+            "summary": "Sensor Tower，GameDev Reports（媒体），12月14日。媒体解读今年 1 至 10 月美国样本，按使用时长筛选的休闲玩家中女性占 58%。可用同一收纳关卡对比大字慢演示和快剪，观察首关完成率。这个样本不能代表全体新增用户。",
+            "url": "https://gamedevreports.substack.com/p/sensor-tower-casual-and-core-mobile",
+            "publishedAt": "2026-12-14T08:30:00Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T08:30:00Z",
             "actorIds": [
-              "steam"
+              "sensor-tower"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-13T17:00:00.000Z",
-            "discoveredAt": "2026-12-14T04:59:32.589Z",
-            "firstAt": "2026-12-13T17:00:00.000Z",
-            "heat": 0.707,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-                "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-13T17:00:00.000Z",
+                "title": "美国高参与休闲玩家中，45 岁及以上占 44%",
+                "url": "https://gamedevreports.substack.com/p/sensor-tower-casual-and-core-mobile",
+                "source": "GameDev Reports（媒体）",
+                "publishedAt": "2026-12-14T08:30:00Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "c60e7e738ada0cd83a31",
-            "title": "Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnUjgzbDJ0WURwSENfaEhmVVc0ZV9MWlRheFJlSmhHSGFDb0dKY2VZQTlEY1BPYmhjRzZBV2lqWmdRaW9FY1ZPS09hLUpkT1dLYzdwQmRQNTJTcDMwVzlWYVp1dTBBRFFKS2VMLWM2NjFDR1RF?oc=5",
-            "summary": "Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live Mashable",
+            "id": "gh1214-1",
+            "title": "《猫咪大战争》把圣诞关卡拆成三种奖励节奏",
+            "summary": "PONOS，gamebiz（媒体），12月14日。12 月 14 日开放活动，第一夜有机会获得稀有角色，第二夜每次通关提高难度，最高 10 级。12 月 21 日计划开放按分数领奖的第三夜。值得对比随机掉落与明确分数目标下，玩家失败后愿不愿再试。",
+            "url": "https://gamebiz.jp/news/436736",
+            "publishedAt": "2026-12-14T04:22:00Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T04:22:00Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《猫咪大战争》把圣诞关卡拆成三种奖励节奏",
+                "url": "https://gamebiz.jp/news/436736",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-14T04:22:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1214-2",
+            "title": "超休闲发行商 Supercent 上线短剧平台，封测制作工具",
+            "summary": "Supercent，美通社企业稿（官方），12月14日。公司宣布推出 HypeReels 并封测 HypeStudio，计划把游戏素材测试和买量经验用于短剧。可以让同一关分别以剧情冲突、操作失误开场，对比点击后实际完成首局的人数。公司尚未证明该做法能提高游戏回收。",
+            "url": "https://www.prnasia.com/story/560376-1.shtml",
+            "publishedAt": "2026-12-14T01:00:00Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T01:00:00Z",
+            "actorIds": [
+              "supercent"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "超休闲发行商 Supercent 上线短剧平台，封测制作工具",
+                "url": "https://www.prnasia.com/story/560376-1.shtml",
+                "source": "美通社企业稿（官方）",
+                "publishedAt": "2026-12-14T01:00:00Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1214-3",
+            "title": "《Squad Busters》结束服务，已安装用户也无法继续游戏",
+            "summary": "Supercell，Mobilegamer.biz（媒体），12月14日。据报道，12 月 1 日下架后，游戏在 14 日停止运行。奖励型产品可据此检查停止新增任务、剩余余额处理和客服入口是否分别说清。",
+            "url": "https://mobilegamer.biz/supercells-squad-busters-goes-offline-permanently-today/",
+            "publishedAt": "2026-12-14T12:44:00Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T12:44:00Z",
+            "actorIds": [
+              "supercell"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Squad Busters》结束服务，已安装用户也无法继续游戏",
+                "url": "https://mobilegamer.biz/supercells-squad-busters-goes-offline-permanently-today/",
+                "source": "Mobilegamer.biz（媒体）",
+                "publishedAt": "2026-12-14T12:44:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1214-4",
+            "title": "《PBA Pro Bowling 2027》公布排位和物理调整",
+            "summary": "FarSight Studios，PlayStation Blog（官方），12月14日。开发团队介绍新版球体和球瓶物理、按水平匹配的排位模式，计划 12 月 17 日登陆 PS5。休闲竞技可以把自由练习和排位分开，观察玩家能否从落点理解失败原因。",
+            "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
+            "publishedAt": "2026-12-14T13:00:11.000Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T13:00:11.000Z",
             "actorIds": [
               "playstation"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-13T09:00:00.000Z",
-            "discoveredAt": "2026-11-30T00:03:41.688Z",
-            "firstAt": "2026-12-13T09:00:00.000Z",
-            "heat": 0.561,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable",
-                "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnUjgzbDJ0WURwSENfaEhmVVc0ZV9MWlRheFJlSmhHSGFDb0dKY2VZQTlEY1BPYmhjRzZBV2lqWmdRaW9FY1ZPS09hLUpkT1dLYzdwQmRQNTJTcDMwVzlWYVp1dTBBRFFKS2VMLWM2NjFDR1RF?oc=5",
-                "source": "Mashable",
-                "publisherUrl": "https://mashable.com/",
-                "publishedAt": "2026-12-13T09:00:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "title": "《PBA Pro Bowling 2027》公布排位和物理调整",
+                "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
+                "source": "PlayStation Blog（官方）",
+                "publishedAt": "2026-12-14T13:00:11.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "1d16fe025957c0f132f1",
-            "title": "Kevin O'Leary: Americans must adjust to smaller homes, AI job disruption | Batya! - Yahoo",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUstU0J6Z0pkV2JIN2ppbHVKMXhJYWtnUmhrWG1uOUJiOWdsNGthOVhvdmxMVGFUNlVndmJIM3Z0cTVNWVNBLThCTndGOUZENW92Q1NrcXlUYVRnSEdJS3lPWGJERmxKbHN1d2xnVWFGbWk0TVJQUzdkVXJpaThpVy14Yk1ZSjFOWVBN?oc=5",
-            "summary": "Kevin O'Leary: Americans must adjust to smaller homes, AI job disruption | Batya! Yahoo",
-            "actorIds": [
-              "adjust"
-            ],
+            "id": "gh1214-5",
+            "title": "《Pragmata》制作人复盘早期测试遭遇的负面反馈",
+            "summary": "Capcom，PC Gamer（媒体），12月14日。媒体转述制作人访谈，早期内部测试直接指出核心玩法缺乏乐趣。对组合玩法原型，建议先关掉奖励弹窗，观察玩家是否自愿重开，再决定加哪种激励。",
+            "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
+            "publishedAt": "2026-12-14T13:48:00.000Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T13:48:00.000Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "买量"
+              "行业"
             ],
-            "publishedAt": "2026-12-13T08:00:00.000Z",
-            "discoveredAt": "2026-12-13T13:16:20.328Z",
-            "firstAt": "2026-12-13T08:00:00.000Z",
-            "heat": 0.545,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Kevin O'Leary: Americans must adjust to smaller homes, AI job disruption | Batya! - Yahoo",
-                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUstU0J6Z0pkV2JIN2ppbHVKMXhJYWtnUmhrWG1uOUJiOWdsNGthOVhvdmxMVGFUNlVndmJIM3Z0cTVNWVNBLThCTndGOUZENW92Q1NrcXlUYVRnSEdJS3lPWGJERmxKbHN1d2xnVWFGbWk0TVJQUzdkVXJpaThpVy14Yk1ZSjFOWVBN?oc=5",
-                "source": "Yahoo",
-                "publisherUrl": "https://www.yahoo.com/",
-                "publishedAt": "2026-12-13T08:00:00.000Z",
+                "title": "《Pragmata》制作人复盘早期测试遭遇的负面反馈",
+                "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-14T13:48:00.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
-          }
-        ],
-        "briefs": [
+            ]
+          },
           {
-            "id": "e2cae207a8eee48a0b52",
-            "title": "12 Xbox Games Are Releasing Today, Including An All-New Guitar Hero-Like Banger (December 10) - Pure Xbox",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMV9veGRPbGlWUWpkV2VHZ3NZbXkxRTViU1lvNy1iS0ZvRC02LVg0Sm1abTJKNFpwT3p5Z2QwaHpWQU5nYVhkYnIxd0pBNG9wZUppdmpGWkRpUGxqTS1RcjVWbi1FY25fVXFxbE56U2x2VFowTGp2ZHc1MHI0X2lvTjlfdEZsOVZWQ3NibVdWNmpBTUptY3R2LXpzc2ItZ0M0MGFaNjZsS1ZtdXN5bzBFUEpteENQVENRRjE0dGtrMWNmMDhWaWdZ?oc=5",
-            "summary": "12 Xbox Games Are Releasing Today, Including An All-New Guitar Hero-Like Banger (December 10) Pure Xbox",
+            "id": "gh1214-6",
+            "title": "《Halo: Campaign Evolved》预告四人合作模式",
+            "summary": "Halo Studios，Eurogamer（媒体），12月14日。媒体报道 12 月 15 日计划免费加入 Firefight，支持匹配和九种模式变体。可研究共用一套操作时，仅更换波次目标能否让老玩家愿意再开一局。",
+            "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+            "publishedAt": "2026-12-14T09:43:10.000Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T09:43:10.000Z",
             "actorIds": [
               "xbox"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-13T09:17:45.000Z",
-            "discoveredAt": "2026-12-11T00:01:01.621Z",
-            "firstAt": "2026-12-13T09:17:45.000Z",
-            "heat": 0.566,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "12 Xbox Games Are Releasing Today, Including An All-New Guitar Hero-Like Banger (December 10) - Pure Xbox",
-                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMV9veGRPbGlWUWpkV2VHZ3NZbXkxRTViU1lvNy1iS0ZvRC02LVg0Sm1abTJKNFpwT3p5Z2QwaHpWQU5nYVhkYnIxd0pBNG9wZUppdmpGWkRpUGxqTS1RcjVWbi1FY25fVXFxbE56U2x2VFowTGp2ZHc1MHI0X2lvTjlfdEZsOVZWQ3NibVdWNmpBTUptY3R2LXpzc2ItZ0M0MGFaNjZsS1ZtdXN5bzBFUEpteENQVENRRjE0dGtrMWNmMDhWaWdZ?oc=5",
-                "source": "Pure Xbox",
-                "publisherUrl": "https://www.purexbox.com/",
-                "publishedAt": "2026-12-13T09:17:45.000Z",
+                "title": "《Halo: Campaign Evolved》预告四人合作模式",
+                "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+                "source": "Eurogamer（媒体）",
+                "publishedAt": "2026-12-14T09:43:10.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
+            ]
+          },
+          {
+            "id": "gh1214-7",
+            "title": "《神偷》玩家把指南针移到常驻界面",
+            "summary": "Athlon-x64，PC Gamer（媒体），12月13日。媒体介绍一款社区模组，把原来需要从物品栏调出的方向信息放到已有的明暗指示旁。可尝试让解谜玩家随时看见剩余冲突数，把具体解法留给主动提示。",
+            "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+            "publishedAt": "2026-12-13T18:41:21.000Z",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-13T18:41:21.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
             ],
-            "verification": "媒体报道；事实待核查"
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《神偷》玩家把指南针移到常驻界面",
+                "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-13T18:41:21.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          }
+        ],
+        "briefs": [
+          {
+            "id": "gh1214-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "先看日本放置积分游戏 LINE どうぶつ界隈，免费榜上升 13 位。美国座位推理游戏 That’s My Seat 上升 79 位。两款都适合拆解玩家为什么愿意再开一次。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-14.html",
+            "publishedAt": "2026-12-14T14:15:16.273156+00:00",
+            "discoveredAt": "2026-12-14T14:15:16.273156+00:00",
+            "firstAt": "2026-12-14T08:30:00Z",
+            "actorIds": [
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-14.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-14T14:15:16.273156+00:00",
+                "evidenceType": "榜位对照和实测建议"
+              }
+            ]
           }
         ],
         "quiet": false

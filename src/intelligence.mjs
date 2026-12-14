@@ -14,11 +14,19 @@ export function parseFeed(xml,source,now=Date.now()){
  return {id:id(url||title),title,url,source:publisher,sourceId:source.id,publisherUrl,publishedAt:date(xmlField(b,'pubDate')||xmlField(b,'published')||xmlField(b,'dc:date'),now),discoveredAt:new Date(now).toISOString(),summary:xmlField(b,'description')||xmlField(b,'summary'),origin:source.kind==='official'?'official':'discovery',ownerActorId:source.kind==='official'?source.actorId:null,collectionActorId:source.actorId,evidenceType:source.kind==='official'?'官方发布 · 效果与收益宣称仍需验证':'媒体发现 · 原文及事实待核查',contentType:'news'}
  }).filter(x=>x.title&&x.url);
 }
-export function actorMatches(text,actor){if(actor.id==='homa'&&(/\bhoma bay\b/i.test(text)&&!/\bhoma games\b/i.test(text)||!/homa games|games?|gaming|hyper.?casual|publish(?:er|ing)|游戏|发行商/i.test(text)))return false;if(actor.id==='supersonic'&&!/supersonic studios|games?|gaming|hyper.?casual|publish(?:er|ing)|游戏|发行商/i.test(text))return false;return actor.aliases.some(alias=>{const escaped=alias.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return new RegExp(/^[\x00-\x7f]+$/.test(alias)?'(?<![a-z0-9])'+escaped+'(?![a-z0-9])':escaped,'i').test(text)})}
+export function actorMatches(text,actor){
+ const unrelated={
+  adjust:/\b(?:must|should|need to|how to|can)\s+adjust\s+to\b/i,
+  liftoff:/\b(?:ready for liftoff|rocket liftoff|space plan)\b/i,
+  voodoo:/\bvoodoo\s+(?:caf[eé]|ranger|[34]\s+\d{4})\b/i,
+  supercell:/\bsupercell\s+(?:thunderstorms?|storms?|tornadoes?)\b/i
+ };
+ if(Object.hasOwn(unrelated,actor.id)&&unrelated[actor.id].test(text))return false;
+ if(actor.id==='homa'&&(/\bhoma bay\b/i.test(text)&&!/\bhoma games\b/i.test(text)||!/homa games|games?|gaming|hyper.?casual|publish(?:er|ing)|游戏|发行商/i.test(text)))return false;if(actor.id==='supersonic'&&!/supersonic studios|games?|gaming|hyper.?casual|publish(?:er|ing)|游戏|发行商/i.test(text))return false;return actor.aliases.some(alias=>{const escaped=alias.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return new RegExp(/^[\x00-\x7f]+$/.test(alias)?'(?<![a-z0-9])'+escaped+'(?![a-z0-9])':escaped,'i').test(text)})}
 export function enrichItem(item,actors,now=Date.now()){
  const text=item.title+' '+(item.summary||''),actorIds=actors.filter(a=>a.id===item.ownerActorId||actorMatches(text,a)).map(a=>a.id);
  const validPublished=date(item.publishedAt,now),tags=[...new Set([...classify(text),...actors.filter(a=>actorIds.includes(a.id)).flatMap(a=>a.tags||[])])];
- const noise=/job opening|we are hiring|招聘|抽奖|限时优惠|promo code|giveaway|black friday|BFCM|高清完整版|HD中字|在线观看|免费在线观看|中文字幕|迅雷下载|最新电影/i.test(item.title);
+ const noise=/job opening|we are hiring|招聘|抽奖|限时优惠|promo code|giveaway|cyber monday.{0,45}(?:deals|discounts|sales)|black friday|BFCM|高清完整版|HD中字|在线观看|免费在线观看|中文字幕|迅雷下载|最新电影/i.test(item.title);
  const relevance=/小游戏|微信|抖音|IAA|rewarded|ad monet|user acquisition|买量|变现|网赚|激励|mistplay|justplay|adjoe|supersonic|voodoo/i.test(text)?5:actorIds.length?3:1;
  const substance=/launch|releas|acqui|merger|report|revenue|regulat|policy|上线|发布|收购|流水|收入|政策|报告|广告|测试/i.test(text)?4:2;
  const practical=/case study|retention|CPI|ROAS|eCPM|LTV|monetiz|广告|数值|留存|买量|关卡|试玩|playable|激励|提现/i.test(text)?4:1;
