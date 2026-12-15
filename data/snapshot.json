@@ -104455,799 +104455,303 @@
     "digests": [
       {
         "date": "2026-12-15",
-        "publishedAt": "2026-12-15T01:00:00.000Z",
-        "generatedAt": "2026-12-15T14:01:29.521Z",
-        "windowStart": "2026-12-14T01:00:00.000Z",
-        "windowEnd": "2026-12-15T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-14T14:00:00Z",
+        "windowEnd": "2026-12-15T14:00:00Z",
+        "publishedAt": "2026-12-15T14:07:53.846948+00:00",
+        "generatedAt": "2026-12-15T14:07:53.846948+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-15T14:01:23.590Z",
         "entries": [
           {
-            "id": "f424eb2cb5e8399fb843",
-            "title": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
-            "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
-            "summary": "Hey Xbox players! We just dropped a brand-new look at Judas at The Game Awards, and we can finally share that the game launches on Xbox Series X|S in 2027. Welcome to the Mayflower, humanity’s last hope for a new home. A spacefaring city wh",
+            "id": "gh1215-0",
+            "title": "Roblox 小范围测试加载时播放广告，5 秒后可跳过",
+            "summary": "Roblox，GamesIndustry.biz（媒体），12月15日。部分手机用户进入免费游戏时会看到前贴片，Plus 订阅者和付费准入游戏除外。5 秒是可跳过时间。建议把加载耗时、广告额外等待、进场后首个操作分别计时，比较首局流失。",
+            "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+            "publishedAt": "2026-12-15T08:46:40.000Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-15T08:46:40.000Z",
             "actorIds": [
-              "xbox"
+              "roblox"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-14T22:00:00.000Z",
-            "discoveredAt": "2026-12-14T22:24:30.724Z",
-            "firstAt": "2026-12-14T22:00:00.000Z",
-            "heat": 0.63,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
-                "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T22:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "8b4111f2a9d6066affaa",
-            "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
-            "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-            "summary": "The original Star Wars: Knights of the Old Republic is one of the most iconic games to launch on the original XBOX, full of memorable characters, cinematic battles, and a dramatic story. It reinvented what was possible from not only role-pl",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-14T16:00:00.000Z",
-            "discoveredAt": "2026-12-14T22:24:30.724Z",
-            "firstAt": "2026-12-14T16:00:00.000Z",
-            "heat": 0.529,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
-                "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T16:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "ab492507b827652015a3",
-            "title": "7 independent games from 2026 that delighted the PlayStation Indies team",
-            "url": "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team/",
-            "summary": "From unforgettable stories and unique worlds to fresh gameplay experiences and unexpected surprises, these standout Indie games released over the past year showcase the incredible creativity of independent developers. Whatever your taste, t",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-14T14:01:03.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T14:01:03.000Z",
-            "heat": 0.5,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "7 independent games from 2026 that delighted the PlayStation Indies team",
-                "url": "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T14:01:03.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "76f4f0eec7365678ce9c",
-            "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
-            "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
-            "summary": "Hey PlayStation community! PBA Pro Bowling 2027 is coming to PS5 on December 17. This is our first back-to-back release for the series, so we wanted to explain why, show you what’s new, and give you an exclusive first look at our launch DLC",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-14T13:00:11.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T13:00:11.000Z",
-            "heat": 0.485,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
-                "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T13:00:11.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "9123c79f332e873a93e4",
-            "title": "Supercent Takes Its Hit-Making Formula Beyond Gaming, Launching HypeReels to Win the Global Microdrama Market - ACROFAN USA",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03alp2NmUxT0YzaGVkZHJORUxoMGFvQWVIQlhfSzh2aGU5QU1mdjVYZElyQldGMXNXUkp5NXcxVTlhNG5xTzVqWGRXdFBIZWFhOGJad2wwMHJfSXBk?oc=5",
-            "summary": "Supercent Takes Its Hit-Making Formula Beyond Gaming, Launching HypeReels to Win the Global Microdrama Market ACROFAN USA",
-            "actorIds": [
-              "supercent"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "休闲",
-              "手游",
-              "买量"
-            ],
-            "publishedAt": "2026-12-14T01:24:22.000Z",
-            "discoveredAt": "2026-12-14T04:59:35.193Z",
-            "firstAt": "2026-12-14T01:00:00.000Z",
-            "heat": 0.691,
-            "participants": 2,
-            "reportCount": 2,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Supercent Takes Its Hit-Making Formula Beyond Gaming, Launching HypeReels to Win the Global Microdrama Market - ACROFAN USA",
-                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03alp2NmUxT0YzaGVkZHJORUxoMGFvQWVIQlhfSzh2aGU5QU1mdjVYZElyQldGMXNXUkp5NXcxVTlhNG5xTzVqWGRXdFBIZWFhOGJad2wwMHJfSXBk?oc=5",
-                "source": "ACROFAN USA",
-                "publisherUrl": "https://us.acrofan.com/",
-                "publishedAt": "2026-12-14T01:24:22.000Z",
+                "title": "Roblox 小范围测试加载时播放广告，5 秒后可跳过",
+                "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+                "source": "GamesIndustry.biz（媒体）",
+                "publishedAt": "2026-12-15T08:46:40.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "Supercent Takes Its Hit-Making Formula Beyond Gaming, Launching HypeReels to Win the Global Microdrama Market - PR Newswire Asia",
-                "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdGpuTXpTQlR1MVI1MjZYYXdDSVE0ak5UWVl4ZERVVTRmOEdDMVRIcVgxY0JPcV9nNmNwQ0h6QUJ3dVY5OVBKOHNaUHJmWTVHUE8yclcyQUE0MlQxR2NuOFpuT2llTWR3ZmhpeGpidFRjS1NzNXVoTUxwdTNQOW5ySG1pT1hLVU85MU9tV1I5MUgxR0Zhb3o5UkV5RDI5ZUM3QjhmOHE3bkVtOUVnbDd6bko5OVRpX3FfQmRWeDZPemFVTjlBZXFoSkJ4RUF6MlNBZTN0RlQtb0hHWDQ1YkVKY2hpbVZqd3pTNGZuaENvOA?oc=5",
-                "source": "PR Newswire Asia",
-                "publisherUrl": "https://en.prnasia.com/",
-                "publishedAt": "2026-12-14T01:00:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "55f68962670bd759cc8b",
-            "title": "Unreal Engine 5.9 has been released, featuring support for AI agents - Game World Observer",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdktzajB2elhJU1gwRVRjTm5jLUhXR3d1bFZHUHRmckF6d2YtOXRCQ3ZSTWJ5VW1yc2J6QU1TNG1OQjI5WW56OUtFbE9DNWZmSnVQZmpZTEYtcEN1VVdZNE5LRWlNTmp2RmJTX0pyRWtyTkJJcWdYR2ZyajRManlldmRXYUs2endnZVdHVlByVEUyNXduR2x2YldjRWVRSW9XZHBuTXpja2JYcl9M?oc=5",
-            "summary": "Unreal Engine 5.9 has been released, featuring support for AI agents Game World Observer",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-14T12:21:50.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T12:21:50.000Z",
-            "heat": 0.477,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Unreal Engine 5.9 has been released, featuring support for AI agents - Game World Observer",
-                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdktzajB2elhJU1gwRVRjTm5jLUhXR3d1bFZHUHRmckF6d2YtOXRCQ3ZSTWJ5VW1yc2J6QU1TNG1OQjI5WW56OUtFbE9DNWZmSnVQZmpZTEYtcEN1VVdZNE5LRWlNTmp2RmJTX0pyRWtyTkJJcWdYR2ZyajRManlldmRXYUs2endnZVdHVlByVEUyNXduR2x2YldjRWVRSW9XZHBuTXpja2JYcl9M?oc=5",
-                "source": "Game World Observer",
-                "publisherUrl": "https://gameworldobserver.com/",
-                "publishedAt": "2026-12-14T12:21:50.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "9fb46748cc201d33941d",
-            "title": "Path of Exile 2 1.0 guide: Essential tips for full release - Epic Games",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWndpM1IzcDl1cEJDM0N1TnpyZXk5UWFrclM3V0ZXNFZRN014MDdKX3pvQjhhVlROYlRUYnlCbGNPcmxVbjRLSHZFZlpTZ2ppMEJQY2ZWUXFvWjVHdWJ6STBqQVV4RUtiNjdkMXVQMThrSWZpX1d6cWYwQkpaVmllaGtYbkNHU0k?oc=5",
-            "summary": "Path of Exile 2 1.0 guide: Essential tips for full release Epic Games",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-14T12:07:52.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T12:05:06.000Z",
-            "heat": 0.473,
-            "participants": 1,
-            "reportCount": 2,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Path of Exile 2 1.0 guide: Essential tips for full release - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWndpM1IzcDl1cEJDM0N1TnpyZXk5UWFrclM3V0ZXNFZRN014MDdKX3pvQjhhVlROYlRUYnlCbGNPcmxVbjRLSHZFZlpTZ2ppMEJQY2ZWUXFvWjVHdWJ6STBqQVV4RUtiNjdkMXVQMThrSWZpX1d6cWYwQkpaVmllaGtYbkNHU0k?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-14T12:07:52.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "Path of Exile 2 1.0 guide: Essential tips for full release - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSUw5b0Eza1hlbU9GSTFZandwb2hkeEtETEJCR0FvNkM2RWxaYW9DRklNczBXaDduSERFT0VZX1draXk5WnJGTFF5VE1CN25DdHhkQlZhOW1SdFpTMmh0SjBzQUtaTTUxc09FWFRxVzdBLXh5bkUxYlItWkw?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-14T12:05:06.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "e30538190d469692196b",
-            "title": "Sensor Tower: Casual and Core Mobile Game Audiences Personas in the US in 2026 | GameDev Reports is powered by Mellow - Substack",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mT0E0VllDQ0FzZXpTWmJXNWFzeDRwdVBkSFd1RzlxVkNlZ0VTcXVrUFlfUVRmZ0o0VjhJdU1OVzZJVnFSMkJyS0Zyek9LaFFsR253a1prU1VWMllsSjY2dFZKS1pJSm8xSGZveE9hcnFCOFAxbVNhemhVZW5YUQ?oc=5",
-            "summary": "Sensor Tower: Casual and Core Mobile Game Audiences Personas in the US in 2026 | GameDev Reports is powered by Mellow Substack",
-            "actorIds": [
-              "sensor-tower"
-            ],
-            "tags": [
-              "休闲",
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-14T08:30:44.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T08:30:44.000Z",
-            "heat": 0.426,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Sensor Tower: Casual and Core Mobile Game Audiences Personas in the US in 2026 | GameDev Reports is powered by Mellow - Substack",
-                "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mT0E0VllDQ0FzZXpTWmJXNWFzeDRwdVBkSFd1RzlxVkNlZ0VTcXVrUFlfUVRmZ0o0VjhJdU1OVzZJVnFSMkJyS0Zyek9LaFFsR253a1prU1VWMllsSjY2dFZKS1pJSm8xSGZveE9hcnFCOFAxbVNhemhVZW5YUQ?oc=5",
-                "source": "Substack",
-                "publisherUrl": "https://gamedevreports.substack.com/",
-                "publishedAt": "2026-12-14T08:30:44.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "00ece397811d1598c281",
-            "title": "侦探推理主题大世界动作冒险RPG《白银之城》现已上线！#白银之城 ##游戏#4399游戏盒#白银之城的拉比林斯 - Sohu",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONXpFQXFrQUJXRXMtVVc2ZlVDeDdoRENZQUNNaS1USmhyZDlBOGRqc2RnSnUtU2xJNlA4WkxPYnZhT3M2UHpBZkJkdUFtTTJNdnJHcXpqU3p0cUdPMW9USUs0SG9RcVdQM3RQdjVjOWpteVhlOXdZNXlpTDZXb0V0WkhsbW5nd1dFYXVOWA?oc=5",
-            "summary": "侦探推理主题大世界动作冒险RPG《白银之城》现已上线！#白银之城 ##游戏#4399游戏盒#白银之城的拉比林斯 Sohu",
-            "actorIds": [
-              "4399"
-            ],
-            "tags": [
-              "行业",
-              "小游戏",
-              "手游"
-            ],
-            "publishedAt": "2026-12-14T07:26:36.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T07:26:36.000Z",
-            "heat": 0.413,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "侦探推理主题大世界动作冒险RPG《白银之城》现已上线！#白银之城 ##游戏#4399游戏盒#白银之城的拉比林斯 - Sohu",
-                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONXpFQXFrQUJXRXMtVVc2ZlVDeDdoRENZQUNNaS1USmhyZDlBOGRqc2RnSnUtU2xJNlA4WkxPYnZhT3M2UHpBZkJkdUFtTTJNdnJHcXpqU3p0cUdPMW9USUs0SG9RcVdQM3RQdjVjOWpteVhlOXdZNXlpTDZXb0V0WkhsbW5nd1dFYXVOWA?oc=5",
-                "source": "Sohu",
-                "publisherUrl": "https://m.sohu.com/",
-                "publishedAt": "2026-12-14T07:26:36.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "8d14a0359d7cb5d6bd25",
-            "title": "Supercent Officially Launches AI Microdrama Platform 'HypeReels' - Inven Global",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSFNubjVEUmJoZUdxcFBhNWdaRFBXRzRCRXFaZnFnTkg4SFNROExBdnhjanpVeUk0MV80MHFtNFhTX0xDVkFFVEZJS05obkF6UkJUaDM2VHgxQzlKcWxxM3ZPV3o0VWtqMHJub3A4M2JoZE9BUHcta1ViYlY5VU9KUFRKWWF3RE5sejdDV2lKM3U3VGlLTkJkRFByRjNnZlIzMjJuN2hfS0Y?oc=5",
-            "summary": "Supercent Officially Launches AI Microdrama Platform 'HypeReels' Inven Global",
-            "actorIds": [
-              "supercent"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "休闲",
-              "手游",
-              "买量"
-            ],
-            "publishedAt": "2026-12-14T07:26:24.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T07:26:24.000Z",
-            "heat": 0.413,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Supercent Officially Launches AI Microdrama Platform 'HypeReels' - Inven Global",
-                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSFNubjVEUmJoZUdxcFBhNWdaRFBXRzRCRXFaZnFnTkg4SFNROExBdnhjanpVeUk0MV80MHFtNFhTX0xDVkFFVEZJS05obkF6UkJUaDM2VHgxQzlKcWxxM3ZPV3o0VWtqMHJub3A4M2JoZE9BUHcta1ViYlY5VU9KUFRKWWF3RE5sejdDV2lKM3U3VGlLTkJkRFByRjNnZlIzMjJuN2hfS0Y?oc=5",
-                "source": "Inven Global",
-                "publisherUrl": "https://www.invenglobal.com/",
-                "publishedAt": "2026-12-14T07:26:24.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "12be9f5354356aa73f2b",
-            "title": "Epic Games Officially Releases Unreal Engine 5.9 - Inven Global",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW?oc=5",
-            "summary": "Epic Games Officially Releases Unreal Engine 5.9 Inven Global",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-14T06:41:23.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T06:41:23.000Z",
-            "heat": 0.405,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Epic Games Officially Releases Unreal Engine 5.9 - Inven Global",
-                "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmlxemJxY0p3c2YtZkIyWndmMkFRXzRNd2o0QllyXzhKaENSYTlGOTcyYko5U21Gb19CQlRHZWlqUHo4alR6MFZiZE1KUTczY3pDS3lXNWVWTVMwQWxMRF8xQ09MSFMxRms4QnVCQkRDS2ZRX2wwOE9WaG9lWDFERjg3bXZxTHhJUEdkdE1WWW82UWJW?oc=5",
-                "source": "Inven Global",
-                "publisherUrl": "https://www.invenglobal.com/",
-                "publishedAt": "2026-12-14T06:41:23.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "7b29b0360f52291b340b",
-            "title": "Scale your subscriptions with Group Purchases",
-            "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
-            "summary": "Bring your app’s subscription to more people with groups. Starting today, subscribers can buy multiple seats of your auto-renewable subscription in a single Apple In-App Purchase, then invite others to join.",
-            "actorIds": [
-              "apple-appstore"
-            ],
-            "tags": [
-              "行业",
-              "手游",
-              "技术工具"
-            ],
-            "publishedAt": "2026-12-14T17:00:52.000Z",
-            "discoveredAt": "2026-12-14T22:24:30.724Z",
-            "firstAt": "2026-12-14T17:00:52.000Z",
-            "heat": 0.545,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Scale your subscriptions with Group Purchases",
-                "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
-                "source": "Apple App Store 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T17:00:52.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          }
-        ],
-        "briefs": [
-          {
-            "id": "1063eb42dfaefb1855a6",
-            "title": "Migrate your current users to a new app with App Replacement",
-            "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
-            "summary": "Starting with iOS 27.2 and iPadOS 27.2, App Replacement lets you move your existing users to a new replacement app with the same purpose and functionality.",
-            "actorIds": [
-              "apple-appstore"
-            ],
-            "tags": [
-              "行业",
-              "手游",
-              "技术工具"
-            ],
-            "publishedAt": "2026-12-14T17:00:24.000Z",
-            "discoveredAt": "2026-12-14T22:24:30.724Z",
-            "firstAt": "2026-12-14T17:00:24.000Z",
-            "heat": 0.545,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Migrate your current users to a new app with App Replacement",
-                "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
-                "source": "Apple App Store 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T17:00:24.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "2271f2ff5b586b121151",
-            "title": "Behind the scenes of Outbound’s Meet the Locals update, out today on PS5",
-            "url": "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/",
-            "summary": "Hey everyone, we hope you’ve been well and the festive cheer is already starting to creep up on you! Since Outbound arrived back in May, we’ve been reading your comments, reviews, and feedback about life on the open road: thank you so much",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-14T15:00:47.000Z",
-            "discoveredAt": "2026-12-14T22:24:30.724Z",
-            "firstAt": "2026-12-14T15:00:47.000Z",
-            "heat": 0.514,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Behind the scenes of Outbound’s Meet the Locals update, out today on PS5",
-                "url": "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T15:00:47.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "0c40c2c310634497f0ae",
-            "title": "Grab Your Fireteam – Firefight Is Back in Halo: Campaign Evolved on December 15",
-            "url": "https://news.xbox.com/en-us/2026/12/14/halo-campaign-evolved-firefight-release-date/",
-            "summary": "Some of the best Halo moments don’t happen in a cutscene. They happen when somebody on your team shouts “Phantom!” and all four of you realize, at the exact same moment, that nobody has any grenades left. That feeling is back. Firefight, Ha",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-14T14:00:00.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T14:00:00.000Z",
-            "heat": 0.5,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Grab Your Fireteam – Firefight Is Back in Halo: Campaign Evolved on December 15",
-                "url": "https://news.xbox.com/en-us/2026/12/14/halo-campaign-evolved-firefight-release-date/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-14T14:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "ef07d9523f54372be0d6",
-            "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
-            "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
-            "summary": "Nintendo is seemingly taking steps to block the low-effort, low-quality shovelware and copycat games that have plagued the Switch and Switch 2 eShop for years now. Read more",
-            "actorIds": [
-              "nintendo"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-14T18:31:00.000Z",
-            "discoveredAt": "2026-12-14T22:24:23.837Z",
-            "firstAt": "2026-12-14T18:31:00.000Z",
-            "heat": 0.569,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
-                "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-14T18:31:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "b230400669f618dedf71",
-            "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+            "id": "gh1215-1",
+            "title": "任天堂 eShop 将收紧重复和误导性内容的上架要求",
+            "summary": "任天堂，GamesIndustry.biz（媒体），12月14日。据媒体转述开发者门户，规则从 2027 年 1 月 6 日起覆盖届时在售和后续内容。做同玩法变体时，优先核对商店演示、核心交互和关卡差异。该规则针对任天堂平台。",
             "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-            "summary": "Nintendo has introduced new content guidelines for the Nintendo eShop targeting low-quality, misleading, and copycat games. Read more",
+            "publishedAt": "2026-12-14T18:13:10.000Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-14T18:13:10.000Z",
             "actorIds": [
               "nintendo"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-14T18:13:10.000Z",
-            "discoveredAt": "2026-12-14T22:24:23.518Z",
-            "firstAt": "2026-12-14T18:13:10.000Z",
-            "heat": 0.564,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+                "title": "任天堂 eShop 将收紧重复和误导性内容的上架要求",
                 "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-                "source": "GamesIndustry.biz",
+                "source": "GamesIndustry.biz（媒体）",
                 "publishedAt": "2026-12-14T18:13:10.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "c44801977d050e6f5633",
-            "title": "Squad Busters Shutdown: Supercell Servers Closed, No Offline Mode, Only 2025 Purchases Transferred - Tech Times",
-            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONlppS29FN3hQSUFhdkxySUZYWnlBQmZ2cGphQVVta3UyTDBPeFo0MG1xTEZxSW56dDBXMUt1dXBob080X3REV2EwTXgxa2FNYWVvdEIwUXM2c3hzQ1IzSlRILXhDN29zZ01fdVRDdnh6LU5YaDBSMl9LLUx4Wk1ITVRFMjFOdFlzU3ItVXNaaV91NGxTcEd6eUhQV1lwYndKa2o3S2RZX2xUdUcyV3lINUdJcUxxNHNLVnBiU09DQlc0ODZNeXlPWmlUcmNDS1JGRzdRXzJmbmFZOGd3dEZwVnVqR0Q?oc=5",
-            "summary": "Squad Busters Shutdown: Supercell Servers Closed, No Offline Mode, Only 2025 Purchases Transferred Tech Times",
+            "id": "gh1215-2",
+            "title": "苹果公布替代应用的数据迁移流程",
+            "summary": "Apple，Apple Developer（官方），12月14日。从 iOS 和 iPadOS 27.2 起，同一开发者账号下用途与功能基本相同的应用可申请权限。用户确认迁移后，旧应用会被移除。对奖励产品，需额外校验服务端余额和待处理订单。",
+            "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+            "publishedAt": "2026-12-14T17:00:24.000Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-14T17:00:24.000Z",
             "actorIds": [
-              "supercell"
+              "apple-appstore"
             ],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-14T17:01:51.000Z",
-            "discoveredAt": "2026-12-14T22:24:30.724Z",
-            "firstAt": "2026-12-14T17:01:51.000Z",
-            "heat": 0.545,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Squad Busters Shutdown: Supercell Servers Closed, No Offline Mode, Only 2025 Purchases Transferred - Tech Times",
-                "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONlppS29FN3hQSUFhdkxySUZYWnlBQmZ2cGphQVVta3UyTDBPeFo0MG1xTEZxSW56dDBXMUt1dXBob080X3REV2EwTXgxa2FNYWVvdEIwUXM2c3hzQ1IzSlRILXhDN29zZ01fdVRDdnh6LU5YaDBSMl9LLUx4Wk1ITVRFMjFOdFlzU3ItVXNaaV91NGxTcEd6eUhQV1lwYndKa2o3S2RZX2xUdUcyV3lINUdJcUxxNHNLVnBiU09DQlc0ODZNeXlPWmlUcmNDS1JGRzdRXzJmbmFZOGd3dEZwVnVqR0Q?oc=5",
-                "source": "Tech Times",
-                "publisherUrl": "https://www.techtimes.com/",
-                "publishedAt": "2026-12-14T17:01:51.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "title": "苹果公布替代应用的数据迁移流程",
+                "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+                "source": "Apple Developer（官方）",
+                "publishedAt": "2026-12-14T17:00:24.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "5f05cc851d2f06ed31ad",
-            "title": "New games showcase Discovery Games Week to take place in February 2027",
+            "id": "gh1215-3",
+            "title": "苹果订阅支持一次购买多个席位",
+            "summary": "Apple，Apple Developer（官方），12月14日。购买人可邀请成员和重新分配席位，成员使用自己的 Apple 账号。若设计多人订阅，需要区分个人进度和共享权益，尤其要说明退出后哪些奖励还保留。",
+            "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+            "publishedAt": "2026-12-14T17:00:52.000Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-14T17:00:52.000Z",
+            "actorIds": [
+              "apple-appstore"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "苹果订阅支持一次购买多个席位",
+                "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+                "source": "Apple Developer（官方）",
+                "publishedAt": "2026-12-14T17:00:52.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1215-4",
+            "title": "媒体追踪 Scopely 入股《Godforge》团队",
+            "summary": "Scopely 与 Fateless，Mobilegamer.biz（媒体），12月14日。交易在 10 月已向社群披露。12 月 14 日报道根据新增股份推算约 1400 万美元，前提是 Scopely 独自认购全部新股，金额未获独立确认。可研究攻略社区如何为新品积累首批玩家。",
+            "url": "https://mobilegamer.biz/scopely-has-quietly-bought-a-stake-in-godforge-maker-fateless/",
+            "publishedAt": "2026-12-14T15:29:29Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-14T15:29:29Z",
+            "actorIds": [
+              "scopely"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "媒体追踪 Scopely 入股《Godforge》团队",
+                "url": "https://mobilegamer.biz/scopely-has-quietly-bought-a-stake-in-godforge-maker-fateless/",
+                "source": "Mobilegamer.biz（媒体）",
+                "publishedAt": "2026-12-14T15:29:29Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1215-5",
+            "title": "《Cast n Chill》将于 12 月 21 日登陆 PS5",
+            "summary": "Wombat Brawler，PlayStation Blog（官方），12月15日。玩家能卖鱼升级装备、补全鱼类图鉴，也能修小屋和养鱼。适合观察短局收益如何同时推动即时升级和长期收藏。",
+            "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+            "publishedAt": "2026-12-15T13:00:10.000Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-15T13:00:10.000Z",
+            "actorIds": [
+              "playstation"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Cast n Chill》将于 12 月 21 日登陆 PS5",
+                "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+                "source": "PlayStation Blog（官方）",
+                "publishedAt": "2026-12-15T13:00:10.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1215-6",
+            "title": "Immens 展示 AI 游戏引擎，计划明年开放抢先体验",
+            "summary": "Immens，GamesIndustry.biz（媒体），12月14日。团队公布首段预告和早期投资消息，金额未公开。评估这类工具时，可用同一关卡连续修改三次，观察已有参数能否保留。预告无法证明量产效率。",
+            "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+            "publishedAt": "2026-12-14T14:59:30.000Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-14T14:59:30.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "Immens 展示 AI 游戏引擎，计划明年开放抢先体验",
+                "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+                "source": "GamesIndustry.biz（媒体）",
+                "publishedAt": "2026-12-14T14:59:30.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1215-7",
+            "title": "Discovery Days Games Week 公布明年 2 月展示计划",
+            "summary": "Player.gg、The MIX 等，GamesIndustry.biz（媒体），12月14日。活动拟于 2027 年 2 月 22 日当周举行，结合直播与人工选品。可以用同一份短试玩比较主播讲解和静音演示，确认核心目标是否容易看懂。",
             "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
-            "summary": "A new event has been announced to fill the gap left by the cancellation of February 2027's Steam Next Fest . Discovery Days Games Week is a team-up between Looking For Game's Lucy James, discovery platform players.gg and the existing MIX (M",
+            "publishedAt": "2026-12-14T17:00:00.000Z",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-14T17:00:00.000Z",
             "actorIds": [
               "steam"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-14T17:00:00.000Z",
-            "discoveredAt": "2026-12-14T22:24:23.519Z",
-            "firstAt": "2026-12-14T17:00:00.000Z",
-            "heat": 0.545,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "New games showcase Discovery Games Week to take place in February 2027",
+                "title": "Discovery Days Games Week 公布明年 2 月展示计划",
                 "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
-                "source": "GamesIndustry.biz",
+                "source": "GamesIndustry.biz（媒体）",
                 "publishedAt": "2026-12-14T17:00:00.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
+            ]
+          }
+        ],
+        "briefs": [
           {
-            "id": "cfef4019cc00717ce241",
-            "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
-            "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-            "summary": "AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has debuted its first trailer , and announced an unspecified level of investment from \"game and tech partn",
+            "id": "gh1215-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "今天优先看两款奖励产品。Mahjong Clash 进入美国 iOS 免费榜前 20。LINE 动物旅行在日本安卓端升了 7 位，iOS 端降了 4 位。另一个值得跟踪的变化是 Roblox 把广告放进加载过程。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-15.html",
+            "publishedAt": "2026-12-15T14:07:53.846948+00:00",
+            "discoveredAt": "2026-12-15T14:07:53.846948+00:00",
+            "firstAt": "2026-12-15T08:46:40.000Z",
             "actorIds": [
-              "epicgames"
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
             ],
             "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-14T14:59:30.000Z",
-            "discoveredAt": "2026-12-14T22:24:23.519Z",
-            "firstAt": "2026-12-14T14:59:30.000Z",
-            "heat": 0.514,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
-                "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-                "source": "GamesIndustry.biz",
-                "publishedAt": "2026-12-14T14:59:30.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-15.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-15T14:07:53.846948+00:00",
+                "evidenceType": "榜位对照和实测建议"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "9607838ab4da695539ff",
-            "title": "Jobs digest: moves and promotions at Scopely, Nexon, Roblox, Apple, SciPlay, AppLovin, more - Mobilegamer.biz",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2Zyd0lzY1N4cGtTeHVKRmRFamdoVzdYVElCNzZUYjlaYkdvYXJXQmhwNGNVSFd4RGhqS1FlZmxZcDRrOVI2T3Z1SEtfZEtKbEpOYzhDOHZaYVdTcXFyVDhRenNMVEdHaXAxYWtOWlRrTXg0V0pkRlVPcDMwUjRydko0X1JDOVZVR242emRGRFBVbVhvUm43YmtyREFmaTlWMXRGdmhjdHdMcmJaNnhIQkpLWQ?oc=5",
-            "summary": "Jobs digest: moves and promotions at Scopely, Nexon, Roblox, Apple, SciPlay, AppLovin, more Mobilegamer.biz",
-            "actorIds": [
-              "applovin",
-              "scopely",
-              "roblox"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量",
-              "手游",
-              "技术工具",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-14T12:44:29.000Z",
-            "discoveredAt": "2026-12-14T14:08:46.648Z",
-            "firstAt": "2026-12-14T12:44:29.000Z",
-            "heat": 0.482,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Jobs digest: moves and promotions at Scopely, Nexon, Roblox, Apple, SciPlay, AppLovin, more - Mobilegamer.biz",
-                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2Zyd0lzY1N4cGtTeHVKRmRFamdoVzdYVElCNzZUYjlaYkdvYXJXQmhwNGNVSFd4RGhqS1FlZmxZcDRrOVI2T3Z1SEtfZEtKbEpOYzhDOHZaYVdTcXFyVDhRenNMVEdHaXAxYWtOWlRrTXg0V0pkRlVPcDMwUjRydko0X1JDOVZVR242emRGRFBVbVhvUm43YmtyREFmaTlWMXRGdmhjdHdMcmJaNnhIQkpLWQ?oc=5",
-                "source": "Mobilegamer.biz",
-                "publisherUrl": "https://mobilegamer.biz/",
-                "publishedAt": "2026-12-14T12:44:29.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "746be1635432f66ea993",
-            "title": "How FarmVille Took Over Facebook—and What Went Wrong | Zynga Founder Mark Pincus - Howl.Link",
-            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85aW1ZUnF1ZjlUOUQydmFnOVNod2lQZWFXa05sdnFlWEMyVGNSUHVORnlRejhSaHEzR1hZ?oc=5",
-            "summary": "How FarmVille Took Over Facebook—and What Went Wrong | Zynga Founder Mark Pincus Howl.Link",
-            "actorIds": [
-              "zynga"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-14T11:00:11.000Z",
-            "discoveredAt": "2026-12-15T14:01:29.521Z",
-            "firstAt": "2026-12-14T11:00:11.000Z",
-            "heat": 0.458,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "How FarmVille Took Over Facebook—and What Went Wrong | Zynga Founder Mark Pincus - Howl.Link",
-                "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85aW1ZUnF1ZjlUOUQydmFnOVNod2lQZWFXa05sdnFlWEMyVGNSUHVORnlRejhSaHEzR1hZ?oc=5",
-                "source": "Howl.Link",
-                "publisherUrl": "https://t.co/",
-                "publishedAt": "2026-12-14T11:00:11.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
         "quiet": false
