@@ -104415,6 +104415,36 @@
                 "evidenceType": "已核对发布内容"
               }
             ]
+          },
+          {
+            "id": "gh1216-7",
+            "title": "《Pragmata》累计销量突破 300 万份",
+            "summary": "Capcom，PC Gamer（媒体），12月16日。媒体引述发行商公告，7 月已超过 250 万份。这是累计售出份数。研究融合玩法时，可以对比单独教学与直接组合两个操作，记录首场失败后玩家能否解释原因。",
+            "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
+            "publishedAt": "2026-12-16T11:38:46.000Z",
+            "discoveredAt": "2026-12-16T14:08:18.036748+00:00",
+            "firstAt": "2026-12-16T11:38:46.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Pragmata》累计销量突破 300 万份",
+                "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-16T11:38:46.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
           }
         ],
         "briefs": [
@@ -104454,7 +104484,8 @@
             ]
           }
         ],
-        "quiet": false
+        "quiet": false,
+        "editorialVerified": true
       },
       {
         "date": "2026-12-15",
