@@ -104253,785 +104253,307 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-17",
-        "publishedAt": "2026-12-17T01:00:00.000Z",
-        "generatedAt": "2026-12-17T07:11:50.014Z",
-        "windowStart": "2026-12-16T01:00:00.000Z",
-        "windowEnd": "2026-12-17T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-16T14:00:00Z",
+        "windowEnd": "2026-12-17T14:00:00Z",
+        "publishedAt": "2026-12-18T03:01:41.638513+00:00",
+        "generatedAt": "2026-12-18T03:01:41.638513+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-17T07:11:42.970Z",
         "entries": [
           {
-            "id": "5dabfb6984a35abffb8a",
-            "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
-            "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
-            "summary": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen in the latest trailer. Please watch to discover the game’s ne",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-17T00:30:00.000Z",
-            "discoveredAt": "2026-12-17T00:54:35.305Z",
-            "firstAt": "2026-12-17T00:30:00.000Z",
-            "heat": 0.824,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
-                "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-17T00:30:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "6c31ab37153571d99efa",
-            "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
-            "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-            "summary": "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily’s evil schemes in his fight for everlasting peace. On December 17, the Blue Bomber celebrates his 39th anniversary, continuing to comm",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-16T22:31:16.000Z",
-            "discoveredAt": "2026-12-17T00:54:35.305Z",
-            "firstAt": "2026-12-16T22:31:16.000Z",
-            "heat": 0.778,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
-                "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-16T22:31:16.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "17b40e0c8d14bbfdec77",
-            "title": "AppLovin offers $1.5 billion to acquire ad tech firm Criteo - TheDesk.net",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWhwbzNEX0Q0RXM0Sm1DYnhhblRnMlhKY192NFR5WlJDOGFNZE5mZWJaTWNfS2ZRSEg4OTJMOG5wN3ktMEU2YUdQYW9GaWM3T3RuZ3RiZWZnLU1BSzJjRVRlUkhsZFRjVjFkblk2d3lhLWtSZ2VzX0Foam5DRkc2dVJEWU1GbGFOa1FSU2VjQXE?oc=5",
-            "summary": "AppLovin offers $1.5 billion to acquire ad tech firm Criteo TheDesk.net",
-            "actorIds": [
-              "applovin"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-16T17:53:19.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T17:53:19.000Z",
-            "heat": 0.681,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "AppLovin offers $1.5 billion to acquire ad tech firm Criteo - TheDesk.net",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWhwbzNEX0Q0RXM0Sm1DYnhhblRnMlhKY192NFR5WlJDOGFNZE5mZWJaTWNfS2ZRSEg4OTJMOG5wN3ktMEU2YUdQYW9GaWM3T3RuZ3RiZWZnLU1BSzJjRVRlUkhsZFRjVjFkblk2d3lhLWtSZ2VzX0Foam5DRkc2dVJEWU1GbGFOa1FSU2VjQXE?oc=5",
-                "source": "TheDesk.net",
-                "publisherUrl": "https://thedesk.net/",
-                "publishedAt": "2026-12-16T17:53:19.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "0a2607371c77db6f996e",
-            "title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9Ma1RRalpZdWNwdDBkLVphaXJVTkZyNktaa2RfbEItZlV6UEU3bERSS25KUjI3OWlLaEVqYmoyc3ZYdFRZVEE3VjFVTzlkbWZLNlBiRHFXRUxxUmZEYW5MZkE5YzdlUGxpY0kzSWR1NWw4SHloaXM4VjVZT3lVeVNzVUV4NE1uREF4REZxSm9sY0tEcTYwZEhTYU5rWS0tRkdubjYzZEJqWGZfYVhVaDdNQQ?oc=5",
-            "summary": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update Epic Games",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-16T16:36:50.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T16:36:50.000Z",
-            "heat": 0.656,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9Ma1RRalpZdWNwdDBkLVphaXJVTkZyNktaa2RfbEItZlV6UEU3bERSS25KUjI3OWlLaEVqYmoyc3ZYdFRZVEE3VjFVTzlkbWZLNlBiRHFXRUxxUmZEYW5MZkE5YzdlUGxpY0kzSWR1NWw4SHloaXM4VjVZT3lVeVNzVUV4NE1uREF4REZxSm9sY0tEcTYwZEhTYU5rWS0tRkdubjYzZEJqWGZfYVhVaDdNQQ?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-16T16:36:50.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "72811cc3825686798f63",
-            "title": "AppLovin To Acquire Criteo For $1.5 Billion - AdExchanger",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOW91SkJKeWg2cm5GdnhqVW5ramlUdlgxSjloZkJla1BTcm5NM1B0QlpCeEZtbGdLWE1zWHhwWkdndjhpQjMzUWpZUFg5SjVkOUVvckdIeEFub3VvTTBxOWVQaXR6QUpyUFhMSDRBdjd1Vmx1cGpQWEwybVI1dWlsQ3NJRlBsdms?oc=5",
-            "summary": "AppLovin To Acquire Criteo For $1.5 Billion AdExchanger",
-            "actorIds": [
-              "applovin"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-16T15:52:02.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T15:52:02.000Z",
-            "heat": 0.642,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "AppLovin To Acquire Criteo For $1.5 Billion - AdExchanger",
-                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOW91SkJKeWg2cm5GdnhqVW5ramlUdlgxSjloZkJla1BTcm5NM1B0QlpCeEZtbGdLWE1zWHhwWkdndjhpQjMzUWpZUFg5SjVkOUVvckdIeEFub3VvTTBxOWVQaXR6QUpyUFhMSDRBdjd1Vmx1cGpQWEwybVI1dWlsQ3NJRlBsdms?oc=5",
-                "source": "AdExchanger",
-                "publisherUrl": "https://www.adexchanger.com/",
-                "publishedAt": "2026-12-16T15:52:02.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "c4decca4b8b70379afaa",
-            "title": "Path of Exile 2 devs fix 1.0 mission that was “just too hard,” adjust 2 classes, restore deactivated uniques, and more in massive post-launch update - GamesRadar+",
-            "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTG92b0o2THhmVDVnU3lLYmEzVUpwT2dNZFNHTHUycjlxSWhtbmNIVmJ0dFVLb1lfWXYtS0VJMGhDcW96NW02SUFWTTc0LWx6eU1Dc296ZUktSjFkUG1PTFRublh3M0xRR2plVDFIQVF0RVIyczd1dlBkQ2RUZjVqbzdwSmlUbkVacjRFeUlDckRtTklGNDRaSGRhQzdoZkxHV2RHMFp5QklRNW1aRno3QzJqbklUM1hOM24zSko1Z3ozcXNpWHdiNmV5VHZsenAyNUswTEpJWVRteUNmVV9ZNzQzVkpwTm1aaU42RlRPa0xBWlNYcE5COVlmSGhWTVdZejlTeHlmaHRKMkVPbm1YQUpCcVlXNkE?oc=5",
-            "summary": "Path of Exile 2 devs fix 1.0 mission that was “just too hard,” adjust 2 classes, restore deactivated uniques, and more in massive post-launch update GamesRadar+",
-            "actorIds": [
-              "adjust"
-            ],
-            "tags": [
-              "行业",
-              "买量"
-            ],
-            "publishedAt": "2026-12-16T15:11:25.000Z",
-            "discoveredAt": "2026-12-17T00:54:35.305Z",
-            "firstAt": "2026-12-16T15:11:25.000Z",
-            "heat": 0.63,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Path of Exile 2 devs fix 1.0 mission that was “just too hard,” adjust 2 classes, restore deactivated uniques, and more in massive post-launch update - GamesRadar+",
-                "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTG92b0o2THhmVDVnU3lLYmEzVUpwT2dNZFNHTHUycjlxSWhtbmNIVmJ0dFVLb1lfWXYtS0VJMGhDcW96NW02SUFWTTc0LWx6eU1Dc296ZUktSjFkUG1PTFRublh3M0xRR2plVDFIQVF0RVIyczd1dlBkQ2RUZjVqbzdwSmlUbkVacjRFeUlDckRtTklGNDRaSGRhQzdoZkxHV2RHMFp5QklRNW1aRno3QzJqbklUM1hOM24zSko1Z3ozcXNpWHdiNmV5VHZsenAyNUswTEpJWVRteUNmVV9ZNzQzVkpwTm1aaU42RlRPa0xBWlNYcE5COVlmSGhWTVdZejlTeHlmaHRKMkVPbm1YQUpCcVlXNkE?oc=5",
-                "source": "GamesRadar+",
-                "publisherUrl": "https://www.gamesradar.com/",
-                "publishedAt": "2026-12-16T15:11:25.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "a9a347ed13b2d4ceddbd",
-            "title": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business - Business Wire",
-            "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM1FqYVNXcGNIeE85SDg0R0VsbUxfdF9KQmRITU1mWnVyampoVGExUl9Xb01kN0FqQzNFZlUzcHl3U0t0YVFoT2xIbGFsTmNhZlU2VFhKa3VDWEEzZXNxczREOTF5YlQ0VksycUFRaDgzcG9iaU9obVp3VGEyU0NldXpvUF9lSHNVRE5ONHN0Vm5zdjJUU0FuU3VpXzBOWWZHZlFOS010ZlJLbnE5SWRIZVFVTzdjR284Q2FmVjBzRFJsbk1qSWtfN2dHRTJFUDJhYVplc2dCMzlwYm13bnRkaklzZ29UTnRsWW94RklsYlo0RkNnTEh0cWducllPcmhvUkFXTHZLSk44bXhfVnQtcnplakgyMWxIemc?oc=5",
-            "summary": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business Business Wire",
-            "actorIds": [
-              "applovin"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-16T13:05:43.000Z",
-            "discoveredAt": "2026-12-16T14:04:31.962Z",
-            "firstAt": "2026-12-16T13:05:43.000Z",
-            "heat": 0.593,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business - Business Wire",
-                "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM1FqYVNXcGNIeE85SDg0R0VsbUxfdF9KQmRITU1mWnVyampoVGExUl9Xb01kN0FqQzNFZlUzcHl3U0t0YVFoT2xIbGFsTmNhZlU2VFhKa3VDWEEzZXNxczREOTF5YlQ0VksycUFRaDgzcG9iaU9obVp3VGEyU0NldXpvUF9lSHNVRE5ONHN0Vm5zdjJUU0FuU3VpXzBOWWZHZlFOS010ZlJLbnE5SWRIZVFVTzdjR284Q2FmVjBzRFJsbk1qSWtfN2dHRTJFUDJhYVplc2dCMzlwYm13bnRkaklzZ29UTnRsWW94RklsYlo0RkNnTEh0cWducllPcmhvUkFXTHZLSk44bXhfVnQtcnplakgyMWxIemc?oc=5",
-                "source": "Business Wire",
-                "publisherUrl": "https://www.businesswire.com/",
-                "publishedAt": "2026-12-16T13:05:43.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "a35c17db3c390edfda8e",
-            "title": "Angry Birds Launches a Plethora of New Updates & Crossovers - Bleeding Cool News",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ1p0VFBJYnlybENxa1E4b3BvcU5iVzlPLWZzblZ1eER2UTViclEzVTY1SV9XV3hiR3NfTjRWMTBnczJjaGhsU1liN094eFRodmJWRHI0WlRHYlVmb1g5ZzZuaWh5OEJ5RElYQ0FJOU1SMXZacW5TdlhrYlgxOS1nZUhnNDVBUnk2TkZMZ3p1Z0doNTA?oc=5",
-            "summary": "Angry Birds Launches a Plethora of New Updates & Crossovers Bleeding Cool News",
-            "actorIds": [
-              "rovio"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-16T12:12:11.000Z",
-            "discoveredAt": "2026-12-16T14:04:31.962Z",
-            "firstAt": "2026-12-16T12:12:11.000Z",
-            "heat": 0.578,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Angry Birds Launches a Plethora of New Updates & Crossovers - Bleeding Cool News",
-                "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ1p0VFBJYnlybENxa1E4b3BvcU5iVzlPLWZzblZ1eER2UTViclEzVTY1SV9XV3hiR3NfTjRWMTBnczJjaGhsU1liN094eFRodmJWRHI0WlRHYlVmb1g5ZzZuaWh5OEJ5RElYQ0FJOU1SMXZacW5TdlhrYlgxOS1nZUhnNDVBUnk2TkZMZ3p1Z0doNTA?oc=5",
-                "source": "Bleeding Cool News",
-                "publisherUrl": "https://bleedingcool.com/",
-                "publishedAt": "2026-12-16T12:12:11.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "e6d3a21e9be6eb5e4911",
-            "title": "Can You Play Brawl Stars on PC? What Supercell Supports - Windows Report",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUldUOXRYQjEteUg0OHdZdG1sT3RfSkRZNnVLOW94M3ZMY3NqNW9GWGtJSWt5c0NmTWM0Mlg3aHRyS3JNb3NrbXdyODRTdlRqT0hNc1RCZlNId044ZjR0ajhjRG1oRnE2?oc=5",
-            "summary": "Can You Play Brawl Stars on PC? What Supercell Supports Windows Report",
-            "actorIds": [
-              "supercell"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-16T08:50:19.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T08:50:19.000Z",
-            "heat": 0.524,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Can You Play Brawl Stars on PC? What Supercell Supports - Windows Report",
-                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUldUOXRYQjEteUg0OHdZdG1sT3RfSkRZNnVLOW94M3ZMY3NqNW9GWGtJSWt5c0NmTWM0Mlg3aHRyS3JNb3NrbXdyODRTdlRqT0hNc1RCZlNId044ZjR0ajhjRG1oRnE2?oc=5",
-                "source": "Windows Report",
-                "publisherUrl": "https://windowsreport.com/",
-                "publishedAt": "2026-12-16T08:50:19.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "7e7864cc66a1daf96905",
-            "title": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》官宣 12 月 24 日停服，上线约 16 个月 - 新浪财经",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TMUF0NTRaaVJrS0U4ODhaN0w0QWQ3eEF0c3BMQS1SQnV2OUVpN0RYUWd6NE5HdGdUWndZVW41SnVIRDdwemNhRFc1cTVkS1N3T0pCbkV4bHlhQjVmaUtvUXo2WklGQVJqRlFyRnQtZHJ6TXd4Vi1ZQkthb1NrY28?oc=5",
-            "summary": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》官宣 12 月 24 日停服，上线约 16 个月 新浪财经",
-            "actorIds": [
-              "mihoyo"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-16T06:43:15.000Z",
-            "discoveredAt": "2026-12-17T07:11:50.014Z",
-            "firstAt": "2026-12-16T06:43:15.000Z",
-            "heat": 0.493,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》官宣 12 月 24 日停服，上线约 16 个月 - 新浪财经",
-                "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TMUF0NTRaaVJrS0U4ODhaN0w0QWQ3eEF0c3BMQS1SQnV2OUVpN0RYUWd6NE5HdGdUWndZVW41SnVIRDdwemNhRFc1cTVkS1N3T0pCbkV4bHlhQjVmaUtvUXo2WklGQVJqRlFyRnQtZHJ6TXd4Vi1ZQkthb1NrY28?oc=5",
-                "source": "新浪财经",
-                "publisherUrl": "https://finance.sina.com.cn/",
-                "publishedAt": "2026-12-16T06:43:15.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "4d80a4bf94e2b7c8e8cb",
-            "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-            "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-            "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
-            "actorIds": [
-              "google-ads"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-16T20:00:00.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T20:00:00.000Z",
-            "heat": 0.724,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-                "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-                "source": "Google Ads 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-16T20:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "4fe46cc8d7eedf51323c",
-            "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
-            "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
-            "summary": "Somewhere in Roumen, a small harbor town in the world of Isya, a Slime is bouncing around the same patch of grass it has been bouncing around since day one. Over the years, it has greeted millions of new adventurers. Almost everyone clicked",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-16T17:30:00.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T17:30:00.000Z",
-            "heat": 0.673,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
-                "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-16T17:30:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          }
-        ],
-        "briefs": [
-          {
-            "id": "be63b300ffac4b335423",
-            "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
-            "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
-            "summary": "Whether your holiday plans are all ship-shape or you’re still trying to untangle the decorations, be sure to slot Sea of Thieves into your seasonal schedule this week, as its annual Festival of Giving begins tomorrow, December 17, and bring",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-16T17:00:00.000Z",
-            "discoveredAt": "2026-12-17T00:54:35.305Z",
-            "firstAt": "2026-12-16T17:00:00.000Z",
-            "heat": 0.664,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
-                "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-16T17:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "f015adb8fd984b5b3580",
-            "title": "How to Build an XBOX Controller With XBOX Design Lab",
-            "url": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
-            "summary": "XBOX Design Lab is a one-stop shop that allows you to create your very own controller. From the controller itself to every external component, XBOX Design Lab is a hugely customizable platform that lets you create controllers for yourself,",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-16T15:00:00.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T15:00:00.000Z",
-            "heat": 0.626,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "How to Build an XBOX Controller With XBOX Design Lab",
-                "url": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-16T15:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "512ee100e3dd7cded89c",
-            "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
-            "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
-            "summary": "Hi everyone! Get ready, Philippines – the PlayStation Holiday Sale is almost here! Whether you’re treating yourself or surprising a fellow gamer, now’s the time to score big savings on PlayStation 5 peripherals and select PS5 games publishe",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-16T02:00:00.000Z",
-            "discoveredAt": "2026-12-16T08:00:23.590Z",
-            "firstAt": "2026-12-16T02:00:00.000Z",
-            "heat": 0.43,
-            "participants": 1,
-            "reportCount": 2,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
-                "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-16T02:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              },
-              {
-                "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games - PlayStation.Blog",
-                "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WRDlnOTVIaFAtVUlLZWtiN3JSYW1fMjJ4T0locGRnNGdKQ1J3N2tmSDExS2JtR3l4TnR6amJIQm8wbkp2ZlQyelFzR0xKdk54bHJaQVctUzd1dTQyZnFDMERYYw?oc=5",
-                "source": "PlayStation.Blog",
-                "publisherUrl": "https://blog.playstation.com/",
-                "publishedAt": "2026-12-16T02:00:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "21cb111ed129768c7583",
-            "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards - Business Insider",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1Y5eTBJeGh5ZUZsa0tld21MWXkyNkxzTzlLZjNGcUt0NUZJcG5pSkdKV0Y0WFI2cnEwU2RnaGdfckZ6WDBQUl8wM0R4WDR2RWY0cC03NUxNalNObmw1a2dKa3plNmhQQ21TTmVTS2ZNTHZPX2w1QmpyRndUWjNEbUJCYXRSNlZ0RlpwUXBqZw?oc=5",
-            "summary": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards Business Insider",
-            "actorIds": [
-              "applovin"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-16T21:03:00.000Z",
-            "discoveredAt": "2026-12-17T07:11:50.014Z",
-            "firstAt": "2026-12-16T21:03:00.000Z",
-            "heat": 0.746,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "AppLovin's $1.5 billion bid to buy Criteo shows adtech's biggest player holds the cards - Business Insider",
-                "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1Y5eTBJeGh5ZUZsa0tld21MWXkyNkxzTzlLZjNGcUt0NUZJcG5pSkdKV0Y0WFI2cnEwU2RnaGdfckZ6WDBQUl8wM0R4WDR2RWY0cC03NUxNalNObmw1a2dKa3plNmhQQ21TTmVTS2ZNTHZPX2w1QmpyRndUWjNEbUJCYXRSNlZ0RlpwUXBqZw?oc=5",
-                "source": "Business Insider",
-                "publisherUrl": "https://www.businessinsider.com/",
-                "publishedAt": "2026-12-16T21:03:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "a7d5d66016028f1a08c7",
-            "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-            "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
-            "summary": "Epic Games chief creative officer Daniel Vogel has said that \"none\" of the features in Grand Theft Auto 6 are \"out of reach of AI.\" Read more",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-16T19:28:00.000Z",
-            "discoveredAt": "2026-12-17T00:54:14.803Z",
-            "firstAt": "2026-12-16T19:28:00.000Z",
-            "heat": 0.713,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-                "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
-                "source": "GamesIndustry.biz",
-                "publishedAt": "2026-12-16T19:28:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "c4c8c77cec2f3dba7035",
-            "title": "How to Build Stylized Wayfinder-Inspired Japanese Hare Shrine in Unreal Engine 5 - 80 Level",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVhvMV83N053d3dBaUVzdUNIOFZNZ0VBclJybFlLRkhua2ZhLVdDenhIUERRVUlGcWdUcUFJRHFPWDdINDFnS2xXaC15T2U2Ri1RUm5WelNNbEpsYzRiRVBxQzZRRjFrOEJITHBPNVZfZ3NoaGNQc3h0a0hFQXdYZXMtZC1qU0dMcEJhZzB5MF9vdGdlQzJ6WXBhNWhrVFhrYzMwd2ZR?oc=5",
-            "summary": "How to Build Stylized Wayfinder-Inspired Japanese Hare Shrine in Unreal Engine 5 80 Level",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-16T17:14:03.000Z",
-            "discoveredAt": "2026-12-17T07:11:50.014Z",
-            "firstAt": "2026-12-16T17:14:03.000Z",
-            "heat": 0.668,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "How to Build Stylized Wayfinder-Inspired Japanese Hare Shrine in Unreal Engine 5 - 80 Level",
-                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVhvMV83N053d3dBaUVzdUNIOFZNZ0VBclJybFlLRkhua2ZhLVdDenhIUERRVUlGcWdUcUFJRHFPWDdINDFnS2xXaC15T2U2Ri1RUm5WelNNbEpsYzRiRVBxQzZRRjFrOEJITHBPNVZfZ3NoaGNQc3h0a0hFQXdYZXMtZC1qU0dMcEJhZzB5MF9vdGdlQzJ6WXBhNWhrVFhrYzMwd2ZR?oc=5",
-                "source": "80 Level",
-                "publisherUrl": "https://80.lv/",
-                "publishedAt": "2026-12-16T17:14:03.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "181d47735d80a3f537e3",
-            "title": "Electronic Arts to become part of Savvy Entertainment",
-            "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
-            "summary": "Saudi Arabia's Public Investment Fund (PIF) has announced that Electronic Arts will be added to Savvy Entertainment's portfolio of companies, alongside the mobile firm Scopely and the esports-focused ESL FaceIt Group. Savvy Entertainment is",
-            "actorIds": [
-              "scopely"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-16T16:05:00.000Z",
-            "discoveredAt": "2026-12-16T18:53:38.753Z",
-            "firstAt": "2026-12-16T16:05:00.000Z",
-            "heat": 0.646,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Electronic Arts to become part of Savvy Entertainment",
-                "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
-                "source": "GamesIndustry.biz",
-                "publishedAt": "2026-12-16T16:05:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "1588d5e734d5be7f5c34",
-            "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation - Digiday",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1N3OEEzTndUQ3VSS1pDTFhkdFIyY3kyRjB3RmEwU1UwV3M4M2Z1cXJFRDRuWFRqLWo0OE9Ub1FZQ0N1R2ZENVJwOGxua1JHMjhTcmYyTm9sY1FCMGpvM0lON1lQX1Q3ZGRFWU1nX2d5RnJPWldQRDFSYXRsdDJHZGEyS1R2aWllWG5OSWloYVVKSE10WlhzOWpfYzcyRWh3UlR4cldvU25kMjZCYVJ5d0ZrZWhzUG9udk1vaQ?oc=5",
-            "summary": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation Digiday",
-            "actorIds": [
-              "applovin"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-16T14:31:12.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T14:31:12.000Z",
-            "heat": 0.618,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation - Digiday",
-                "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1N3OEEzTndUQ3VSS1pDTFhkdFIyY3kyRjB3RmEwU1UwV3M4M2Z1cXJFRDRuWFRqLWo0OE9Ub1FZQ0N1R2ZENVJwOGxua1JHMjhTcmYyTm9sY1FCMGpvM0lON1lQX1Q3ZGRFWU1nX2d5RnJPWldQRDFSYXRsdDJHZGEyS1R2aWllWG5OSWloYVVKSE10WlhzOWpfYzcyRWh3UlR4cldvU25kMjZCYVJ5d0ZrZWhzUG9udk1vaQ?oc=5",
-                "source": "Digiday",
-                "publisherUrl": "https://digiday.com/",
-                "publishedAt": "2026-12-16T14:31:12.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "39af8f11c91c193dc809",
-            "title": "December 2026's Movers and Shakers: Wiggin, King, Roblox, Scopely, Zynga, and more - Pocket Gamer.biz",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOa1Y1eWxnR1RKZUQ1RV9IYVVLVlloYXh3REtNSE9ZMXVvTV80ZHA4NVJmRjdWQTZOUVNETU1zRkFVMUg5a0dZNV9QSnpaNjVfRUZpSi04ZDF2dVBWcmF3TEdWaEJPbzk0THE3c1dUQQ?oc=5",
-            "summary": "December 2026's Movers and Shakers: Wiggin, King, Roblox, Scopely, Zynga, and more Pocket Gamer.biz",
-            "actorIds": [
-              "zynga",
-              "scopely",
-              "roblox"
-            ],
-            "tags": [
-              "行业",
-              "手游",
-              "技术工具",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-16T13:47:00.000Z",
-            "discoveredAt": "2026-12-03T11:26:04.179Z",
-            "firstAt": "2026-12-16T13:47:00.000Z",
-            "heat": 0.605,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "December 2026's Movers and Shakers: Wiggin, King, Roblox, Scopely, Zynga, and more - Pocket Gamer.biz",
-                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOa1Y1eWxnR1RKZUQ1RV9IYVVLVlloYXh3REtNSE9ZMXVvTV80ZHA4NVJmRjdWQTZOUVNETU1zRkFVMUg5a0dZNV9QSnpaNjVfRUZpSi04ZDF2dVBWcmF3TEdWaEJPbzk0THE3c1dUQQ?oc=5",
-                "source": "Pocket Gamer.biz",
-                "publisherUrl": "https://www.pocketgamer.biz/",
-                "publishedAt": "2026-12-16T13:47:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "08106644f925dd04da8d",
-            "title": "Indian Marketers Shift Focus To Existing Customers As iOS Retargeting Spend Jumps 190%: AppsFlyer - BW Marketing World",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORDdXSE9sQnl6Q2tWXzVuQi05NEJuM0ZBcmJMV2xSWHU4TEZBZW05M2RENFpXSjNDRWlHM2czN1NRMUdqal9PY2RqTmVwbXBNZ3BJSU5PQXYzOU9rTEgyS1RweVloWWZSSVlrVHVJajFweWhhaXBOOHNsZVhMWGtmNUY1Q0JxZ1VUS1d2bXF1dlJiNFJmZU5IV2EwM1FRNGR6dDBlc1ZSekoxOWlZakFIRFVjTF9JaWJfV2NjNTM3VVRTdm5IMXRQZFIxT2V6eXFBckFOT2NNTzlJMmc?oc=5",
-            "summary": "Indian Marketers Shift Focus To Existing Customers As iOS Retargeting Spend Jumps 190%: AppsFlyer BW Marketing World",
+            "id": "gh1217-0",
+            "title": "游戏买量成本涨幅高于预算增幅",
+            "summary": "AppsFlyer，GameDev Reports（媒体），12月17日。媒体解读 AppsFlyer 报告，同口径游戏单次安装成本同比上涨 37%，全年游戏获客支出预计增长 32% 至 410 亿美元，含年末推算。建议同时看每位次日回访用户的成本和首日广告收入，避免只按安装成本挑素材。",
+            "url": "https://gamedevreports.substack.com/p/appsflyer-mobile-marketing-trends",
+            "publishedAt": "2026-12-17T08:30:33Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-17T08:30:33Z",
             "actorIds": [
               "appsflyer"
             ],
             "tags": [
-              "行业",
-              "买量"
+              "行业"
             ],
-            "publishedAt": "2026-12-16T11:34:19.000Z",
-            "discoveredAt": "2026-12-16T14:04:31.962Z",
-            "firstAt": "2026-12-16T11:34:19.000Z",
-            "heat": 0.567,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Indian Marketers Shift Focus To Existing Customers As iOS Retargeting Spend Jumps 190%: AppsFlyer - BW Marketing World",
-                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORDdXSE9sQnl6Q2tWXzVuQi05NEJuM0ZBcmJMV2xSWHU4TEZBZW05M2RENFpXSjNDRWlHM2czN1NRMUdqal9PY2RqTmVwbXBNZ3BJSU5PQXYzOU9rTEgyS1RweVloWWZSSVlrVHVJajFweWhhaXBOOHNsZVhMWGtmNUY1Q0JxZ1VUS1d2bXF1dlJiNFJmZU5IV2EwM1FRNGR6dDBlc1ZSekoxOWlZakFIRFVjTF9JaWJfV2NjNTM3VVRTdm5IMXRQZFIxT2V6eXFBckFOT2NNTzlJMmc?oc=5",
-                "source": "BW Marketing World",
-                "publisherUrl": "https://www.bwmarketingworld.com/",
-                "publishedAt": "2026-12-16T11:34:19.000Z",
+                "title": "游戏买量成本涨幅高于预算增幅",
+                "url": "https://gamedevreports.substack.com/p/appsflyer-mobile-marketing-trends",
+                "source": "GameDev Reports（媒体）",
+                "publishedAt": "2026-12-17T08:30:33Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
+            ]
+          },
+          {
+            "id": "gh1217-1",
+            "title": "Google 介绍如何把后续转化反馈给广告系统",
+            "summary": "Google Ads，Google Ads 博客（官方），12月16日。本期播客讨论如何连接 CRM 与广告出价，案例针对线索广告。游戏可借鉴其衡量方法，对照首局完成、次日回访和首次达标的成本，先验证哪个指标更能预测留存。",
+            "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+            "publishedAt": "2026-12-16T20:00:00.000Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-16T20:00:00.000Z",
+            "actorIds": [
+              "google-ads"
             ],
-            "verification": "媒体报道；事实待核查"
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "Google 介绍如何把后续转化反馈给广告系统",
+                "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+                "source": "Google Ads 博客（官方）",
+                "publishedAt": "2026-12-16T20:00:00.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1217-2",
+            "title": "Moloco 公开广告竞价和事件数据的处理方案",
+            "summary": "Moloco，Google Cloud 技术博客（官方），12月16日。据合作方介绍，Moloco 每日处理超过一万亿次程序化竞价请求和 60 亿个事件，采用 Apache Iceberg 重构上游数据处理。对 IAA 产品，建议分开统计广告请求、展示、看完和发奖，逐步定位漏奖。处理量无法说明广告收益。",
+            "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
+            "publishedAt": "2026-12-16T18:11:15Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-16T18:11:15Z",
+            "actorIds": [
+              "moloco"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "Moloco 公开广告竞价和事件数据的处理方案",
+                "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
+                "source": "Google Cloud 技术博客（官方）",
+                "publishedAt": "2026-12-16T18:11:15Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1217-3",
+            "title": "预测报告称 2027 年新手游可能达到约 160 万款",
+            "summary": "Sensor Tower，GameDev Reports（媒体），12月17日。媒体转述 Sensor Tower 预测，2026 年约 67.4 万款也含估算。选题时可把同题材产品按首个操作、第一次失败、重新开局的理由分组，检查创意差异。预测数量不代表实际成功发行量。",
+            "url": "https://gamedevreports.substack.com/p/sensor-tower-gaming-market-predictions",
+            "publishedAt": "2026-12-17T13:40:27Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-17T13:40:27Z",
+            "actorIds": [
+              "sensor-tower"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "预测报告称 2027 年新手游可能达到约 160 万款",
+                "url": "https://gamedevreports.substack.com/p/sensor-tower-gaming-market-predictions",
+                "source": "GameDev Reports（媒体）",
+                "publishedAt": "2026-12-17T13:40:27Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1217-4",
+            "title": "《星之低语》停服与退款安排获媒体跟进",
+            "summary": "Anuttacon，澎湃号媒体稿（媒体），12月17日。12 月 17 日报道回顾 15 日公告，游戏计划于 24 日零时停服，并开放自愿退款申请。奖励产品可检查公告变更后旧入口是否还显示过期承诺，以及玩家能否查询处理进度。实际退款未核实。",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34721059",
+            "publishedAt": "2026-12-17T04:42:00Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-17T04:42:00Z",
+            "actorIds": [
+              "steam"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《星之低语》停服与退款安排获媒体跟进",
+                "url": "https://www.thepaper.cn/newsDetail_forward_34721059",
+                "source": "澎湃号媒体稿（媒体）",
+                "publishedAt": "2026-12-17T04:42:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1217-5",
+            "title": "《盗贼之海》节日活动让老玩家给其他人发礼物",
+            "summary": "Rare，Xbox Wire（官方），12月16日。官方预告 17 日起提供每日航程，符合条件的传奇玩家能通过限时表情赠送武器外观。可以对比自己完成任务和收到他人礼物两组玩家的次日回访率。",
+            "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
+            "publishedAt": "2026-12-16T17:00:00.000Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-16T17:00:00.000Z",
+            "actorIds": [
+              "xbox"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《盗贼之海》节日活动让老玩家给其他人发礼物",
+                "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
+                "source": "Xbox Wire（官方）",
+                "publishedAt": "2026-12-16T17:00:00.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1217-6",
+            "title": "《逃离后室》把三个免费新关卡藏进旧地图",
+            "summary": "Secret Mode，PlayStation Blog（官方），12月17日。更新让玩家从熟悉的区域寻找新入口。小游戏可以给已通关场景增加一处可见变化，记录玩家无提示时多久能发现支线，再决定是否需要引导。",
+            "url": "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
+            "publishedAt": "2026-12-17T12:00:55.000Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-17T12:00:55.000Z",
+            "actorIds": [
+              "playstation"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《逃离后室》把三个免费新关卡藏进旧地图",
+                "url": "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
+                "source": "PlayStation Blog（官方）",
+                "publishedAt": "2026-12-17T12:00:55.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1217-7",
+            "title": "EA 将纳入 Savvy Entertainment 旗下",
+            "summary": "EA 与 Savvy，GamesIndustry.biz（媒体），12月16日。据媒体报道，PIF 公布了整合安排，Andrew Wilson 将同时领导 EA 和 Savvy。后续关注旗下产品是否出现交叉推广或共享发行渠道，目前没有证据说明投放预算已合并。",
+            "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+            "publishedAt": "2026-12-16T16:05:00.000Z",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-16T16:05:00.000Z",
+            "actorIds": [
+              "scopely"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "EA 将纳入 Savvy Entertainment 旗下",
+                "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+                "source": "GamesIndustry.biz（媒体）",
+                "publishedAt": "2026-12-16T16:05:00.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          }
+        ],
+        "briefs": [
+          {
+            "id": "gh1217-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "今天先拆《奇幻果园》和 LINE 动物旅行。一款宣传实物水果，一款提供积分，最值得对比的是玩家何时知道还要玩多久、看多少广告才能申请兑换。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-17.html",
+            "publishedAt": "2026-12-18T03:01:41.638513+00:00",
+            "discoveredAt": "2026-12-18T03:01:41.638513+00:00",
+            "firstAt": "2026-12-17T08:30:33Z",
+            "actorIds": [
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-17.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-18T03:01:41.638513+00:00",
+                "evidenceType": "榜位对照和实测建议"
+              }
+            ]
           }
         ],
         "quiet": false
