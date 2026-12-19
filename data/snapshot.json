@@ -104155,794 +104155,307 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-19",
-        "publishedAt": "2026-12-19T01:00:00.000Z",
-        "generatedAt": "2026-12-19T01:14:02.311Z",
-        "windowStart": "2026-12-18T01:00:00.000Z",
-        "windowEnd": "2026-12-19T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-18T14:00:00Z",
+        "windowEnd": "2026-12-19T14:00:00Z",
+        "publishedAt": "2026-12-19T14:09:29.696122+00:00",
+        "generatedAt": "2026-12-19T14:09:29.696122+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-19T14:04:12.482Z",
         "entries": [
           {
-            "id": "2e4d023a996f6911ffee",
-            "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-            "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-            "summary": "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more",
+            "id": "gh1219-0",
+            "title": "小游戏买量素材平均使用周期不足五天",
+            "summary": "DataEye，界面新闻，新浪转载（媒体），12月19日。界面新闻引用 DataEye 上半年统计，微信、抖音、快手小游戏日均买量消耗约 1.79 亿元，同比增长 26%。这是历史样本。建议为同一关准备不同开场，按投放天数同时比较点击率和首关完成率，判断素材何时需要换。",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvq5534001.shtml",
+            "publishedAt": "2026-12-19T02:41:00Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-19T02:41:00Z",
+            "actorIds": [
+              "dataeye"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "小游戏买量素材平均使用周期不足五天",
+                "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvq5534001.shtml",
+                "source": "界面新闻，新浪转载（媒体）",
+                "publishedAt": "2026-12-19T02:41:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1219-1",
+            "title": "三七互娱谈出海，模拟经营如何接入策略玩法",
+            "summary": "三七互娱，新京报（媒体），12月19日。彭美在采访中以今年 2 月上线的 Last Asylum: Plague 说明细分玩法融合。试做原型时，让经营订单产出的资源直接解决下一次战斗难题，观察玩家是否主动回到经营界面。",
+            "url": "https://www.bjnews.com.cn/detail/1797602421129686.html",
+            "publishedAt": "2026-12-19T03:01:00Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-19T03:01:00Z",
+            "actorIds": [
+              "37games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "三七互娱谈出海，模拟经营如何接入策略玩法",
+                "url": "https://www.bjnews.com.cn/detail/1797602421129686.html",
+                "source": "新京报（媒体）",
+                "publishedAt": "2026-12-19T03:01:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1219-2",
+            "title": "Steam 调整第三方活动审核，强调主题和受众区分",
+            "summary": "Valve，PC Gamer（媒体），12月18日。媒体报道，Valve 希望活动有明确的品类、主题或目标玩家，并减少与其他活动重叠。计划参加试玩活动时，先用一句话说明玩家能尝试什么独有机制，再准备报名素材。",
+            "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+            "publishedAt": "2026-12-18T22:18:01.000Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-18T22:18:01.000Z",
             "actorIds": [
               "steam"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-18T09:17:10.000Z",
-            "discoveredAt": "2026-12-18T11:14:23.898Z",
-            "firstAt": "2026-12-18T09:17:10.000Z",
-            "heat": 0.631,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 57,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-                "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-18T09:17:10.000Z",
+                "title": "Steam 调整第三方活动审核，强调主题和受众区分",
+                "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-18T22:18:01.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "f5cfb04ec9f3d8fdf185",
-            "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
-            "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
-            "summary": "Welcome to your new favorite arcade extravaganza! I’m Julia Wolbach, and today I’m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X|S and XBOX Play Anywhere today. If you read on, you may even learn som",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T20:30:00.000Z",
-            "discoveredAt": "2026-12-18T21:53:26.641Z",
-            "firstAt": "2026-12-18T20:30:00.000Z",
-            "heat": 0.872,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
-                "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T20:30:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "f4d05fbfd4213b59e90d",
-            "title": "Fate/Extra Record demo launches on PS5 today",
+            "id": "gh1219-3",
+            "title": "《Fate/Extra Record》试玩版允许进度带入正式版",
+            "summary": "Aniplex，PlayStation Blog（官方），12月18日。PS5 试玩覆盖完整首轮，可选两名主角之一和三名从者之一。借鉴到小游戏，可以在试玩开始时说清哪些奖励能保留，再看完成首轮后的继续率。",
             "url": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
-            "summary": "Today your quest to emerge victorious in the Moon Holy Grail War begins. Available now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full game, allowing you to play through the full first week of the g",
+            "publishedAt": "2026-12-18T15:01:06.000Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-18T15:01:06.000Z",
             "actorIds": [
               "playstation"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-18T15:01:06.000Z",
-            "discoveredAt": "2026-12-18T17:40:55.066Z",
-            "firstAt": "2026-12-18T15:01:06.000Z",
-            "heat": 0.745,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 54,
+            "ruleScore": 55,
             "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Fate/Extra Record demo launches on PS5 today",
+                "title": "《Fate/Extra Record》试玩版允许进度带入正式版",
                 "url": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
+                "source": "PlayStation Blog（官方）",
                 "publishedAt": "2026-12-18T15:01:06.000Z",
                 "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
+            ]
           },
           {
-            "id": "5da2da29e1e2833455d5",
-            "title": "Final Fantasy X: 25th Anniversary Interview",
-            "url": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
-            "summary": "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped redefine storytelling and visuals in games across the indust",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T14:01:40.000Z",
-            "discoveredAt": "2026-12-18T14:07:00.013Z",
-            "firstAt": "2026-12-18T14:01:40.000Z",
-            "heat": 0.724,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 54,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Final Fantasy X: 25th Anniversary Interview",
-                "url": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T14:01:40.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "7bf48b0b2f622536e604",
-            "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-            "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-            "summary": "Fly before you buy.",
-            "actorIds": [
-              "steam"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T20:04:21.000Z",
-            "discoveredAt": "2026-12-18T21:53:24.921Z",
-            "firstAt": "2026-12-18T20:04:21.000Z",
-            "heat": 0.862,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-                "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-18T20:04:21.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "51a1b9e49c22da1ceefa",
-            "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-            "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-            "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T17:55:10.000Z",
-            "discoveredAt": "2026-12-18T21:53:25.029Z",
-            "firstAt": "2026-12-18T17:55:10.000Z",
-            "heat": 0.81,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-                "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-18T17:55:10.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "0a2607371c77db6f996e",
-            "title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhLaTRXeWNXMmJ2MkpHU2RlZ2doYk41RTd4QVNMakRMZ285dlNXMS1nNDRfckQzeWJNOGt4bjhxVy1NX2trbkJhc0licEdjV2lBUFRWVERVTkRuN0RwQVFqLVM2UVkyOFYxT2hhZDNINXhEc2U4d3pRYTZqRTJuUS1wOWpYQ2F1ZG9XY05tMGpwRmt5QklFbG9SQnBpbF9FdmlDZEFHQk1DUnpCamU2Z3AtTQ?oc=5",
-            "summary": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update Epic Games",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-18T14:50:36.000Z",
-            "discoveredAt": "2026-12-16T18:53:40.987Z",
-            "firstAt": "2026-12-16T16:36:50.000Z",
-            "heat": 0.741,
-            "participants": 1,
-            "reportCount": 4,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhLaTRXeWNXMmJ2MkpHU2RlZ2doYk41RTd4QVNMakRMZ285dlNXMS1nNDRfckQzeWJNOGt4bjhxVy1NX2trbkJhc0licEdjV2lBUFRWVERVTkRuN0RwQVFqLVM2UVkyOFYxT2hhZDNINXhEc2U4d3pRYTZqRTJuUS1wOWpYQ2F1ZG9XY05tMGpwRmt5QklFbG9SQnBpbF9FdmlDZEFHQk1DUnpCamU2Z3AtTQ?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-18T14:50:36.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWNVLVM3T1BkYXhtUDJLR21XaVdSRVQ1QVlPamU3cXQya014WjYwSXJFUnBtY2hseXJXOTR1NUpGVGdCTnVvTmM1aldEdXpzTWJnQ0NqcF90R1JfM190ZlNBb2FEeGZsUnE3eU13alpRQzhvcmZHdnRzUWJQUHY4dWxsbzNlU2RYT3ZLUXFVc0N5NmpxY1Q3blM0UU9zVG0yWmRRTXJNZEJxM3JnZm13RkRWb3A?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-18T14:43:44.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOTg0YUk5VWlCbE11Uk9ZRno2SHVpdkhlV2EyUUVWRUZvMXp6bHFNak5oQldiYVlYazFmLVVCTEtNM0diN1lPTzh6UzBpSnpjMHV0aURmTzFlUUxKZVZHS25PTDNxcDBaQldBWl9sY2xzNmQ2M3hYOXJpUl9NSC1iYTJUaDRtcGN3Q2FYTFdOWmZlWkpOcUo1aDFDZlJxV1ZJNHUxSTF4VTZVOXB4SWJRdk9GZnF6WDg?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-18T04:15:34.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "Mice & Magic launches, R6 Tactics pre-purchase, Rayman Legends returns, get an Ember and Blade Fortnite outfit, ZZZ’s big update - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9Ma1RRalpZdWNwdDBkLVphaXJVTkZyNktaa2RfbEItZlV6UEU3bERSS25KUjI3OWlLaEVqYmoyc3ZYdFRZVEE3VjFVTzlkbWZLNlBiRHFXRUxxUmZEYW5MZkE5YzdlUGxpY0kzSWR1NWw4SHloaXM4VjVZT3lVeVNzVUV4NE1uREF4REZxSm9sY0tEcTYwZEhTYU5rWS0tRkdubjYzZEJqWGZfYVhVaDdNQQ?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-16T16:36:50.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "287f300b51f025dc9e96",
-            "title": "今年唯一新品，「柠檬微趣」上线农场 Merge-2 - 白鲸出海",
-            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzY3VYbk5UeHQ5THlwVFFzNEdCQ0NFZUVXOUVwcktfYVF4MVJ3N011V0NtWnloNjBXOVVaRHRrbzk1ajRjR05PdVA3Q0U?oc=5",
-            "summary": "今年唯一新品，「柠檬微趣」上线农场 Merge-2 白鲸出海",
-            "actorIds": [
-              "microfun"
-            ],
-            "tags": [
-              "行业",
-              "休闲",
-              "手游"
-            ],
-            "publishedAt": "2026-12-18T13:01:19.000Z",
-            "discoveredAt": "2026-12-18T21:53:26.641Z",
-            "firstAt": "2026-12-18T13:01:19.000Z",
-            "heat": 0.703,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "今年唯一新品，「柠檬微趣」上线农场 Merge-2 - 白鲸出海",
-                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzY3VYbk5UeHQ5THlwVFFzNEdCQ0NFZUVXOUVwcktfYVF4MVJ3N011V0NtWnloNjBXOVVaRHRrbzk1ajRjR05PdVA3Q0U?oc=5",
-                "source": "白鲸出海",
-                "publisherUrl": "https://www.baijing.cn/",
-                "publishedAt": "2026-12-18T13:01:19.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "f47d47c2f6daf8ed3be8",
-            "title": "SpaceX Florida rocket launch: How to share photos of early morning liftoff - Bradenton Herald",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IcnRDOWlnaWpKT1dhaFZGRTlONXBwTFFsc0pwNGgtR0lOU0hYRFllWGVLSkt5MDhGY3RxRjF1Q0ZVTWtaZXRFM2NudlpUazdSZHlQdXctMHp6YWtGQU96OU9QNWxMcTAzZ2tYQmY5b0FKVTVm?oc=5",
-            "summary": "SpaceX Florida rocket launch: How to share photos of early morning liftoff Bradenton Herald",
-            "actorIds": [
-              "liftoff"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-18T11:05:00.000Z",
-            "discoveredAt": "2026-12-18T14:07:00.013Z",
-            "firstAt": "2026-12-18T11:05:00.000Z",
-            "heat": 0.665,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "SpaceX Florida rocket launch: How to share photos of early morning liftoff - Bradenton Herald",
-                "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IcnRDOWlnaWpKT1dhaFZGRTlONXBwTFFsc0pwNGgtR0lOU0hYRFllWGVLSkt5MDhGY3RxRjF1Q0ZVTWtaZXRFM2NudlpUazdSZHlQdXctMHp6YWtGQU96OU9QNWxMcTAzZ2tYQmY5b0FKVTVm?oc=5",
-                "source": "Bradenton Herald",
-                "publisherUrl": "https://www.bradenton.com/",
-                "publishedAt": "2026-12-18T11:05:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "6537e0b49c4d8dab7f6d",
-            "title": "米哈游创始人蔡浩宇AI游戏《星之低语》停服退款 上线16月 - 经济观察网",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tZmxzOWtrTmNmWVRYYmJWZ0MxQ0VpcHpGd3dGeFhUdVVwNldzZUswbzIwSjBYYzEzVTFTZHdoZlRzVzEwRHJjVGdTcEtyc1lKNENNanlKNVM?oc=5",
-            "summary": "米哈游创始人蔡浩宇AI游戏《星之低语》停服退款 上线16月 经济观察网",
-            "actorIds": [
-              "mihoyo"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-18T06:56:00.000Z",
-            "discoveredAt": "2026-12-18T11:14:30.904Z",
-            "firstAt": "2026-12-18T06:56:00.000Z",
-            "heat": 0.589,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "米哈游创始人蔡浩宇AI游戏《星之低语》停服退款 上线16月 - 经济观察网",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tZmxzOWtrTmNmWVRYYmJWZ0MxQ0VpcHpGd3dGeFhUdVVwNldzZUswbzIwSjBYYzEzVTFTZHdoZlRzVzEwRHJjVGdTcEtyc1lKNENNanlKNVM?oc=5",
-                "source": "经济观察网",
-                "publisherUrl": "http://www.eeo.com.cn/",
-                "publishedAt": "2026-12-18T06:56:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "d9c5d321678a6f10e60f",
-            "title": "《魔界战记DISGAEA 7》全新DLC、《Nintendo Switch 2 Edition》、Steam版免费更新及DLC开始发布公告 - 机核GCORES",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JMGp6MFEwdTNVbGZMcEFiQ1M2UG05Zk83cEhKRmVQUG8wOXFwUGV4UEhSZzNqajBKRk5JZnZEQkduYk04bE9ndnFRZTlCbmc?oc=5",
-            "summary": "《魔界战记DISGAEA 7》全新DLC、《Nintendo Switch 2 Edition》、Steam版免费更新及DLC开始发布公告 机核GCORES",
-            "actorIds": [
-              "steam",
-              "nintendo"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T06:39:34.000Z",
-            "discoveredAt": "2026-12-18T11:14:30.904Z",
-            "firstAt": "2026-12-18T06:39:34.000Z",
-            "heat": 0.585,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "《魔界战记DISGAEA 7》全新DLC、《Nintendo Switch 2 Edition》、Steam版免费更新及DLC开始发布公告 - 机核GCORES",
-                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JMGp6MFEwdTNVbGZMcEFiQ1M2UG05Zk83cEhKRmVQUG8wOXFwUGV4UEhSZzNqajBKRk5JZnZEQkduYk04bE9ndnFRZTlCbmc?oc=5",
-                "source": "机核GCORES",
-                "publisherUrl": "https://www.gcores.com/",
-                "publishedAt": "2026-12-18T06:39:34.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "3ed2bab451620853b121",
-            "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-            "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-            "summary": "Video games have allowed us to fulfil all kinds of exciting fantasies over the years. To explore strange new worlds. To venture deep into outer space. To foster a loving relationship with our bank robber girlfriend while fixing the roof of",
+            "id": "gh1219-4",
+            "title": "《CarX Street》把分散赛事集中到统一入口",
+            "summary": "CarX Technologies，Xbox Wire（官方），12月18日。完成任一俱乐部即可开启精英锦标赛，完成更多俱乐部会增加赛事选择。可以测试让玩家先选擅长的路线，再逐步开放其他目标，观察首次解锁后的参与率。",
+            "url": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/",
+            "publishedAt": "2026-12-18T20:00:00.000Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-18T20:00:00.000Z",
             "actorIds": [
               "xbox"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-18T23:00:00.000Z",
-            "discoveredAt": "2026-12-19T01:14:02.311Z",
-            "firstAt": "2026-12-18T23:00:00.000Z",
-            "heat": 0.938,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 44,
+            "ruleScore": 55,
             "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+                "title": "《CarX Street》把分散赛事集中到统一入口",
+                "url": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/",
+                "source": "Xbox Wire（官方）",
+                "publishedAt": "2026-12-18T20:00:00.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1219-5",
+            "title": "《Dumpster Gang》上线 Xbox PC 和 PC Game Pass",
+            "summary": "Dumpster Gang 团队，Xbox Wire（官方），12月18日。一至四名玩家扮演浣熊，在室内翻找和搬走物品。可测试同一搬运目标下，玩家独自操作与两人协作时分别出现哪些意外，选最易看懂的一段做短视频。",
+            "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+            "publishedAt": "2026-12-18T23:00:00.000Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-18T23:00:00.000Z",
+            "actorIds": [
+              "xbox"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Dumpster Gang》上线 Xbox PC 和 PC Game Pass",
                 "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
+                "source": "Xbox Wire（官方）",
                 "publishedAt": "2026-12-18T23:00:00.000Z",
                 "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
+                "evidenceType": "已核对发布内容"
               }
+            ]
+          },
+          {
+            "id": "gh1219-6",
+            "title": "Xbox 宣布筹备《光环》电影和《魔兽》电视剧",
+            "summary": "Xbox 与 Skydance，GamesIndustry.biz（媒体），12月19日。两个项目尚未公布上线档期。研究跨媒体引流时，可以让没接触过游戏的人看一段预告，记录他们对首局操作的预期，再与实际玩法对照。",
+            "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+            "publishedAt": "2026-12-19T12:23:20Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-19T12:23:20Z",
+            "actorIds": [
+              "xbox"
             ],
-            "verification": "有官方发布；宣传效果未独立验证"
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "Xbox 宣布筹备《光环》电影和《魔兽》电视剧",
+                "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+                "source": "GamesIndustry.biz（媒体）",
+                "publishedAt": "2026-12-19T12:23:20Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1219-7",
+            "title": "《皇牌空战 8》在 Steam 推出免费试玩",
+            "summary": "Bandai Namco，PC Gamer（媒体），12月18日。报道确认 Steam 试玩版提供正式版前四个任务，进度可以继承。可与上面的回合制试玩做对照，记录从进入到第一次独立完成核心动作的时间，以及试玩结束时是否有明确的下一步。",
+            "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+            "publishedAt": "2026-12-18T20:04:21.000Z",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-18T20:04:21.000Z",
+            "actorIds": [
+              "steam"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《皇牌空战 8》在 Steam 推出免费试玩",
+                "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-18T20:04:21.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
           }
         ],
         "briefs": [
           {
-            "id": "2b87c540a002c1b6a34a",
-            "title": "CarX Street Beyond the Limits Arrives with Elite Tournaments",
-            "url": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/",
-            "summary": "Today, CarX Street is getting a major update, Beyond the Limits, brings new ways to compete, explore, and customize your cars in Sunset City. Let’s take a closer look at one of the biggest changes in Beyond the Limits: Elite Tournaments, al",
+            "id": "gh1219-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "今天先拆 Base Demolish。美国和日本 iOS 免费榜同时上升，值得验证的是玩家能否在第一发就看懂哪里能打穿。另看奇幻果园，记录奖励条件何时说清、实际进度是否符合预期。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-19.html",
+            "publishedAt": "2026-12-19T14:09:29.696122+00:00",
+            "discoveredAt": "2026-12-19T14:09:29.696122+00:00",
+            "firstAt": "2026-12-19T02:41:00Z",
             "actorIds": [
-              "xbox"
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-18T20:00:00.000Z",
-            "discoveredAt": "2026-12-18T21:53:26.641Z",
-            "firstAt": "2026-12-18T20:00:00.000Z",
-            "heat": 0.86,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "CarX Street Beyond the Limits Arrives with Elite Tournaments",
-                "url": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T20:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "f4572eebffb95135a0d6",
-            "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
-            "url": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
-            "summary": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayS",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T19:32:21.000Z",
-            "discoveredAt": "2026-12-18T21:53:26.641Z",
-            "firstAt": "2026-12-18T19:32:21.000Z",
-            "heat": 0.848,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
-                "url": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T19:32:21.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "fdf93c7e9e911d0e9a31",
-            "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
-            "url": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
-            "summary": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: BelieveInFate shared Jason and Lucia taking in a Leonida sunset Nico",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T18:00:35.000Z",
-            "discoveredAt": "2026-12-18T21:53:26.641Z",
-            "firstAt": "2026-12-18T18:00:35.000Z",
-            "heat": 0.812,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
-                "url": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T18:00:35.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "dccb2b2f649929ed9824",
-            "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
-            "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
-            "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. It’s not every day that the designer of a new piece of technology explains its appeal by telling you h",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T17:00:00.000Z",
-            "discoveredAt": "2026-12-18T17:40:55.066Z",
-            "firstAt": "2026-12-18T17:00:00.000Z",
-            "heat": 0.788,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
-                "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T17:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "fa0c7d21c3ac67f531f4",
-            "title": "Next Week on XBOX: New Games for December 21 to 25",
-            "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
-            "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (relea",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T15:00:00.000Z",
-            "discoveredAt": "2026-12-18T17:40:55.066Z",
-            "firstAt": "2026-12-18T15:00:00.000Z",
-            "heat": 0.744,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Next Week on XBOX: New Games for December 21 to 25",
-                "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T15:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "aa7fba898da4d722c9d5",
-            "title": "PS Blog Game of the Year 2026: The Winners",
-            "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
-            "summary": "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the nominees across the awards’ 19 categories were revealed, it was",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T13:01:49.000Z",
-            "discoveredAt": "2026-12-18T14:07:00.013Z",
-            "firstAt": "2026-12-18T13:01:49.000Z",
-            "heat": 0.703,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "PS Blog Game of the Year 2026: The Winners",
-                "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-18T13:01:49.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "12ae0a89beca77d6494b",
-            "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
-            "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-            "summary": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
-            "actorIds": [
-              "steam"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T22:18:01.000Z",
-            "discoveredAt": "2026-12-19T01:14:00.631Z",
-            "firstAt": "2026-12-18T22:18:01.000Z",
-            "heat": 0.919,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
-                "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-18T22:18:01.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-19.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-19T14:09:29.696122+00:00",
+                "evidenceType": "榜位对照和实测建议"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "8d9d41f2962da1765bed",
-            "title": "Adopt a Stray, Grab REANIMAL's The Girl, Wishlist Monster Jam Mania, and Dive Into New Genshin Impact and Arknights: Endfield Updates - Epic Games",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY2ZGTXRhNVRWUUQzcDBwOG5LQThJZDh6czl2S3d6Vkg0OWRDMzROZ3p5R20tdnA1X3RCQTAyVHpXeGhyTHZ4dnV5QmxfQTBBMm00QVZSSmZEUVRrZThGRzM1NmVnajJ5cUFQWElXam9oVndUN0dCUU11cDJqdXYzMTQ0MHpkMDlNNVdKcXk5NHFlMExXcmlQczhITWNhZjdmT0hFeGtJZDVfUC1QMS1ETFlxT0xTLVhrMFNmc1Jva2ZrZw?oc=5",
-            "summary": "Adopt a Stray, Grab REANIMAL's The Girl, Wishlist Monster Jam Mania, and Dive Into New Genshin Impact and Arknights: Endfield Updates Epic Games",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-18T18:11:53.000Z",
-            "discoveredAt": "2026-12-18T21:53:26.641Z",
-            "firstAt": "2026-12-18T18:11:53.000Z",
-            "heat": 0.816,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Adopt a Stray, Grab REANIMAL's The Girl, Wishlist Monster Jam Mania, and Dive Into New Genshin Impact and Arknights: Endfield Updates - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY2ZGTXRhNVRWUUQzcDBwOG5LQThJZDh6czl2S3d6Vkg0OWRDMzROZ3p5R20tdnA1X3RCQTAyVHpXeGhyTHZ4dnV5QmxfQTBBMm00QVZSSmZEUVRrZThGRzM1NmVnajJ5cUFQWElXam9oVndUN0dCUU11cDJqdXYzMTQ0MHpkMDlNNVdKcXk5NHFlMExXcmlQczhITWNhZjdmT0hFeGtJZDVfUC1QMS1ETFlxT0xTLVhrMFNmc1Jva2ZrZw?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-18T18:11:53.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "1ef5804752c5b1f8334c",
-            "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-            "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-            "summary": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more",
-            "actorIds": [
-              "nintendo"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-18T15:56:50.000Z",
-            "discoveredAt": "2026-12-18T17:40:45.365Z",
-            "firstAt": "2026-12-18T15:56:50.000Z",
-            "heat": 0.765,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-                "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-18T15:56:50.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "10d62632b044a2e78142",
-            "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-            "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-            "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
-            "actorIds": [
-              "adjust",
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "买量",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-18T13:27:54.000Z",
-            "discoveredAt": "2026-12-18T14:06:51.509Z",
-            "firstAt": "2026-12-18T13:27:54.000Z",
-            "heat": 0.712,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-                "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-18T13:27:54.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
         "quiet": false
