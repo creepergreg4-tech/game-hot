@@ -103982,216 +103982,299 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-20",
-        "publishedAt": "2026-12-20T01:00:00.000Z",
-        "generatedAt": "2026-12-20T06:12:37.540Z",
-        "windowStart": "2026-12-19T01:00:00.000Z",
-        "windowEnd": "2026-12-20T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-19T14:00:00Z",
+        "windowEnd": "2026-12-20T14:00:00Z",
+        "publishedAt": "2026-12-20T14:04:24.721557+00:00",
+        "generatedAt": "2026-12-20T14:04:24.721557+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-20T14:00:52.912Z",
         "entries": [
           {
-            "id": "0d7bf0bffd1e0d7b5c09",
-            "title": "Google Play Policy Sets Memory Limits - App Developer Magazine",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xdVlzcy1nZm1aSW9MNUl2b1ZDU3ZjYmFQY180UDdwQmFJdmxhZnRRR1dOaUsyRDFvTDFia09hUUlpdkZsZlNTNWEzRWQzSS1ldnNWQXBnVjZfU2FLMXZFNlhNdHRUZVllMkwxeElYQVo4VHRFMXZmUGZvQQ?oc=5",
-            "summary": "Google Play Policy Sets Memory Limits App Developer Magazine",
+            "id": "gh1220-0",
+            "title": "三七互娱称 AI 生成素材约占投放素材七成",
+            "summary": "三七互娱，财联社，东方财富转载（媒体），12月19日。财联社报道了杨军在产业年会上的披露。七成指素材数量占比，未披露这些素材的花费或回收率。建议把同一关卡的不同开场按曝光量、首关完成成本和次日留存一起比较。",
+            "url": "https://finance.eastmoney.com/a/202612193959773997.html",
+            "publishedAt": "2026-12-19T16:15:00Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-19T16:15:00Z",
+            "actorIds": [
+              "37games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "三七互娱称 AI 生成素材约占投放素材七成",
+                "url": "https://finance.eastmoney.com/a/202612193959773997.html",
+                "source": "财联社，东方财富转载（媒体）",
+                "publishedAt": "2026-12-19T16:15:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1220-1",
+            "title": "《SAKAMOTO DAYS POCKET》把奖励分到预约、教学和第三天",
+            "summary": "Chrono Studio Japan，gamebiz（媒体），12月20日。12 月 19 日启动预约，计划 2027 年上线。报道介绍预约人数分档奖励，正式运营后另有通过教学和第 3 天登录的角色奖励。可测试玩家领完首奖后，能否说出下一个目标。",
+            "url": "https://gamebiz.jp/news/436997",
+            "publishedAt": "2026-12-20T02:05:00Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-20T02:05:00Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《SAKAMOTO DAYS POCKET》把奖励分到预约、教学和第三天",
+                "url": "https://gamebiz.jp/news/436997",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-20T02:05:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1220-2",
+            "title": "《咒术回战》新作在八人试玩中设置参与奖和优胜奖",
+            "summary": "集英社游戏，gamebiz（媒体），12月20日。12 月 19 至 20 日展会期间，试玩或完成指定关注、愿望单操作的到场者可随机获一件周边，优胜者获全套。适合比较参与门槛和挑战目标，分别记录尝试率与再玩率。",
+            "url": "https://gamebiz.jp/news/436998",
+            "publishedAt": "2026-12-20T01:30:00Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-20T01:30:00Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《咒术回战》新作在八人试玩中设置参与奖和优胜奖",
+                "url": "https://gamebiz.jp/news/436998",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-20T01:30:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1220-3",
+            "title": "开发者媒体梳理 Google Play 内存与包体要求",
+            "summary": "Google Play，App Developer Magazine（媒体），12月19日。12 月 19 日文章解读 9 日公告，涉及内存、位图与代码优化。建议在低配安卓机上记录加载广告前、关闭后、连续重开三局后的内存，检查奖励回调与关卡恢复。具体适用范围仍需查开发者后台。",
+            "url": "https://appdevelopermagazine.com/google-play-policy-sets-memory-limits/",
+            "publishedAt": "2026-12-19T20:00:07Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-19T20:00:07Z",
             "actorIds": [
               "googleplay"
             ],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-19T20:00:07.000Z",
-            "discoveredAt": "2026-12-20T06:12:37.540Z",
-            "firstAt": "2026-12-19T20:00:07.000Z",
-            "heat": 0.745,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Google Play Policy Sets Memory Limits - App Developer Magazine",
-                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xdVlzcy1nZm1aSW9MNUl2b1ZDU3ZjYmFQY180UDdwQmFJdmxhZnRRR1dOaUsyRDFvTDFia09hUUlpdkZsZlNTNWEzRWQzSS1ldnNWQXBnVjZfU2FLMXZFNlhNdHRUZVllMkwxeElYQVo4VHRFMXZmUGZvQQ?oc=5",
-                "source": "App Developer Magazine",
-                "publisherUrl": "https://appdevelopermagazine.com/",
-                "publishedAt": "2026-12-19T20:00:07.000Z",
+                "title": "开发者媒体梳理 Google Play 内存与包体要求",
+                "url": "https://appdevelopermagazine.com/google-play-policy-sets-memory-limits/",
+                "source": "App Developer Magazine（媒体）",
+                "publishedAt": "2026-12-19T20:00:07Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "9c9f5676a685dae879ef",
-            "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-            "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-            "summary": "Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first Call of Duty movie in 2",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-19T12:23:20.000Z",
-            "discoveredAt": "2026-12-19T14:04:26.001Z",
-            "firstAt": "2026-12-19T12:23:20.000Z",
-            "heat": 0.598,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-                "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-                "source": "GamesIndustry.biz",
-                "publishedAt": "2026-12-19T12:23:20.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "a36ede6669bd86a4992d",
-            "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-            "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-            "summary": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-19T01:42:00.000Z",
-            "discoveredAt": "2026-12-19T07:48:13.151Z",
-            "firstAt": "2026-12-19T01:42:00.000Z",
-            "heat": 0.439,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-                "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-19T01:42:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "ddf990cb08d927b2dd4b",
-            "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-            "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-            "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-19T22:50:57.000Z",
-            "discoveredAt": "2026-12-20T00:52:57.503Z",
-            "firstAt": "2026-12-19T22:50:57.000Z",
-            "heat": 0.808,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-                "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-19T22:50:57.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "0f8b7b7d631904087118",
-            "title": "Steam Next Fest February 2027 Replacement Events Rejected by Valve: New Rules Explained - stupidDOPE",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEtqaVVVMDFUcnhZWC1OeXMzN1dzSVdjZmtjZWN0T0ZNYTctdGJrYXRBazRyZllQbnhGd3pQY3B4M1FlQndTLTFlVmxhWERONXVRdWN3VFl5X0hqTlpIMU5LZ3BGMGlyMm8zV0dlQ0g0ZmlYVFNSWnM2MWROajFZZWUwM1JwTnd0a2NWbm5HdFJvZHFnaENVeDRmdktnMlVleWRVUWtHRVI5Y3hTZzFqVU5BYkxxYzByeUdOYmtvRUZyYjQ?oc=5",
-            "summary": "Steam Next Fest February 2027 Replacement Events Rejected by Valve: New Rules Explained stupidDOPE",
+            "id": "gh1220-4",
+            "title": "《生化奇兵》重制版公布不到一周，愿望单超过百万",
+            "summary": "2K，Eurogamer（媒体），12月19日。媒体回顾 2K 此前披露的愿望单里程碑，实际销量尚未知。试玩活动可把关注、下载、首次启动和完成教学分开统计，找出预告承诺在哪一步落空。",
+            "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+            "publishedAt": "2026-12-19T16:31:10.000Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-19T16:31:10.000Z",
             "actorIds": [
               "steam"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-19T14:35:22.000Z",
-            "discoveredAt": "2026-12-19T18:20:46.722Z",
-            "firstAt": "2026-12-19T14:35:22.000Z",
-            "heat": 0.637,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Steam Next Fest February 2027 Replacement Events Rejected by Valve: New Rules Explained - stupidDOPE",
-                "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEtqaVVVMDFUcnhZWC1OeXMzN1dzSVdjZmtjZWN0T0ZNYTctdGJrYXRBazRyZllQbnhGd3pQY3B4M1FlQndTLTFlVmxhWERONXVRdWN3VFl5X0hqTlpIMU5LZ3BGMGlyMm8zV0dlQ0g0ZmlYVFNSWnM2MWROajFZZWUwM1JwTnd0a2NWbm5HdFJvZHFnaENVeDRmdktnMlVleWRVUWtHRVI5Y3hTZzFqVU5BYkxxYzByeUdOYmtvRUZyYjQ?oc=5",
-                "source": "stupidDOPE",
-                "publisherUrl": "https://stupiddope.com/",
-                "publishedAt": "2026-12-19T14:35:22.000Z",
+                "title": "《生化奇兵》重制版公布不到一周，愿望单超过百万",
+                "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+                "source": "Eurogamer（媒体）",
+                "publishedAt": "2026-12-19T16:31:10.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "db0b31a5fd28b0b90439",
-            "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-            "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-            "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
-            "actorIds": [
-              "xbox"
-            ],
+            "id": "gh1220-5",
+            "title": "《绝地潜兵 2》团队解释落点偏移与操控受限",
+            "summary": "Arrowhead，PC Gamer（媒体），12月20日。开发者说明，部分限制用于避免落入不可达区域或挡住任务目标。物理解谜可在出手前标出不可用落点，让玩家分清操作失误和系统限制。",
+            "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+            "publishedAt": "2026-12-20T11:09:28.000Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-20T11:09:28.000Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-19T13:02:40.000Z",
-            "discoveredAt": "2026-12-19T14:04:26.045Z",
-            "firstAt": "2026-12-19T13:02:40.000Z",
-            "heat": 0.609,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-                "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-19T13:02:40.000Z",
+                "title": "《绝地潜兵 2》团队解释落点偏移与操控受限",
+                "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-20T11:09:28.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
+            ]
+          },
+          {
+            "id": "gh1220-6",
+            "title": "《合金装备》社区补丁用插帧实现 60 帧渲染",
+            "summary": "MGSM2Fix 社区团队，PC Gamer（媒体），12月19日。模组作者称 4.0 版改善画面流畅度，游戏速度保持不变。做限时关卡时，可对照高低帧率下的倒计时、命中判定和奖励触发时点。",
+            "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+            "publishedAt": "2026-12-19T18:00:00.000Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-19T18:00:00.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
             ],
-            "verification": "媒体报道；事实待核查"
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《合金装备》社区补丁用插帧实现 60 帧渲染",
+                "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-19T18:00:00.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1220-7",
+            "title": "《Endacopia》如何在点击解谜中穿插短玩法",
+            "summary": "Andyland，PC Gamer（媒体），12月19日。这篇年度选评介绍了点击解谜中穿插钓鱼、格挡与音乐片段的做法。可在连续三道同类题之后插入一个单操作短关，对比回到主玩法后的继续率。这是媒体体验文章。",
+            "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+            "publishedAt": "2026-12-19T18:00:00.000Z",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-19T18:00:00.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Endacopia》如何在点击解谜中穿插短玩法",
+                "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-19T18:00:00.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
           }
         ],
-        "briefs": [],
+        "briefs": [
+          {
+            "id": "gh1220-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "Base Demolish 在美日四张免费榜同时上升，其中日本 Google Play 从第 49 到第 13。建议先观察第一发打偏之后，玩家能不能看懂哪里值得再打。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-20.html",
+            "publishedAt": "2026-12-20T14:04:24.721557+00:00",
+            "discoveredAt": "2026-12-20T14:04:24.721557+00:00",
+            "firstAt": "2026-12-19T16:15:00Z",
+            "actorIds": [
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-20.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-20T14:04:24.721557+00:00",
+                "evidenceType": "榜位对照和实测建议"
+              }
+            ]
+          }
+        ],
         "quiet": false
       },
       {
