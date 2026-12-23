@@ -16,9 +16,9 @@ export function parseFeed(xml,source,now=Date.now()){
 }
 export function actorMatches(text,actor){
  const unrelated={
-  adjust:/\b(?:must|should|need to|how to|can)\s+adjust\s+to\b/i,
+  adjust:/\badjust (?:flights?|their (?:defensive|travel)|the onscreen keyboard)\b|\b(?:must|should|need to|how to|can)\s+adjust\s+to\b/i,
   liftoff:/\b(?:ready for liftoff|rocket liftoff|space plan)\b/i,
-  voodoo:/\baudubon aquarium\b|\bafrican penguin\b|\bvoodoo\s+(?:caf[eé]|ranger|[34]\s+\d{4})\b/i,
+  voodoo:/\bpurple voodoo strain\b|\baudubon aquarium\b|\bafrican penguin\b|\bvoodoo\s+(?:caf[eé]|ranger|[34]\s+\d{4})\b/i,
   supercell:/\bsupercell\s+(?:thunderstorms?|storms?|tornadoes?)\b/i
  };
  if(Object.hasOwn(unrelated,actor.id)&&unrelated[actor.id].test(text))return false;

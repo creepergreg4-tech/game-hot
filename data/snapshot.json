@@ -103726,393 +103726,301 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-23",
-        "publishedAt": "2026-12-23T01:00:00.000Z",
-        "generatedAt": "2026-12-23T02:14:16.852Z",
-        "windowStart": "2026-12-22T01:00:00.000Z",
-        "windowEnd": "2026-12-23T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-22T14:00:00Z",
+        "windowEnd": "2026-12-23T14:00:00Z",
+        "publishedAt": "2026-12-23T14:07:52.424673+00:00",
+        "generatedAt": "2026-12-23T14:07:52.424673+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-23T14:01:46.482Z",
         "entries": [
           {
-            "id": "a86f8728788f4fb977a2",
-            "title": "FTC sues Roblox over 'empty promises' about child safety",
-            "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-            "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+            "id": "gh1223-0",
+            "title": "《星布谷地》助农直播披露 7469 单成交",
+            "summary": "米哈游与新华网，新华网，活动参与方（媒体），12月23日。新华网称，漳州杏鲍菇主题直播累计吸引 18 万观众，随单赠送定制周边。订单来自直播购物，不能计作游戏内兑换或签收。研究实物奖励时，分开记录领取资格、下单、发货和签收。",
+            "url": "https://www.news.cn/digital/20261223/7737bce75592428b982b33a3c5ad73c4/c.html",
+            "publishedAt": "2026-12-23T11:12:50Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-23T11:12:50Z",
+            "actorIds": [
+              "mihoyo"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《星布谷地》助农直播披露 7469 单成交",
+                "url": "https://www.news.cn/digital/20261223/7737bce75592428b982b33a3c5ad73c4/c.html",
+                "source": "新华网，活动参与方（媒体）",
+                "publishedAt": "2026-12-23T11:12:50Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1223-1",
+            "title": "San-X 合成手游开放预约，用二合一推动游乐园建设",
+            "summary": "Imagineer，gamebiz（媒体），12月23日。玩家把两个相同物件合成更高级物件，游戏以毛线玩偶和游乐园为主题。建议用两种结算做对照，一组只显示新物品，一组让园区设施同步变化，比较下一单开启率。",
+            "url": "https://gamebiz.jp/news/437112",
+            "publishedAt": "2026-12-23T03:00:00Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-23T03:00:00Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "San-X 合成手游开放预约，用二合一推动游乐园建设",
+                "url": "https://gamebiz.jp/news/437112",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-23T03:00:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1223-2",
+            "title": "Roblox 首批五款独立应用上架 Google Play",
+            "summary": "Roblox，Mobile Goddess（媒体），12月22日。媒体称 Roblox Everywhere 首批五款游戏已能独立下载，其中 Nemesis 也登陆苹果商店。可对比同一内容从平台内和独立应用进入时，首次操作前分别要经过几步。",
+            "url": "https://www.mgoddess.com/news/roblox-has-quietly-published-five-standalone-mobile-games/?lang=en",
+            "publishedAt": "2026-12-22T14:48:13Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-22T14:48:13Z",
             "actorIds": [
               "roblox"
             ],
             "tags": [
-              "行业",
-              "技术工具",
-              "手游",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-22T19:57:44.000Z",
-            "discoveredAt": "2026-12-22T21:25:25.781Z",
-            "firstAt": "2026-12-22T19:57:44.000Z",
-            "heat": 0.834,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "FTC sues Roblox over 'empty promises' about child safety",
-                "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-22T19:57:44.000Z",
+                "title": "Roblox 首批五款独立应用上架 Google Play",
+                "url": "https://www.mgoddess.com/news/roblox-has-quietly-published-five-standalone-mobile-games/?lang=en",
+                "source": "Mobile Goddess（媒体）",
+                "publishedAt": "2026-12-22T14:48:13Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "dddf57bdc27c73738acd",
-            "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-            "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-            "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and o",
+            "id": "gh1223-3",
+            "title": "Moloco 复盘出海获客，讨论联网电视的增量触达",
+            "summary": "Moloco，36氪（媒体），12月23日。36氪于 23 日刊出演讲整理，原活动在 12 月 3 日。分享来自非游戏业务团队。游戏投放若试电视素材，可在相似地区保留未投组，用新增次日回访人数衡量增量，避免与手机端重复归因。",
+            "url": "https://eu.36kr.com/zh/p/4124534960230404",
+            "publishedAt": "2026-12-23T08:31:00Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-23T08:31:00Z",
             "actorIds": [
-              "epicgames"
+              "moloco"
             ],
             "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-22T11:07:10.000Z",
-            "discoveredAt": "2026-12-22T14:02:48.450Z",
-            "firstAt": "2026-12-22T11:07:10.000Z",
-            "heat": 0.646,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-                "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-22T11:07:10.000Z",
+                "title": "Moloco 复盘出海获客，讨论联网电视的增量触达",
+                "url": "https://eu.36kr.com/zh/p/4124534960230404",
+                "source": "36氪（媒体）",
+                "publishedAt": "2026-12-23T08:31:00Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "5618e776826be74bfcc2",
-            "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
-            "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
-            "summary": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.",
-            "actorIds": [
-              "apple-appstore"
-            ],
-            "tags": [
-              "行业",
-              "手游",
-              "技术工具"
-            ],
-            "publishedAt": "2026-12-23T00:45:00.000Z",
-            "discoveredAt": "2026-12-23T02:14:16.852Z",
-            "firstAt": "2026-12-23T00:45:00.000Z",
-            "heat": 0.958,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
-                "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
-                "source": "Apple App Store 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-23T00:45:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "46d7068da9b6fdc0ddd4",
-            "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
-            "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
-            "summary": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming story DLC, spotlighting our new protagonist Canine, and what play",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-23T00:00:00.000Z",
-            "discoveredAt": "2026-12-23T02:14:16.852Z",
-            "firstAt": "2026-12-23T00:00:00.000Z",
-            "heat": 0.937,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
-                "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-23T00:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "926709ac4c9ba3733166",
-            "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
-            "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
-            "summary": "Between endless notifications, busy schedules and the constant demands of everyday life, finding a moment of quiet can sometimes feel like a challenge. Even the video games we turn to for entertainment can demand our full attention, quick r",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-22T18:30:00.000Z",
-            "discoveredAt": "2026-12-22T21:25:33.612Z",
-            "firstAt": "2026-12-22T18:30:00.000Z",
-            "heat": 0.8,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
-                "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-22T18:30:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "6b957fe140e887f2e3d5",
-            "title": "Simple Tools, Impossible Creations",
-            "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
-            "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Many XBOX games allow you to create within them. Building maps, inventing modes, designing liveries, a",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-22T17:00:00.000Z",
-            "discoveredAt": "2026-12-22T21:25:33.612Z",
-            "firstAt": "2026-12-22T17:00:00.000Z",
-            "heat": 0.766,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Simple Tools, Impossible Creations",
-                "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-22T17:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "d3f148a970446af301fb",
-            "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
-            "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
-            "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of the year, it’s the perfect time to highlig",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-22T16:00:12.000Z",
-            "discoveredAt": "2026-12-22T21:25:33.612Z",
-            "firstAt": "2026-12-22T16:00:12.000Z",
-            "heat": 0.744,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
-                "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-22T16:00:12.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "6b26eee771af73fa50c3",
-            "title": "How Scopely is bringing the world’s biggest entertainment franchises into Monopoly Go! | GamesBeat Hollywood & Games - GamesBeat",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQXJXU2R3Z0R5NzlHMFdMajRGS1hVdXFyOE9NWGRMbjUySGloX2JBTnhJRHg3N0pQa2xlYUJ0NHN0N21kUjdsZk1MUXY2eGFLMTF5a2FwbGF3RV9LaWdGOWxIYk1UbXRYTFQtTWN0VjYwSWI4Y3Z5TnNrUFFwQVpzcVVwUTVfd2lLTVdtNWNEYzEwcnJSVlFTa2gyRElvZmw4c29MRko5SWtTeGtIamRxNXFkWVk4eEJ3VzdfREIwcWp1SkFDWkxCaHNIWWx3Zw?oc=5",
-            "summary": "How Scopely is bringing the world’s biggest entertainment franchises into Monopoly Go! | GamesBeat Hollywood & Games GamesBeat",
+            "id": "gh1223-4",
+            "title": "《MONOPOLY GO!》团队回顾如何把联动角色写进赛季",
+            "summary": "Scopely，GamesBeat（媒体），12月22日。报道回顾 6 至 7 月的《辛普森一家》联动，版权方提出让两个角色在游戏里较量。评估联动时可先隐去角色外观，检查任务目标和玩家选择还剩哪些变化。",
+            "url": "https://gamesbeat.com/how-scopely-is-bringing-the-worlds-biggest-entertainment-franchises-into-monopoly-go-gamesbeat-hollywood-games/",
+            "publishedAt": "2026-12-22T20:43:14Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-22T20:43:14Z",
             "actorIds": [
               "scopely"
             ],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-22T20:43:14.000Z",
-            "discoveredAt": "2026-12-22T21:25:33.612Z",
-            "firstAt": "2026-12-22T20:43:14.000Z",
-            "heat": 0.853,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "How Scopely is bringing the world’s biggest entertainment franchises into Monopoly Go! | GamesBeat Hollywood & Games - GamesBeat",
-                "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQXJXU2R3Z0R5NzlHMFdMajRGS1hVdXFyOE9NWGRMbjUySGloX2JBTnhJRHg3N0pQa2xlYUJ0NHN0N21kUjdsZk1MUXY2eGFLMTF5a2FwbGF3RV9LaWdGOWxIYk1UbXRYTFQtTWN0VjYwSWI4Y3Z5TnNrUFFwQVpzcVVwUTVfd2lLTVdtNWNEYzEwcnJSVlFTa2gyRElvZmw4c29MRko5SWtTeGtIamRxNXFkWVk4eEJ3VzdfREIwcWp1SkFDWkxCaHNIWWx3Zw?oc=5",
-                "source": "GamesBeat",
-                "publisherUrl": "https://gamesbeat.com/",
-                "publishedAt": "2026-12-22T20:43:14.000Z",
+                "title": "《MONOPOLY GO!》团队回顾如何把联动角色写进赛季",
+                "url": "https://gamesbeat.com/how-scopely-is-bringing-the-worlds-biggest-entertainment-franchises-into-monopoly-go-gamesbeat-hollywood-games/",
+                "source": "GamesBeat（媒体）",
+                "publishedAt": "2026-12-22T20:43:14Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "f375615a5f27415fc558",
-            "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-            "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-            "summary": "Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend Shiger",
+            "id": "gh1223-5",
+            "title": "《Cast n Chill》登陆 Xbox，支持本地合作和放置模式",
+            "summary": "Wombat Brawler，Xbox Wire（官方），12月22日。12 月 22 日的 Xbox 版公告说明了合作与放置玩法。做奖励型钓鱼原型，可记录玩家切到放置后第一次主动回来做什么，再决定何时展示额外奖励。",
+            "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+            "publishedAt": "2026-12-22T18:30:00.000Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-22T18:30:00.000Z",
             "actorIds": [
-              "nintendo"
+              "xbox"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-22T14:37:40.000Z",
-            "discoveredAt": "2026-12-22T15:49:16.340Z",
-            "firstAt": "2026-12-22T14:37:40.000Z",
-            "heat": 0.715,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-                "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-22T14:37:40.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "title": "《Cast n Chill》登陆 Xbox，支持本地合作和放置模式",
+                "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+                "source": "Xbox Wire（官方）",
+                "publishedAt": "2026-12-22T18:30:00.000Z",
+                "origin": "official",
+                "evidenceType": "已核对发布内容"
               }
+            ]
+          },
+          {
+            "id": "gh1223-6",
+            "title": "《失落的方舟》交接前提醒玩家领取邮件奖励",
+            "summary": "Amazon Games 与 Smilegate，PC Gamer（媒体），12月22日。2027 年 1 月 17 日计划交接，角色、进度和钱包余额保留，游戏内邮件不迁移。奖励产品换版本时，可在首页列出未领取奖励、截止时间与领取结果，减少用户误以为余额丢失的情况。",
+            "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+            "publishedAt": "2026-12-22T21:10:20.000Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-22T21:10:20.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
             ],
-            "verification": "媒体报道；事实待核查"
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《失落的方舟》交接前提醒玩家领取邮件奖励",
+                "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-22T21:10:20.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1223-7",
+            "title": "《Exodus》试玩统计中，86.3% 的玩家走向同一阵营",
+            "summary": "Archetype Entertainment，PC Gamer（媒体），12月22日。媒体转述试玩数据，另一路线占 12.8%，完全平衡者占 0.9%。做奖励二选一时可交换按钮位置和默认高亮，再比较选择比例，排查界面是否影响偏好。",
+            "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+            "publishedAt": "2026-12-22T18:15:51.000Z",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-22T18:15:51.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Exodus》试玩统计中，86.3% 的玩家走向同一阵营",
+                "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-22T18:15:51.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
           }
         ],
         "briefs": [
           {
-            "id": "ec90ca16bafa57532a36",
-            "title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
-            "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-            "summary": "PlayStation Germany's X account has made a frustrating, but nonetheless amusing fumble. A seemingly harmless post asking players to share their Christmas memories with PlayStation has been deleted after people called it out for hypocrisy. R",
+            "id": "gh1223-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "今天先看 Meowdoku 的提示设计和《三国：冰河时代》的双端升级流程。前者升至美国 Google Play 免费榜首，后者在微信和抖音第三方畅销榜同时排第一。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-23.html",
+            "publishedAt": "2026-12-23T14:07:52.424673+00:00",
+            "discoveredAt": "2026-12-23T14:07:52.424673+00:00",
+            "firstAt": "2026-12-23T11:12:50Z",
             "actorIds": [
-              "playstation"
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-22T11:58:30.000Z",
-            "discoveredAt": "2026-12-22T14:02:48.450Z",
-            "firstAt": "2026-12-22T11:58:30.000Z",
-            "heat": 0.662,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
-                "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-22T11:58:30.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-23.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-23T14:07:52.424673+00:00",
+                "evidenceType": "榜位对照和实测建议"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "ee6dc6c492f3345d522d",
-            "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-            "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-            "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually fini",
-            "actorIds": [
-              "adjoe",
-              "playstation",
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量",
-              "网赚",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-22T09:55:40.000Z",
-            "discoveredAt": "2026-12-22T14:02:48.450Z",
-            "firstAt": "2026-12-22T09:55:40.000Z",
-            "heat": 0.624,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-                "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-22T09:55:40.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
         "quiet": false
