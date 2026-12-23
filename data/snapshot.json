@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "公开阅读站 2.0 · 行动者雷达",
-  "updatedAt": "2026-12-23T14:01:46.482Z",
+  "updatedAt": "2026-12-23T14:04:30.549Z",
   "charts": {
     "wechat-played": {
       "id": "wechat-played",
@@ -176,7 +176,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:47.872Z",
+      "updatedAt": "2026-12-23T14:04:31.871Z",
       "sourceUpdatedAt": "2026-12-23",
       "source": "MomoRank 第三方公开榜"
     },
@@ -353,7 +353,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:48.117Z",
+      "updatedAt": "2026-12-23T14:04:31.885Z",
       "sourceUpdatedAt": "2026-12-23",
       "source": "MomoRank 第三方公开榜"
     },
@@ -530,7 +530,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:48.319Z",
+      "updatedAt": "2026-12-23T14:04:32.214Z",
       "sourceUpdatedAt": "2026-12-23",
       "source": "MomoRank 第三方公开榜"
     },
@@ -664,7 +664,7 @@
           "releaseDate": "2026-12-20T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -709,7 +709,7 @@
           "releaseDate": "2023-12-01T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -739,7 +739,7 @@
           "releaseDate": "2026-10-17T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -859,7 +859,7 @@
           "releaseDate": "2025-05-20T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -874,7 +874,7 @@
           "releaseDate": "2026-05-08T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -889,7 +889,7 @@
           "releaseDate": "2018-08-08T19:50:42-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -904,7 +904,7 @@
           "releaseDate": "2025-06-17T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -934,7 +934,7 @@
           "releaseDate": "2026-11-19T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -949,7 +949,7 @@
           "releaseDate": "2022-07-07T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -964,7 +964,7 @@
           "releaseDate": "2026-04-08T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -979,7 +979,7 @@
           "releaseDate": "2023-04-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1024,7 +1024,7 @@
           "releaseDate": "2026-02-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1054,7 +1054,7 @@
           "releaseDate": "2023-12-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1069,7 +1069,7 @@
           "releaseDate": "2026-04-27T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1084,7 +1084,7 @@
           "releaseDate": "2026-05-20T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1099,7 +1099,7 @@
           "releaseDate": "2026-02-10T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1144,7 +1144,7 @@
           "releaseDate": "2012-05-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1159,7 +1159,7 @@
           "releaseDate": "2018-05-01T20:01:59-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1174,7 +1174,7 @@
           "releaseDate": "2025-05-18T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1189,7 +1189,7 @@
           "releaseDate": "2025-12-16T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1204,7 +1204,7 @@
           "releaseDate": "2026-04-14T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1219,7 +1219,7 @@
           "releaseDate": "2026-08-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1234,7 +1234,7 @@
           "releaseDate": "2026-12-19T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 14,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1249,7 +1249,7 @@
           "releaseDate": "2024-10-17T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1279,7 +1279,7 @@
           "releaseDate": "2026-07-14T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1294,7 +1294,7 @@
           "releaseDate": "2025-07-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1309,7 +1309,7 @@
           "releaseDate": "2026-05-31T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1324,7 +1324,7 @@
           "releaseDate": "2026-07-22T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1339,7 +1339,7 @@
           "releaseDate": "2024-11-21T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1369,7 +1369,7 @@
           "releaseDate": "2026-11-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1384,7 +1384,7 @@
           "releaseDate": "2025-08-17T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1399,7 +1399,7 @@
           "releaseDate": "2024-12-10T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1414,7 +1414,7 @@
           "releaseDate": "2026-06-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1429,7 +1429,7 @@
           "releaseDate": "2023-02-12T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1444,7 +1444,7 @@
           "releaseDate": "2026-08-17T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1459,7 +1459,7 @@
           "releaseDate": "2013-02-27T11:38:23-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1474,7 +1474,7 @@
           "releaseDate": "2018-07-25T02:39:48-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1489,7 +1489,7 @@
           "releaseDate": "2026-12-01T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1504,7 +1504,7 @@
           "releaseDate": "2026-09-16T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1519,7 +1519,7 @@
           "releaseDate": "2018-12-28T20:56:52-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1534,7 +1534,7 @@
           "releaseDate": "2026-03-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1549,7 +1549,7 @@
           "releaseDate": "2019-09-30T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1564,7 +1564,7 @@
           "releaseDate": "2022-02-22T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1579,7 +1579,7 @@
           "releaseDate": "2012-11-14T06:41:32-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1594,7 +1594,7 @@
           "releaseDate": "2026-06-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1609,7 +1609,7 @@
           "releaseDate": "2026-07-02T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1624,7 +1624,7 @@
           "releaseDate": "2025-09-25T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1639,7 +1639,7 @@
           "releaseDate": "2021-04-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1654,7 +1654,7 @@
           "releaseDate": "2024-04-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1669,7 +1669,7 @@
           "releaseDate": "2025-09-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1684,7 +1684,7 @@
           "releaseDate": "2009-03-26T19:01:58-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1699,7 +1699,7 @@
           "releaseDate": "2026-06-30T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1714,7 +1714,7 @@
           "releaseDate": "2026-06-10T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -12,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1729,7 +1729,7 @@
           "releaseDate": "2026-11-02T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -15,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1744,7 +1744,7 @@
           "releaseDate": "2026-09-04T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1759,7 +1759,7 @@
           "releaseDate": "2024-04-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1774,7 +1774,7 @@
           "releaseDate": "2023-12-10T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1789,7 +1789,7 @@
           "releaseDate": "2026-12-10T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1804,7 +1804,7 @@
           "releaseDate": "2026-04-07T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1819,7 +1819,7 @@
           "releaseDate": "2010-12-11T11:19:07-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1834,7 +1834,7 @@
           "releaseDate": "2026-03-26T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1864,7 +1864,7 @@
           "releaseDate": "2026-08-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1879,7 +1879,7 @@
           "releaseDate": "2026-11-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1894,7 +1894,7 @@
           "releaseDate": "2026-11-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1909,7 +1909,7 @@
           "releaseDate": "2026-05-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1924,7 +1924,7 @@
           "releaseDate": "2026-05-12T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1939,7 +1939,7 @@
           "releaseDate": "2025-08-09T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1954,7 +1954,7 @@
           "releaseDate": "2025-11-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1969,7 +1969,7 @@
           "releaseDate": "2026-05-29T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -1984,8 +1984,8 @@
           "releaseDate": "2025-02-22T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "1197354394",
@@ -1999,7 +1999,7 @@
           "releaseDate": "2017-03-03T11:11:46-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2044,12 +2044,12 @@
           "releaseDate": "2026-03-18T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:46.814Z",
-      "sourceUpdatedAt": "2026-12-23T06:00:19-07:00",
+      "updatedAt": "2026-12-23T14:04:30.859Z",
+      "sourceUpdatedAt": "2026-12-23T06:02:53-07:00",
       "source": "Apple 官方 RSS"
     },
     "jp-grossing": {
@@ -2092,7 +2092,7 @@
           "releaseDate": "2023-04-22T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2107,7 +2107,7 @@
           "releaseDate": "2016-12-15T23:21:01-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2122,7 +2122,7 @@
           "releaseDate": "2023-02-12T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2137,7 +2137,7 @@
           "releaseDate": "2014-01-28T16:32:04-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2152,7 +2152,7 @@
           "releaseDate": "2015-10-20T20:42:57-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2167,7 +2167,7 @@
           "releaseDate": "2018-05-31T02:06:50-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 68,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2182,7 +2182,7 @@
           "releaseDate": "2019-06-02T19:28:37-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2197,7 +2197,7 @@
           "releaseDate": "2022-06-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2212,7 +2212,7 @@
           "releaseDate": "2025-02-22T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2227,7 +2227,7 @@
           "releaseDate": "2013-09-26T22:51:59-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2242,7 +2242,7 @@
           "releaseDate": "2016-07-21T19:51:54-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2257,7 +2257,7 @@
           "releaseDate": "2021-02-25T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2272,7 +2272,7 @@
           "releaseDate": "2015-08-11T18:19:48-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2287,7 +2287,7 @@
           "releaseDate": "2012-11-15T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2302,7 +2302,7 @@
           "releaseDate": "2020-08-21T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2317,7 +2317,7 @@
           "releaseDate": "2026-08-06T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2332,7 +2332,7 @@
           "releaseDate": "2024-10-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2347,7 +2347,7 @@
           "releaseDate": "2016-08-24T21:13:46-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2362,7 +2362,7 @@
           "releaseDate": "2023-07-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2377,7 +2377,7 @@
           "releaseDate": "2021-02-21T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2392,7 +2392,7 @@
           "releaseDate": "2017-01-20T03:29:55-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2407,7 +2407,7 @@
           "releaseDate": "2024-05-21T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2422,7 +2422,7 @@
           "releaseDate": "2026-04-26T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2437,7 +2437,7 @@
           "releaseDate": "2026-10-28T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2452,7 +2452,7 @@
           "releaseDate": "2023-08-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2467,7 +2467,7 @@
           "releaseDate": "2025-04-17T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2482,7 +2482,7 @@
           "releaseDate": "2024-07-29T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2497,7 +2497,7 @@
           "releaseDate": "2017-11-14T02:55:17-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2512,7 +2512,7 @@
           "releaseDate": "2014-09-02T19:31:35-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2527,7 +2527,7 @@
           "releaseDate": "2017-09-19T03:45:36-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2542,7 +2542,7 @@
           "releaseDate": "2013-10-23T06:38:15-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2557,7 +2557,7 @@
           "releaseDate": "2025-08-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2572,7 +2572,7 @@
           "releaseDate": "2020-09-26T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2587,7 +2587,7 @@
           "releaseDate": "2026-07-22T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 9,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2602,7 +2602,7 @@
           "releaseDate": "2018-03-29T01:22:41-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2617,7 +2617,7 @@
           "releaseDate": "2011-05-26T13:51:47-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 13,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2632,7 +2632,7 @@
           "releaseDate": "2026-11-29T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2647,7 +2647,7 @@
           "releaseDate": "2026-04-24T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2662,7 +2662,7 @@
           "releaseDate": "2026-03-26T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2677,7 +2677,7 @@
           "releaseDate": "2026-10-05T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2692,7 +2692,7 @@
           "releaseDate": "2020-03-17T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2707,7 +2707,7 @@
           "releaseDate": "2026-07-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2722,7 +2722,7 @@
           "releaseDate": "2019-09-10T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2752,7 +2752,7 @@
           "releaseDate": "2023-09-13T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 9,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2767,7 +2767,7 @@
           "releaseDate": "2026-03-23T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -10,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2782,7 +2782,7 @@
           "releaseDate": "2026-04-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2797,7 +2797,7 @@
           "releaseDate": "2026-12-10T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2812,7 +2812,7 @@
           "releaseDate": "2018-12-12T00:27:45-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2827,7 +2827,7 @@
           "releaseDate": "2025-12-18T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -17,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2842,7 +2842,7 @@
           "releaseDate": "2025-04-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 11,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2857,7 +2857,7 @@
           "releaseDate": "2017-07-30T19:33:21-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -14,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2872,7 +2872,7 @@
           "releaseDate": "2020-03-12T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -11,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2887,7 +2887,7 @@
           "releaseDate": "2022-11-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2902,7 +2902,7 @@
           "releaseDate": "2012-02-19T22:31:52-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2932,7 +2932,7 @@
           "releaseDate": "2026-03-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2947,7 +2947,7 @@
           "releaseDate": "2025-10-01T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -2977,8 +2977,8 @@
           "releaseDate": "2025-10-21T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "1628517224",
@@ -2992,8 +2992,8 @@
           "releaseDate": "2022-12-13T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "1376515087",
@@ -3007,7 +3007,7 @@
           "releaseDate": "2018-10-25T05:18:48-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3037,7 +3037,7 @@
           "releaseDate": "2025-07-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3052,8 +3052,8 @@
           "releaseDate": "2023-11-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "6476490037",
@@ -3067,7 +3067,7 @@
           "releaseDate": "2026-12-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3082,7 +3082,7 @@
           "releaseDate": "2024-10-22T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 26,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3097,7 +3097,7 @@
           "releaseDate": "2026-06-08T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3112,7 +3112,7 @@
           "releaseDate": "2022-10-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3127,7 +3127,7 @@
           "releaseDate": "2026-10-27T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -10,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3142,7 +3142,7 @@
           "releaseDate": "2014-05-01T01:00:53-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -14,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3157,7 +3157,7 @@
           "releaseDate": "2026-10-15T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3172,7 +3172,7 @@
           "releaseDate": "2026-09-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3187,7 +3187,7 @@
           "releaseDate": "2025-10-10T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3202,7 +3202,7 @@
           "releaseDate": "2015-10-28T12:14:01-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3217,7 +3217,7 @@
           "releaseDate": "2022-12-01T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3232,7 +3232,7 @@
           "releaseDate": "2026-11-28T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -13,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3247,7 +3247,7 @@
           "releaseDate": "2026-01-16T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3262,7 +3262,7 @@
           "releaseDate": "2012-11-14T06:41:32-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3277,7 +3277,7 @@
           "releaseDate": "2015-02-18T05:19:44-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -9,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3292,8 +3292,8 @@
           "releaseDate": "2018-04-22T03:06:52-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "6751222389",
@@ -3307,7 +3307,7 @@
           "releaseDate": "2026-08-05T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 14,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3322,7 +3322,7 @@
           "releaseDate": "2026-09-01T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -10,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3337,7 +3337,7 @@
           "releaseDate": "2025-02-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3352,7 +3352,7 @@
           "releaseDate": "2025-12-11T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3367,8 +3367,8 @@
           "releaseDate": "2020-09-16T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "666206963",
@@ -3382,7 +3382,7 @@
           "releaseDate": "2013-07-24T18:57:05-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3397,7 +3397,7 @@
           "releaseDate": "2025-01-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3412,7 +3412,7 @@
           "releaseDate": "2019-11-27T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3427,7 +3427,7 @@
           "releaseDate": "2017-03-22T17:42:41-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -12,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3442,7 +3442,7 @@
           "releaseDate": "2022-10-28T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3457,7 +3457,7 @@
           "releaseDate": "2026-11-24T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -11,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3472,7 +3472,7 @@
           "releaseDate": "2015-10-16T20:58:04-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3487,7 +3487,7 @@
           "releaseDate": "2026-12-08T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -22,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3502,7 +3502,7 @@
           "releaseDate": "2022-10-17T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3517,7 +3517,7 @@
           "releaseDate": "2026-09-03T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -13,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3532,7 +3532,7 @@
           "releaseDate": "2024-05-15T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3547,7 +3547,7 @@
           "releaseDate": "2026-07-21T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3562,12 +3562,12 @@
           "releaseDate": "2026-05-25T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:47.085Z",
-      "sourceUpdatedAt": "2026-12-23T06:01:47-07:00",
+      "updatedAt": "2026-12-23T14:04:31.009Z",
+      "sourceUpdatedAt": "2026-12-23T06:04:31-07:00",
       "source": "Apple 官方 RSS"
     },
     "us-grossing": {
@@ -3625,7 +3625,7 @@
           "releaseDate": "2022-07-07T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3640,7 +3640,7 @@
           "releaseDate": "2021-02-25T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3655,7 +3655,7 @@
           "releaseDate": "2012-11-14T06:41:32-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3670,7 +3670,7 @@
           "releaseDate": "2025-02-22T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3730,7 +3730,7 @@
           "releaseDate": "2016-08-24T21:13:46-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3745,7 +3745,7 @@
           "releaseDate": "2016-07-06T17:39:49-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3760,7 +3760,7 @@
           "releaseDate": "2018-05-31T02:06:23-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 83,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3775,7 +3775,7 @@
           "releaseDate": "2013-10-23T18:11:48-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3790,7 +3790,7 @@
           "releaseDate": "2017-12-07T19:42:29-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3805,7 +3805,7 @@
           "releaseDate": "2025-04-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3835,7 +3835,7 @@
           "releaseDate": "2017-09-19T03:45:36-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3850,7 +3850,7 @@
           "releaseDate": "2018-10-20T08:45:58-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3865,7 +3865,7 @@
           "releaseDate": "2023-11-01T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3880,7 +3880,7 @@
           "releaseDate": "2026-01-26T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3895,7 +3895,7 @@
           "releaseDate": "2009-03-26T19:01:58-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3910,7 +3910,7 @@
           "releaseDate": "2026-06-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3925,7 +3925,7 @@
           "releaseDate": "2023-08-02T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3940,7 +3940,7 @@
           "releaseDate": "2023-04-22T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 22,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3955,7 +3955,7 @@
           "releaseDate": "2018-05-22T12:03:04-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3970,7 +3970,7 @@
           "releaseDate": "2025-08-17T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -3985,7 +3985,7 @@
           "releaseDate": "2025-01-20T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4000,7 +4000,7 @@
           "releaseDate": "2010-12-11T11:19:07-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4015,7 +4015,7 @@
           "releaseDate": "2024-04-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4030,7 +4030,7 @@
           "releaseDate": "2026-11-18T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4045,7 +4045,7 @@
           "releaseDate": "2025-05-20T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4060,7 +4060,7 @@
           "releaseDate": "2024-05-28T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4075,7 +4075,7 @@
           "releaseDate": "2025-11-21T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4090,7 +4090,7 @@
           "releaseDate": "2026-03-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4105,7 +4105,7 @@
           "releaseDate": "2025-05-08T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4120,7 +4120,7 @@
           "releaseDate": "2019-09-30T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4135,7 +4135,7 @@
           "releaseDate": "2012-12-12T15:33:11-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4150,7 +4150,7 @@
           "releaseDate": "2025-10-31T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4165,7 +4165,7 @@
           "releaseDate": "2015-12-09T19:20:41-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4180,7 +4180,7 @@
           "releaseDate": "2025-04-17T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4195,7 +4195,7 @@
           "releaseDate": "2026-07-19T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4210,7 +4210,7 @@
           "releaseDate": "2017-07-14T11:24:56-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4225,7 +4225,7 @@
           "releaseDate": "2025-01-02T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4240,7 +4240,7 @@
           "releaseDate": "2025-09-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4255,7 +4255,7 @@
           "releaseDate": "2026-02-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4270,7 +4270,7 @@
           "releaseDate": "2026-05-31T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4285,7 +4285,7 @@
           "releaseDate": "2024-09-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4315,7 +4315,7 @@
           "releaseDate": "2022-09-19T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4345,7 +4345,7 @@
           "releaseDate": "2026-04-27T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4360,7 +4360,7 @@
           "releaseDate": "2016-04-26T19:06:23-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4375,7 +4375,7 @@
           "releaseDate": "2026-05-12T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4390,7 +4390,7 @@
           "releaseDate": "2026-07-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4405,7 +4405,7 @@
           "releaseDate": "2009-10-28T20:18:55-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 11,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4420,7 +4420,7 @@
           "releaseDate": "2024-10-30T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4435,7 +4435,7 @@
           "releaseDate": "2014-11-11T01:57:44-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4450,7 +4450,7 @@
           "releaseDate": "2016-10-11T01:25:15-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4465,7 +4465,7 @@
           "releaseDate": "2012-06-21T01:10:22-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4480,7 +4480,7 @@
           "releaseDate": "2026-06-08T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4495,7 +4495,7 @@
           "releaseDate": "2024-06-07T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4510,7 +4510,7 @@
           "releaseDate": "2024-10-18T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4525,7 +4525,7 @@
           "releaseDate": "2012-08-02T01:24:58-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4540,7 +4540,7 @@
           "releaseDate": "2015-09-17T21:56:27-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4555,7 +4555,7 @@
           "releaseDate": "2025-12-11T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4570,7 +4570,7 @@
           "releaseDate": "2020-02-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4600,7 +4600,7 @@
           "releaseDate": "2021-02-12T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4615,7 +4615,7 @@
           "releaseDate": "2024-06-28T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4630,7 +4630,7 @@
           "releaseDate": "2018-10-25T05:18:48-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4645,7 +4645,7 @@
           "releaseDate": "2021-09-27T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4690,7 +4690,7 @@
           "releaseDate": "2025-06-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4705,7 +4705,7 @@
           "releaseDate": "2012-08-15T18:34:42-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4720,7 +4720,7 @@
           "releaseDate": "2025-11-05T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4750,7 +4750,7 @@
           "releaseDate": "2012-08-08T21:32:19-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4765,7 +4765,7 @@
           "releaseDate": "2026-01-18T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4780,7 +4780,7 @@
           "releaseDate": "2026-05-19T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4795,7 +4795,7 @@
           "releaseDate": "2015-11-24T08:53:08-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4810,7 +4810,7 @@
           "releaseDate": "2014-07-26T13:37:31-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4825,7 +4825,7 @@
           "releaseDate": "2023-11-08T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4840,7 +4840,7 @@
           "releaseDate": "2022-11-24T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4855,7 +4855,7 @@
           "releaseDate": "2016-03-01T23:25:45-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4870,7 +4870,7 @@
           "releaseDate": "2018-09-20T12:16:15-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4885,7 +4885,7 @@
           "releaseDate": "2026-01-14T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4900,7 +4900,7 @@
           "releaseDate": "2020-09-26T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4930,7 +4930,7 @@
           "releaseDate": "2022-04-13T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4960,7 +4960,7 @@
           "releaseDate": "2020-08-21T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -4990,7 +4990,7 @@
           "releaseDate": "2026-05-08T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5005,8 +5005,8 @@
           "releaseDate": "2018-04-21T20:55:57-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "6739792763",
@@ -5020,8 +5020,8 @@
           "releaseDate": "2025-04-02T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "6450110217",
@@ -5050,7 +5050,7 @@
           "releaseDate": "2022-04-30T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5065,7 +5065,7 @@
           "releaseDate": "2024-05-21T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5080,12 +5080,12 @@
           "releaseDate": "2024-05-22T00:00:00-07:00",
           "price": "0.00",
           "currency": "USD",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:46.821Z",
-      "sourceUpdatedAt": "2026-12-23T06:01:47-07:00",
+      "updatedAt": "2026-12-23T14:04:30.865Z",
+      "sourceUpdatedAt": "2026-12-23T06:04:30-07:00",
       "source": "Apple 官方 RSS"
     },
     "jp-free": {
@@ -5233,7 +5233,7 @@
           "releaseDate": "2026-07-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5248,7 +5248,7 @@
           "releaseDate": "2026-12-10T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5263,7 +5263,7 @@
           "releaseDate": "2025-06-24T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5278,7 +5278,7 @@
           "releaseDate": "2025-06-13T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5293,7 +5293,7 @@
           "releaseDate": "2026-08-05T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5308,7 +5308,7 @@
           "releaseDate": "2026-11-11T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5338,7 +5338,7 @@
           "releaseDate": "2026-12-01T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5353,7 +5353,7 @@
           "releaseDate": "2025-10-16T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5368,7 +5368,7 @@
           "releaseDate": "2024-07-29T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5383,7 +5383,7 @@
           "releaseDate": "2026-12-15T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5398,7 +5398,7 @@
           "releaseDate": "2024-06-26T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5413,7 +5413,7 @@
           "releaseDate": "2022-04-03T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5428,7 +5428,7 @@
           "releaseDate": "2025-12-23T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5443,7 +5443,7 @@
           "releaseDate": "2026-02-10T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5458,7 +5458,7 @@
           "releaseDate": "2026-12-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5473,7 +5473,7 @@
           "releaseDate": "2026-12-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 10,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5488,7 +5488,7 @@
           "releaseDate": "2011-05-26T13:51:47-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5503,7 +5503,7 @@
           "releaseDate": "2026-08-11T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5518,7 +5518,7 @@
           "releaseDate": "2026-08-06T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5533,7 +5533,7 @@
           "releaseDate": "2026-10-29T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5548,7 +5548,7 @@
           "releaseDate": "2026-07-27T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5563,7 +5563,7 @@
           "releaseDate": "2022-06-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5578,7 +5578,7 @@
           "releaseDate": "2026-06-13T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5593,7 +5593,7 @@
           "releaseDate": "2025-02-22T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5608,7 +5608,7 @@
           "releaseDate": "2012-11-15T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5623,7 +5623,7 @@
           "releaseDate": "2025-01-20T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5638,7 +5638,7 @@
           "releaseDate": "2025-12-11T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5653,7 +5653,7 @@
           "releaseDate": "2026-09-03T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5683,7 +5683,7 @@
           "releaseDate": "2026-02-05T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5698,7 +5698,7 @@
           "releaseDate": "2026-12-08T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5713,7 +5713,7 @@
           "releaseDate": "2014-01-28T16:32:04-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 10,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5728,7 +5728,7 @@
           "releaseDate": "2023-02-12T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5743,7 +5743,7 @@
           "releaseDate": "2026-10-28T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5758,7 +5758,7 @@
           "releaseDate": "2026-12-13T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5773,7 +5773,7 @@
           "releaseDate": "2013-10-23T06:38:15-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5788,7 +5788,7 @@
           "releaseDate": "2023-12-01T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5803,7 +5803,7 @@
           "releaseDate": "2026-02-18T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5818,7 +5818,7 @@
           "releaseDate": "2026-11-20T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5833,7 +5833,7 @@
           "releaseDate": "2025-08-09T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5848,7 +5848,7 @@
           "releaseDate": "2026-09-21T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5863,7 +5863,7 @@
           "releaseDate": "2026-11-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5893,7 +5893,7 @@
           "releaseDate": "2026-11-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 10,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5908,7 +5908,7 @@
           "releaseDate": "2026-06-17T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5923,7 +5923,7 @@
           "releaseDate": "2026-10-23T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5938,7 +5938,7 @@
           "releaseDate": "2026-10-28T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5953,7 +5953,7 @@
           "releaseDate": "2026-03-26T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5968,7 +5968,7 @@
           "releaseDate": "2018-12-12T00:27:45-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5983,7 +5983,7 @@
           "releaseDate": "2017-05-23T20:14:53-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 9,
+          "change": 0,
           "isNew": false
         },
         {
@@ -5998,7 +5998,7 @@
           "releaseDate": "2026-09-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6013,7 +6013,7 @@
           "releaseDate": "2026-10-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6028,7 +6028,7 @@
           "releaseDate": "2026-05-19T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6043,7 +6043,7 @@
           "releaseDate": "2025-12-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6058,7 +6058,7 @@
           "releaseDate": "2024-11-21T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6073,7 +6073,7 @@
           "releaseDate": "2026-11-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6088,7 +6088,7 @@
           "releaseDate": "2026-09-16T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6103,7 +6103,7 @@
           "releaseDate": "2025-12-02T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6118,7 +6118,7 @@
           "releaseDate": "2026-04-24T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6133,7 +6133,7 @@
           "releaseDate": "2026-06-29T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6148,7 +6148,7 @@
           "releaseDate": "2026-11-24T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6163,7 +6163,7 @@
           "releaseDate": "2019-11-27T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6178,7 +6178,7 @@
           "releaseDate": "2026-07-13T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -10,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6193,7 +6193,7 @@
           "releaseDate": "2015-04-24T15:15:59-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -9,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6208,7 +6208,7 @@
           "releaseDate": "2026-01-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6223,7 +6223,7 @@
           "releaseDate": "2016-07-21T19:51:54-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6238,7 +6238,7 @@
           "releaseDate": "2024-11-08T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6268,7 +6268,7 @@
           "releaseDate": "2018-12-15T00:55:33-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 18,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6283,7 +6283,7 @@
           "releaseDate": "2026-05-14T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6298,7 +6298,7 @@
           "releaseDate": "2026-11-24T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6313,7 +6313,7 @@
           "releaseDate": "2017-01-20T03:29:55-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 17,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6328,7 +6328,7 @@
           "releaseDate": "2026-07-15T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 4,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6343,8 +6343,8 @@
           "releaseDate": "2016-02-12T20:38:11-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "6642698438",
@@ -6358,7 +6358,7 @@
           "releaseDate": "2024-08-29T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6373,7 +6373,7 @@
           "releaseDate": "2018-11-16T07:17:12-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6388,7 +6388,7 @@
           "releaseDate": "2026-12-10T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6403,7 +6403,7 @@
           "releaseDate": "2026-12-09T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -2,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6418,8 +6418,8 @@
           "releaseDate": "2024-10-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "1539361259",
@@ -6433,7 +6433,7 @@
           "releaseDate": "2020-11-18T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 5,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6448,7 +6448,7 @@
           "releaseDate": "2026-04-08T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -12,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6463,7 +6463,7 @@
           "releaseDate": "2025-03-25T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 8,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6508,7 +6508,7 @@
           "releaseDate": "2026-11-30T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": 6,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6523,7 +6523,7 @@
           "releaseDate": "2026-12-01T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -13,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6538,7 +6538,7 @@
           "releaseDate": "2026-01-16T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -7,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6553,8 +6553,8 @@
           "releaseDate": "2018-02-19T18:12:28-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "1407852246",
@@ -6568,8 +6568,8 @@
           "releaseDate": "2018-07-29T15:10:47-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         },
         {
           "id": "6760698900",
@@ -6583,7 +6583,7 @@
           "releaseDate": "2026-12-16T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": -19,
+          "change": 0,
           "isNew": false
         },
         {
@@ -6598,12 +6598,12 @@
           "releaseDate": "2026-12-17T00:00:00-07:00",
           "price": "0",
           "currency": "JPY",
-          "change": null,
-          "isNew": true
+          "change": 0,
+          "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:46.968Z",
-      "sourceUpdatedAt": "2026-12-23T06:01:47-07:00",
+      "updatedAt": "2026-12-23T14:04:30.940Z",
+      "sourceUpdatedAt": "2026-12-23T06:04:31-07:00",
       "source": "Apple 官方 RSS"
     },
     "play-us-free": {
@@ -6663,7 +6663,7 @@
           "rank": 4,
           "url": "https://play.google.com/store/apps/details?id=com.oakever.sortparade&hl=en&gl=US",
           "developer": "Oakever Games",
-          "rating": 4.741335,
+          "rating": 4.741225,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbBOhzPIaLC3cMM5GrNKXTXpclO5hHhx5bprq5cj37eW5_UCXLfNKIfxWSGtnnNWwc3vK2lha3NOd2mgjsD1Ou186DW8YI",
           "platform": "Google Play",
           "summary": "",
@@ -6715,7 +6715,7 @@
           "rank": 8,
           "url": "https://play.google.com/store/apps/details?id=io.voodoo.paper2&hl=en&gl=US",
           "developer": "VOODOO",
-          "rating": 4.0840087,
+          "rating": 4.0839787,
           "icon": "https://play-lh.googleusercontent.com/PSMBBIWBFv1UWUP4NBv7LlvAwbZjv0CTPhiEzfoW_53-YcMbGcSb0yZtPfn9xjk4dzIh-QA9BMmpruSUXBZflJY",
           "platform": "Google Play",
           "summary": "",
@@ -6754,7 +6754,7 @@
           "rank": 11,
           "url": "https://play.google.com/store/apps/details?id=com.agavegames.wordtiles&hl=en&gl=US",
           "developer": "Agave Games",
-          "rating": 4.860208,
+          "rating": 4.8601947,
           "icon": "https://play-lh.googleusercontent.com/gYYiR-72QhIzDE3ZYVmJfVc9TlHyTFQIwPDA_mwGpqwVViWNtsuqa-JXXmUrzqDDgMC2rvF7mE-kEBVc9Eh1nn4",
           "platform": "Google Play",
           "summary": "",
@@ -6793,7 +6793,7 @@
           "rank": 14,
           "url": "https://play.google.com/store/apps/details?id=com.sled.surfers.game&hl=en&gl=US",
           "developer": "CrazyLabs LTD",
-          "rating": 4.4282274,
+          "rating": 4.427736,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZY38YVemeF_87AeRsd926THCe5NULvmd7jzgvMetPmNbjTvlmetyJ3kC-GAJmwwzvNbaBQt7-F1a5KdvHJMnUNrypjAe4",
           "platform": "Google Play",
           "summary": "",
@@ -6806,7 +6806,7 @@
           "rank": 15,
           "url": "https://play.google.com/store/apps/details?id=com.nebula.mahjongtile&hl=en&gl=US",
           "developer": "Nebula  Studio",
-          "rating": 4.84171,
+          "rating": 4.841763,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_OeAG7BTEhlrLn14bkuXlNmJR-DMC2HtnyIJkwvMyyI6KDsdIphGZregidf_A3RXTcT7hy-t9vUl1_mOTZGEmrEx0kQ",
           "platform": "Google Play",
           "summary": "",
@@ -6884,7 +6884,7 @@
           "rank": 21,
           "url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator&hl=en&gl=US",
           "developer": "FALCON GAMES",
-          "rating": 4.769572,
+          "rating": 4.7704678,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY4QJmnbDq3ETAlFyYp_-LWXV8NMoxl1EPXOj6pm-igwENBQVYXrS1wy1TWS259CW7fYF1p2ig1sRpBHqyhitPRzZJO5g",
           "platform": "Google Play",
           "summary": "",
@@ -7079,7 +7079,7 @@
           "rank": 36,
           "url": "https://play.google.com/store/apps/details?id=com.oakever.arrows&hl=en&gl=US",
           "developer": "Oakever Games",
-          "rating": 4.8474617,
+          "rating": 4.847697,
           "icon": "https://play-lh.googleusercontent.com/if8FX9b5Xc2IfJLSwJs9Gd8CkietQVnCxpm8RKly4G87dJiBrdyBAgsCaVjZ_jW-4unzPv7ccVayfjz16cg72Q",
           "platform": "Google Play",
           "summary": "",
@@ -7092,7 +7092,7 @@
           "rank": 37,
           "url": "https://play.google.com/store/apps/details?id=puzzle.happy.tidy.room&hl=en&gl=US",
           "developer": "Brave Labs",
-          "rating": 4.586563,
+          "rating": 4.5871797,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZeQ78949PCiy5jKreEEz681bNrisqUv94-rXrZyD5lkfH8lcuWAOCK-t_XicWaZo-80wdBFhId3csPWiHaDP-3pp85yA",
           "platform": "Google Play",
           "summary": "",
@@ -7269,7 +7269,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:46.483Z",
+      "updatedAt": "2026-12-23T14:04:30.549Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -7356,7 +7356,7 @@
           "rank": 6,
           "url": "https://play.google.com/store/apps/details?id=com.playrix.township&hl=en&gl=US",
           "developer": "Playrix",
-          "rating": 4.686636,
+          "rating": 4.686665,
           "icon": "https://play-lh.googleusercontent.com/bVg7mo4Mdc1bq882a-q3SxgiWKIiRLsW1MdYcwXvtLEDlXrKorLm3p8kHB2MUJhWL5tjVk6_-_I2DOAIwmR2EA",
           "platform": "Google Play",
           "summary": "",
@@ -7551,7 +7551,7 @@
           "rank": 21,
           "url": "https://play.google.com/store/apps/details?id=com.phs.global&hl=en&gl=US",
           "developer": "37GAMES GLOBAL",
-          "rating": 4.3107853,
+          "rating": 4.3114057,
           "icon": "https://play-lh.googleusercontent.com/HOFXbIOJIZGru5_UM5hdGDmP7HIgxGJEx4dQAbPClmAtrNw3tVL9fY5NNHfa7VgIMFU-Sr3-s5FQGfaYJYhP",
           "platform": "Google Play",
           "summary": "",
@@ -7577,7 +7577,7 @@
           "rank": 23,
           "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en&gl=US",
           "developer": "GARENA INTERNATIONAL I",
-          "rating": 4.36221,
+          "rating": 4.362184,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphahcYvDOj9TY2n_Ow0PghMcPHDcOiya9n_yZAhusS4JmV60NpgnRx7omoGLwODEObmeX7WX2lsFvhIDBE-1bPysttMqviE",
           "platform": "Google Play",
           "summary": "",
@@ -7733,7 +7733,7 @@
           "rank": 35,
           "url": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=en&gl=US",
           "developer": "COGNOSPHERE PTE. LTD.",
-          "rating": 3.3191295,
+          "rating": 3.3190866,
           "icon": "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O",
           "platform": "Google Play",
           "summary": "",
@@ -7785,7 +7785,7 @@
           "rank": 39,
           "url": "https://play.google.com/store/apps/details?id=com.s01.global&hl=en&gl=US",
           "developer": "Century Games Innovation Pte. Ltd.",
-          "rating": 4.4191647,
+          "rating": 4.4211087,
           "icon": "https://play-lh.googleusercontent.com/4_JTVfSvadb3P01izF2fL47w183NO4oqje4gtwZIKf05-iCu9SI7ldG8vYfGZFpbN_-wXMWVexolzqqZqzJKWg",
           "platform": "Google Play",
           "summary": "",
@@ -7798,7 +7798,7 @@
           "rank": 40,
           "url": "https://play.google.com/store/apps/details?id=com.diamondlife.slots.vegas.free&hl=en&gl=US",
           "developer": "SpinX Games Limited",
-          "rating": 4.83344,
+          "rating": 4.8334293,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZvz0LJKbALy3QNSjH5hghQKE5OuDz8kyzSOw2Hzl6xJFCFK17R5VI3WDUzeMWSSd8hpiXYY9xLKc1fV_211EkTIMxm9dI",
           "platform": "Google Play",
           "summary": "",
@@ -7928,7 +7928,7 @@
           "rank": 50,
           "url": "https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en&gl=US",
           "developer": "Level Infinite",
-          "rating": 4.3356814,
+          "rating": 4.335689,
           "icon": "https://play-lh.googleusercontent.com/Se7jR6A5R0Mk9ClaIguf46yi2K3k32JsqKb3gAtrktIh3JwnFfxrQRmG9GLvdMpbxbMrReUOxzDkStxGxNo-5Q",
           "platform": "Google Play",
           "summary": "",
@@ -7936,7 +7936,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:46.525Z",
+      "updatedAt": "2026-12-23T14:04:30.589Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -8075,7 +8075,7 @@
           "rank": 10,
           "url": "https://play.google.com/store/apps/details?id=com.agavegames.findthecat2&hl=en&gl=JP",
           "developer": "Agave Games",
-          "rating": 4.7874494,
+          "rating": 4.7934365,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZHsZ70PINYahK6eWWkwUagdRsmteGEnDlOT_-9a_nGBEk5HERYbb2y_kAvzUNXWoPkD7sBvtQpNIOwL78yvtmUilM1Og",
           "platform": "Google Play",
           "summary": "",
@@ -8088,7 +8088,7 @@
           "rank": 11,
           "url": "https://play.google.com/store/apps/details?id=com.lasertag.lightwars&hl=en&gl=JP",
           "developer": "Sunbird Creative Labs LLC",
-          "rating": 4.6,
+          "rating": 4.571429,
           "icon": "https://play-lh.googleusercontent.com/ACB2sm6Q0sGNGbNoW5ese-uYP1xPFENUlxpyB5mLttzSDF_-Qx3aBDjM7nD5eKzoR_-SXwFJm7Nre12Hy7g",
           "platform": "Google Play",
           "summary": "",
@@ -8170,7 +8170,7 @@
           "icon": "https://play-lh.googleusercontent.com/JbRTlZXakcfZFqT0dk6EbBs5O6HneROB_PbvIiXQrqtUY1CYiHAwBwjQpfw9i62xR9mOJal9li3QrPFQ9_Os5iQ",
           "platform": "Google Play",
           "summary": "",
-          "change": 3,
+          "change": 0,
           "isNew": false
         },
         {
@@ -8183,7 +8183,7 @@
           "icon": "https://play-lh.googleusercontent.com/euxw3bfsJwNJI6h-JOgY-3BHAkAHK21NJuiKH-Dz9-xv6egXimMy7phmtZWG1nCRRxSYiimyCI06IfAUnUVoWA",
           "platform": "Google Play",
           "summary": "",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -8196,7 +8196,7 @@
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbBOhzPIaLC3cMM5GrNKXTXpclO5hHhx5bprq5cj37eW5_UCXLfNKIfxWSGtnnNWwc3vK2lha3NOd2mgjsD1Ou186DW8YI",
           "platform": "Google Play",
           "summary": "",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -8209,7 +8209,7 @@
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZeQ78949PCiy5jKreEEz681bNrisqUv94-rXrZyD5lkfH8lcuWAOCK-t_XicWaZo-80wdBFhId3csPWiHaDP-3pp85yA",
           "platform": "Google Play",
           "summary": "",
-          "change": -1,
+          "change": 0,
           "isNew": false
         },
         {
@@ -8283,7 +8283,7 @@
           "rank": 26,
           "url": "https://play.google.com/store/apps/details?id=com.farlightgames.pgame.gp&hl=en&gl=JP",
           "developer": "FARLIGHT",
-          "rating": 3.830357,
+          "rating": 3.8230088,
           "icon": "https://play-lh.googleusercontent.com/nIjO9pFz1R7G_wct00QMBKVqAmLHs2TqiaCmSUJfnKPw7yG_VzSmp26TRGCmm98v-Mye0MtsW_xz8CHNdIFD1A",
           "platform": "Google Play",
           "summary": "",
@@ -8465,7 +8465,7 @@
           "rank": 40,
           "url": "https://play.google.com/store/apps/details?id=com.grandgames.magicsort&hl=en&gl=JP",
           "developer": "Grand Games A.Ş.",
-          "rating": 4.0135136,
+          "rating": 4.018059,
           "icon": "https://play-lh.googleusercontent.com/WpTMBQdhAVa2y3tzsw5T4h9aT5C9Ng1fo3m5JGp0fi4bCD3Gcw8hOPodjjbs2moXX71FH21eSfPMVpR3OL6B",
           "platform": "Google Play",
           "summary": "",
@@ -8491,7 +8491,7 @@
           "rank": 42,
           "url": "https://play.google.com/store/apps/details?id=com.sniper.shoot.hide.game&hl=en&gl=JP",
           "developer": "CrazyLabs LTD",
-          "rating": 4.2647057,
+          "rating": 4.242718,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZvnypmIG-GMXujjc-Ov6QQ8TsxIkBkh-Cv3SZK0L9VpjtTO4yNGkgb5dmmTsG-LGR0UCPR4VBBgUAfKIfPi8z4aMc-2g7f",
           "platform": "Google Play",
           "summary": "",
@@ -8603,7 +8603,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:46.526Z",
+      "updatedAt": "2026-12-23T14:04:30.590Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -8729,7 +8729,7 @@
           "rank": 9,
           "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=en&gl=JP",
           "developer": "Elementa Games",
-          "rating": 3.963801,
+          "rating": 4.0615387,
           "icon": "https://play-lh.googleusercontent.com/MtgEUppacG78tdQOmd8BfkKCNmK0XsMjO1BNU-cD4hfbbBU1vnfK0Iqieblr8n6eHoG4Ipmls4pUrL1_rQFxYw",
           "platform": "Google Play",
           "summary": "",
@@ -8742,7 +8742,7 @@
           "rank": 10,
           "url": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global&hl=en&gl=JP",
           "developer": "HK KURO GAMES LIMITED",
-          "rating": 4.3331833,
+          "rating": 4.3322854,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYrSwn38iri-J1qBPPQdecEfoKHddPpgx8uHuVBEaZEoF03CA566xtzvTCFXVD5UOY2icGRNKNxRBq7BgvOba3R9NsGbR_D",
           "platform": "Google Play",
           "summary": "",
@@ -9145,7 +9145,7 @@
           "rank": 41,
           "url": "https://play.google.com/store/apps/details?id=jp.gungho.pad&hl=en&gl=JP",
           "developer": "GungHo Online Entertainment, Inc.",
-          "rating": 3.1278036,
+          "rating": 3.127794,
           "icon": "https://play-lh.googleusercontent.com/ra7eGhpGZqaK3zVeyaat5kJZ3qRiJVQ8Yel-fOB4o5lWh6WgeivGdzRTJl14tAKKqBkcDYmw_DSziNL_Dq9F",
           "platform": "Google Play",
           "summary": "",
@@ -9270,7 +9270,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:46.798Z",
+      "updatedAt": "2026-12-23T14:04:30.824Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -9447,7 +9447,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:48.135Z",
+      "updatedAt": "2026-12-23T14:04:31.902Z",
       "sourceUpdatedAt": "2026-12-23",
       "source": "MomoRank 第三方公开榜"
     },
@@ -9624,7 +9624,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:48.160Z",
+      "updatedAt": "2026-12-23T14:04:32.126Z",
       "sourceUpdatedAt": "2026-12-23",
       "source": "MomoRank 第三方公开榜"
     },
@@ -9801,7 +9801,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-23T14:01:48.296Z",
+      "updatedAt": "2026-12-23T14:04:32.188Z",
       "sourceUpdatedAt": "2026-12-23",
       "source": "MomoRank 第三方公开榜"
     }
@@ -18220,163 +18220,163 @@
       "checkedAt": "2026-10-08T06:05:05.58Z"
     },
     {
-      "id": "play-us-free",
-      "ok": true,
-      "count": 50,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
-    },
-    {
       "id": "play-us-grossing",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
+    },
+    {
+      "id": "play-us-free",
+      "ok": true,
+      "count": 50,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
     },
     {
       "id": "play-jp-free",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
-    },
-    {
-      "id": "play-jp-grossing",
-      "ok": true,
-      "count": 50,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
     },
     {
       "id": "us-free",
       "ok": true,
       "count": 100,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://apps.apple.com/us/iphone/charts/6014?chart=top-free"
     },
     {
-      "id": "jp-free",
+      "id": "play-jp-grossing",
       "ok": true,
-      "count": 100,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
+      "count": 50,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
     },
     {
       "id": "us-grossing",
       "ok": true,
       "count": 100,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014"
+    },
+    {
+      "id": "jp-free",
+      "ok": true,
+      "count": 100,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
     },
     {
       "id": "jp-grossing",
       "ok": true,
       "count": 100,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014"
     },
     {
       "id": "wechat-played",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://www.momorank.com/rankings/most_played"
-    },
-    {
-      "id": "wechat-rising",
-      "ok": true,
-      "count": 10,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://www.momorank.com/rising"
     },
     {
       "id": "wechat-popular",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://www.momorank.com/rankings/popular"
     },
     {
       "id": "wechat-grossing",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://www.momorank.com/rankings/bestseller"
     },
     {
-      "id": "douyin-popular",
+      "id": "wechat-rising",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://www.momorank.com/douyin/rankings/popular"
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://www.momorank.com/rising"
     },
     {
       "id": "douyin-grossing",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://www.momorank.com/douyin/rankings/bestseller"
     },
     {
-      "id": "reward-news",
+      "id": "douyin-popular",
       "ok": true,
-      "count": 40,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://news.google.com/search?q=rewarded%20gaming"
+      "count": 10,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://www.momorank.com/douyin/rankings/popular"
     },
     {
       "id": "mini-news",
       "ok": true,
-      "count": 40,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "count": 38,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://news.google.com/search?q=%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F"
-    },
-    {
-      "id": "industry",
-      "ok": true,
-      "count": 40,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://www.gamesindustry.biz/"
-    },
-    {
-      "id": "pcgamer",
-      "ok": true,
-      "count": 40,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-      "webUrl": "https://www.pcgamer.com/games/"
     },
     {
       "id": "iaa-news",
       "ok": true,
       "count": 40,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://news.google.com/search?q=%E5%B0%8F%E6%B8%B8%E6%88%8F%20%E5%B9%BF%E5%91%8A%E5%8F%98%E7%8E%B0"
+    },
+    {
+      "id": "industry",
+      "ok": true,
+      "count": 40,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://www.gamesindustry.biz/"
+    },
+    {
+      "id": "reward-news",
+      "ok": true,
+      "count": 40,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://news.google.com/search?q=rewarded%20gaming"
+    },
+    {
+      "id": "pcgamer",
+      "ok": true,
+      "count": 40,
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+      "webUrl": "https://www.pcgamer.com/games/"
     },
     {
       "id": "eurogamer",
       "ok": true,
       "count": 40,
-      "checkedAt": "2026-12-23T14:01:46.482Z",
-      "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+      "checkedAt": "2026-12-23T14:04:30.549Z",
+      "lastSuccessAt": "2026-12-23T14:04:30.549Z",
       "webUrl": "https://www.eurogamer.net/"
     }
   ],
@@ -18390,8 +18390,8 @@
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.825408458709717,
-      "ratingCount": 6116801,
-      "checkedAt": "2026-12-23T14:01:49.910Z",
+      "ratingCount": 6116799,
+      "checkedAt": "2026-12-23T14:04:33.458Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.block.juggle&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "HungryStudio",
@@ -18420,8 +18420,8 @@
       "installs": "100M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.858152389526367,
-      "ratingCount": 6787147,
-      "checkedAt": "2026-12-23T14:01:49.963Z",
+      "ratingCount": 6787151,
+      "checkedAt": "2026-12-23T14:04:33.572Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.vitastudio.mahjong&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Vita Studio.",
@@ -18451,7 +18451,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.654079914093018,
       "ratingCount": 782638,
-      "checkedAt": "2026-12-23T14:01:49.322Z",
+      "checkedAt": "2026-12-23T14:04:33.061Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.oakever.meowdoku&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Oakever Games",
@@ -18481,7 +18481,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.441877841949463,
       "ratingCount": 670488,
-      "checkedAt": "2026-12-23T14:01:50.043Z",
+      "checkedAt": "2026-12-23T14:04:33.630Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=cashgiraffe.app&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Cash Giraffe",
@@ -18511,7 +18511,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.413816452026367,
       "ratingCount": 626521,
-      "checkedAt": "2026-12-23T14:01:50.074Z",
+      "checkedAt": "2026-12-23T14:04:33.696Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=online.moneywell.app&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Money Well",
@@ -18540,8 +18540,8 @@
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.387955665588379,
-      "ratingCount": 1826488,
-      "checkedAt": "2026-12-23T14:01:50.178Z",
+      "ratingCount": 1826520,
+      "checkedAt": "2026-12-23T14:04:33.752Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.justplay.app&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "JustPlay GmbH",
@@ -18569,9 +18569,9 @@
       "url": "https://play.google.com/store/apps/details?id=com.mistplay.mistplay&hl=en&gl=US",
       "installs": "50M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.374903202056885,
+      "rating": 4.374851226806641,
       "ratingCount": 1083853,
-      "checkedAt": "2026-12-23T14:01:50.212Z",
+      "checkedAt": "2026-12-23T14:04:33.805Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.mistplay.mistplay&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "MISTPLAY",
@@ -18601,7 +18601,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.103680610656738,
       "ratingCount": 450758,
-      "checkedAt": "2026-12-23T14:01:50.328Z",
+      "checkedAt": "2026-12-23T14:04:33.888Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.winrgames.bigtime&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "WINR Games Inc",
@@ -18633,7 +18633,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.197031021118164,
       "ratingCountLabel": "248K",
-      "checkedAt": "2026-12-23T14:01:50.301Z",
+      "checkedAt": "2026-12-23T14:04:33.929Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "containsAds": true,
       "id": "google:com.affinity.rewarded_play",
@@ -18670,7 +18670,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.407Z",
+      "checkedAt": "2026-12-23T14:04:34.125Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.bandainamcoent.gget_JP:JP",
       "tags": [
@@ -18689,12 +18689,12 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaCiWzdLdFa7Icz5moPgYXwkHJiOzmUO8UKMYBDApltGtlv-fCRIzH7wxKm_kug1RmSBHv7T93bHLrZ5IAI_JX_IAMPZR4",
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.480251312255859,
+      "rating": 4.4806928634643555,
       "ratingCount": 782638,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.471Z",
+      "checkedAt": "2026-12-23T14:04:34.054Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.oakever.meowdoku:JP",
       "tags": [
@@ -18714,11 +18714,11 @@
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.2723236083984375,
-      "ratingCount": 55083088,
+      "ratingCount": 55083023,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.328Z",
+      "checkedAt": "2026-12-23T14:04:33.054Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.roblox.client",
       "tags": [
@@ -18738,11 +18738,11 @@
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.604227542877197,
-      "ratingCount": 566103,
+      "ratingCount": 566102,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.635Z",
+      "checkedAt": "2026-12-23T14:04:33.363Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.nebula.rotaterings:JP",
       "tags": [
@@ -18762,11 +18762,11 @@
       "installs": "100M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.5885910987854,
-      "ratingCount": 3249209,
+      "ratingCount": 3249219,
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.446Z",
+      "checkedAt": "2026-12-23T14:04:33.130Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.scopely.monopolygo",
       "tags": [
@@ -18786,11 +18786,11 @@
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.630809307098389,
-      "ratingCount": 38808774,
+      "ratingCount": 38808772,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.530Z",
+      "checkedAt": "2026-12-23T14:04:34.159Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.king.candycrushsaga",
       "tags": [
@@ -18814,7 +18814,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.687Z",
+      "checkedAt": "2026-12-23T14:04:34.259Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:triple.sorting.bubble.fish.match:JP",
       "tags": [
@@ -18833,12 +18833,12 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYrSwn38iri-J1qBPPQdecEfoKHddPpgx8uHuVBEaZEoF03CA566xtzvTCFXVD5UOY2icGRNKNxRBq7BgvOba3R9NsGbR_D",
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.333183288574219,
+      "rating": 4.332285404205322,
       "ratingCount": 537397,
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.737Z",
+      "checkedAt": "2026-12-23T14:04:34.493Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.kurogame.wutheringwaves.global:JP",
       "tags": [
@@ -18858,11 +18858,11 @@
       "installs": "500K+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.276115417480469,
-      "ratingCount": 36563,
+      "ratingCount": 36562,
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.842Z",
+      "checkedAt": "2026-12-23T14:04:34.657Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:game.qualiarts.hololive.dreams.jp:JP",
       "tags": [
@@ -18886,7 +18886,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.823Z",
+      "checkedAt": "2026-12-23T14:04:33.309Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.aniplex.fategrandorder:JP",
       "tags": [
@@ -18910,7 +18910,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.823Z",
+      "checkedAt": "2026-12-23T14:04:34.599Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.grandgames.magicsort",
       "tags": [
@@ -18934,7 +18934,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:51.792Z",
+      "checkedAt": "2026-12-23T14:04:34.763Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:jp.co.mixi.monsterstrike:JP",
       "tags": [
@@ -18954,11 +18954,11 @@
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.772913455963135,
-      "ratingCount": 566103,
+      "ratingCount": 566102,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.921Z",
+      "checkedAt": "2026-12-23T14:04:34.713Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.nebula.rotaterings",
       "tags": [
@@ -18982,7 +18982,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:50.962Z",
+      "checkedAt": "2026-12-23T14:04:34.848Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.mergegames.gossipharbor",
       "tags": [
@@ -19002,11 +19002,11 @@
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.7570343017578125,
-      "ratingCount": 6116799,
+      "ratingCount": 6117121,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:51.056Z",
+      "checkedAt": "2026-12-23T14:04:34.925Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.block.juggle:JP",
       "tags": [
@@ -19030,7 +19030,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:51.133Z",
+      "checkedAt": "2026-12-23T14:04:35.107Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.YoStarJP.Arknights:JP",
       "tags": [
@@ -19054,7 +19054,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:51.174Z",
+      "checkedAt": "2026-12-23T14:04:35.082Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.zigzagame.paranoize:JP",
       "tags": [
@@ -19078,7 +19078,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:51.266Z",
+      "checkedAt": "2026-12-23T14:04:35.036Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.mrtgd2.jp.and:JP",
       "tags": [
@@ -19482,11 +19482,11 @@
       "installs": "100M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 3.989929676055908,
-      "ratingCount": 5259272,
+      "ratingCount": 5259277,
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.849Z",
+      "checkedAt": "2026-12-23T14:04:33.534Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.miHoYo.GenshinImpact:JP",
       "tags": [
@@ -19942,7 +19942,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.498Z",
+      "checkedAt": "2026-12-23T14:04:33.182Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.dreamgames.royalmatch",
       "tags": [
@@ -20130,11 +20130,11 @@
       "installs": "1M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.645569801330566,
-      "ratingCount": 18438,
+      "ratingCount": 18532,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.557Z",
+      "checkedAt": "2026-12-23T14:04:33.204Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:find.tidy.house.sort.puzzle.game:JP",
       "tags": [
@@ -20158,7 +20158,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.621Z",
+      "checkedAt": "2026-12-23T14:04:33.350Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.CircleGames.TidyRoom:JP",
       "tags": [
@@ -20178,11 +20178,11 @@
       "installs": "5M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.547224044799805,
-      "ratingCount": 101738,
+      "ratingCount": 101409,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-23T14:01:49.311Z",
+      "checkedAt": "2026-12-23T14:04:33.022Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.CircleGames.TidyRoom",
       "tags": [
@@ -20407,6 +20407,11 @@
     }
   },
   "snapshots": [
+    {
+      "key": "history/2026-12-23T14-04-35-111Z.json",
+      "at": "2026-12-23T14:04:35.116Z",
+      "chartCount": 14
+    },
     {
       "key": "history/2026-12-23T14-01-51-793Z.json",
       "at": "2026-12-23T14:01:51.798Z",
@@ -20641,182 +20646,177 @@
       "key": "history/2026-12-15T16-43-09-462Z.json",
       "at": "2026-12-15T16:43:09.470Z",
       "chartCount": 14
-    },
-    {
-      "key": "history/2026-12-15T14-09-17-706Z.json",
-      "at": "2026-12-15T14:09:17.710Z",
-      "chartCount": 14
     }
   ],
   "lastRun": {
-    "at": "2026-12-23T14:01:46.482Z",
+    "at": "2026-12-23T14:04:30.549Z",
     "success": 20,
     "failed": 0,
     "total": 20,
     "items": [
       {
-        "id": "play-us-free",
-        "ok": true,
-        "count": 50,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
-      },
-      {
         "id": "play-us-grossing",
         "ok": true,
         "count": 50,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
+      },
+      {
+        "id": "play-us-free",
+        "ok": true,
+        "count": 50,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
       },
       {
         "id": "play-jp-free",
         "ok": true,
         "count": 50,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
-      },
-      {
-        "id": "play-jp-grossing",
-        "ok": true,
-        "count": 50,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
       },
       {
         "id": "us-free",
         "ok": true,
         "count": 100,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://apps.apple.com/us/iphone/charts/6014?chart=top-free"
       },
       {
-        "id": "jp-free",
+        "id": "play-jp-grossing",
         "ok": true,
-        "count": 100,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
+        "count": 50,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
       },
       {
         "id": "us-grossing",
         "ok": true,
         "count": 100,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014"
+      },
+      {
+        "id": "jp-free",
+        "ok": true,
+        "count": 100,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
       },
       {
         "id": "jp-grossing",
         "ok": true,
         "count": 100,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014"
       },
       {
         "id": "wechat-played",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://www.momorank.com/rankings/most_played"
-      },
-      {
-        "id": "wechat-rising",
-        "ok": true,
-        "count": 10,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://www.momorank.com/rising"
       },
       {
         "id": "wechat-popular",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://www.momorank.com/rankings/popular"
       },
       {
         "id": "wechat-grossing",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://www.momorank.com/rankings/bestseller"
       },
       {
-        "id": "douyin-popular",
+        "id": "wechat-rising",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://www.momorank.com/douyin/rankings/popular"
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://www.momorank.com/rising"
       },
       {
         "id": "douyin-grossing",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://www.momorank.com/douyin/rankings/bestseller"
       },
       {
-        "id": "reward-news",
+        "id": "douyin-popular",
         "ok": true,
-        "count": 40,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://news.google.com/search?q=rewarded%20gaming"
+        "count": 10,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://www.momorank.com/douyin/rankings/popular"
       },
       {
         "id": "mini-news",
         "ok": true,
-        "count": 40,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "count": 38,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://news.google.com/search?q=%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F"
-      },
-      {
-        "id": "industry",
-        "ok": true,
-        "count": 40,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://www.gamesindustry.biz/"
-      },
-      {
-        "id": "pcgamer",
-        "ok": true,
-        "count": 40,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
-        "webUrl": "https://www.pcgamer.com/games/"
       },
       {
         "id": "iaa-news",
         "ok": true,
         "count": 40,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://news.google.com/search?q=%E5%B0%8F%E6%B8%B8%E6%88%8F%20%E5%B9%BF%E5%91%8A%E5%8F%98%E7%8E%B0"
+      },
+      {
+        "id": "industry",
+        "ok": true,
+        "count": 40,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://www.gamesindustry.biz/"
+      },
+      {
+        "id": "reward-news",
+        "ok": true,
+        "count": 40,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://news.google.com/search?q=rewarded%20gaming"
+      },
+      {
+        "id": "pcgamer",
+        "ok": true,
+        "count": 40,
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
+        "webUrl": "https://www.pcgamer.com/games/"
       },
       {
         "id": "eurogamer",
         "ok": true,
         "count": 40,
-        "checkedAt": "2026-12-23T14:01:46.482Z",
-        "lastSuccessAt": "2026-12-23T14:01:46.482Z",
+        "checkedAt": "2026-12-23T14:04:30.549Z",
+        "lastSuccessAt": "2026-12-23T14:04:30.549Z",
         "webUrl": "https://www.eurogamer.net/"
       }
     ]
   },
-  "attemptedAt": "2026-12-23T14:01:46.482Z",
+  "attemptedAt": "2026-12-23T14:04:30.549Z",
   "lastSync": {
     "at": "2026-10-08T06:53:33.468Z",
     "accepted": [
@@ -21080,7 +21080,7 @@
   ],
   "intelligence": {
     "version": 2,
-    "updatedAt": "2026-12-23T14:01:51.799Z",
+    "updatedAt": "2026-12-23T14:04:35.117Z",
     "actors": [
       {
         "id": "wechat-games",
@@ -23152,7 +23152,8 @@
         "ok": true,
         "count": 10,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "official-adjoe",
@@ -23164,7 +23165,8 @@
         "ok": true,
         "count": 4,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "official-appsflyer",
@@ -23176,67 +23178,8 @@
         "ok": true,
         "count": 10,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "official-xbox",
-        "actorId": "xbox",
-        "name": "Xbox Wire 官方消息",
-        "url": "https://news.xbox.com/en-us/feed/",
-        "kind": "official",
-        "intervalHours": 3,
-        "ok": true,
-        "count": 10,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "official-google-ads",
-        "actorId": "google-ads",
-        "name": "Google Ads 官方订阅",
-        "url": "https://blog.google/products/ads-commerce/rss/",
-        "kind": "official",
-        "intervalHours": 3,
-        "ok": true,
-        "count": 20,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "official-googleplay",
-        "actorId": "googleplay",
-        "name": "Google Play 官方订阅",
-        "url": "https://blog.google/products/google-play/rss/",
-        "kind": "official",
-        "intervalHours": 3,
-        "ok": true,
-        "count": 20,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "official-playstation",
-        "actorId": "playstation",
-        "name": "PlayStation 官方订阅",
-        "url": "https://blog.playstation.com/feed/",
-        "kind": "official",
-        "intervalHours": 3,
-        "ok": true,
-        "count": 10,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "official-zynga",
-        "actorId": "zynga",
-        "name": "Zynga 官方订阅",
-        "url": "https://www.zynga.com/feed/",
-        "kind": "official",
-        "intervalHours": 3,
-        "ok": true,
-        "count": 30,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "official-godot",
@@ -23248,67 +23191,73 @@
         "ok": true,
         "count": 15,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-wechat-games",
-        "actorId": "wechat-games",
-        "name": "微信小游戏 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E5%B9%B3%E5%8F%B0%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        "ok": true,
-        "count": 2,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "official-supercent",
-        "actorId": "supercent",
-        "name": "Supercent 官方订阅",
-        "url": "https://medium.com/feed/supercent-blog",
+        "id": "official-playstation",
+        "actorId": "playstation",
+        "name": "PlayStation 官方订阅",
+        "url": "https://blog.playstation.com/feed/",
         "kind": "official",
         "intervalHours": 3,
         "ok": true,
         "count": 10,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-kuaishou-games",
-        "actorId": "kuaishou-games",
-        "name": "快手小游戏 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E5%BF%AB%E6%89%8B%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "id": "official-xbox",
+        "actorId": "xbox",
+        "name": "Xbox Wire 官方消息",
+        "url": "https://news.xbox.com/en-us/feed/",
+        "kind": "official",
+        "intervalHours": 3,
         "ok": true,
-        "count": 0,
+        "count": 10,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-douyin-games",
-        "actorId": "douyin-games",
-        "name": "抖音小游戏 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E6%8A%96%E9%9F%B3%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E5%B9%B3%E5%8F%B0%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "id": "official-googleplay",
+        "actorId": "googleplay",
+        "name": "Google Play 官方订阅",
+        "url": "https://blog.google/products/google-play/rss/",
+        "kind": "official",
+        "intervalHours": 3,
         "ok": true,
-        "count": 1,
+        "count": 20,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-leiting",
-        "actorId": "leiting",
-        "name": "雷霆游戏 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "id": "official-google-ads",
+        "actorId": "google-ads",
+        "name": "Google Ads 官方订阅",
+        "url": "https://blog.google/products/ads-commerce/rss/",
+        "kind": "official",
+        "intervalHours": 3,
         "ok": true,
-        "count": 0,
+        "count": 20,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "official-zynga",
+        "actorId": "zynga",
+        "name": "Zynga 官方订阅",
+        "url": "https://www.zynga.com/feed/",
+        "kind": "official",
+        "intervalHours": 3,
+        "ok": true,
+        "count": 30,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "official-apple-appstore",
@@ -23320,7 +23269,60 @@
         "ok": true,
         "count": 30,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "official-supercent",
+        "actorId": "supercent",
+        "name": "Supercent 官方订阅",
+        "url": "https://medium.com/feed/supercent-blog",
+        "kind": "official",
+        "intervalHours": 3,
+        "ok": true,
+        "count": 10,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-wechat-games",
+        "actorId": "wechat-games",
+        "name": "微信小游戏 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E5%B9%B3%E5%8F%B0%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 2,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-douyin-games",
+        "actorId": "douyin-games",
+        "name": "抖音小游戏 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E6%8A%96%E9%9F%B3%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E5%B9%B3%E5%8F%B0%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 1,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-kuaishou-games",
+        "actorId": "kuaishou-games",
+        "name": "快手小游戏 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E5%BF%AB%E6%89%8B%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-4399",
@@ -23332,7 +23334,21 @@
         "ok": true,
         "count": 8,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-leiting",
+        "actorId": "leiting",
+        "name": "雷霆游戏 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-37games",
@@ -23344,7 +23360,8 @@
         "ok": true,
         "count": 4,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-yodo1",
@@ -23356,19 +23373,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-oceanengine",
-        "actorId": "oceanengine",
-        "name": "巨量引擎 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E5%B7%A8%E9%87%8F%E5%BC%95%E6%93%8E%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        "ok": true,
-        "count": 1,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-net-ease",
@@ -23380,20 +23386,8 @@
         "ok": true,
         "count": 4,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-tencent-games",
-        "actorId": "tencent-games",
-        "name": "腾讯游戏 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        "ok": false,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T09:51:08.813Z",
-        "error": "HTTP 429"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-mihoyo",
@@ -23405,7 +23399,21 @@
         "ok": true,
         "count": 30,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-oceanengine",
+        "actorId": "oceanengine",
+        "name": "巨量引擎 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E5%B7%A8%E9%87%8F%E5%BC%95%E6%93%8E%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 1,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-tencent-ads",
@@ -23417,7 +23425,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-mintegral",
@@ -23429,7 +23438,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-topon",
@@ -23441,7 +23451,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-tradplus",
@@ -23453,7 +23464,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-appsflyer",
@@ -23465,44 +23477,8 @@
         "ok": true,
         "count": 3,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-singular",
-        "actorId": "singular",
-        "name": "Singular 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Singular%22%20%22mobile%20attribution%22%20OR%20%22game%20marketing%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-mobvista",
-        "actorId": "mobvista",
-        "name": "汇量科技 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E6%B1%87%E9%87%8F%E7%A7%91%E6%8A%80%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        "ok": false,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T09:51:08.813Z",
-        "error": "HTTP 429"
-      },
-      {
-        "id": "actor-unity",
-        "actorId": "unity",
-        "name": "Unity 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Unity%20Technologies%22%20OR%20%22Unity%20Ads%22%20OR%20%22LevelPlay%22%20game%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 4,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-adjust",
@@ -23514,7 +23490,21 @@
         "ok": true,
         "count": 21,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-singular",
+        "actorId": "singular",
+        "name": "Singular 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Singular%22%20%22mobile%20attribution%22%20OR%20%22game%20marketing%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-applovin",
@@ -23526,7 +23516,21 @@
         "ok": true,
         "count": 30,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-unity",
+        "actorId": "unity",
+        "name": "Unity 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Unity%20Technologies%22%20OR%20%22Unity%20Ads%22%20OR%20%22LevelPlay%22%20game%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 4,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-liftoff",
@@ -23538,19 +23542,8 @@
         "ok": true,
         "count": 19,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-google-admob",
-        "actorId": "google-admob",
-        "name": "Google AdMob 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Google%20AdMob%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-moloco",
@@ -23562,31 +23555,21 @@
         "ok": true,
         "count": 8,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-saygames",
-        "actorId": "saygames",
-        "name": "SayGames 新闻发现",
+        "id": "actor-google-admob",
+        "actorId": "google-admob",
+        "name": "Google AdMob 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22SayGames%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Google%20AdMob%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-homa",
-        "actorId": "homa",
-        "name": "Homa 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Homa%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 1,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-google-ads",
@@ -23598,7 +23581,34 @@
         "ok": true,
         "count": 18,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-saygames",
+        "actorId": "saygames",
+        "name": "SayGames 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22SayGames%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-homa",
+        "actorId": "homa",
+        "name": "Homa 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Homa%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 1,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-kwalee",
@@ -23610,20 +23620,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-voodoo",
-        "actorId": "voodoo",
-        "name": "Voodoo 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Voodoo%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": false,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T09:51:08.813Z",
-        "error": "HTTP 429"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-crazylabs",
@@ -23635,44 +23633,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-zynga",
-        "actorId": "zynga",
-        "name": "Zynga 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Zynga%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 8,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-playtika",
-        "actorId": "playtika",
-        "name": "Playtika 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Playtika%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": false,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T02:14:16.852Z",
-        "error": "HTTP 429"
-      },
-      {
-        "id": "actor-scopely",
-        "actorId": "scopely",
-        "name": "Scopely 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Scopely%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 21,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-supersonic",
@@ -23684,19 +23646,46 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-rovio",
-        "actorId": "rovio",
-        "name": "Rovio 新闻发现",
+        "id": "actor-zynga",
+        "actorId": "zynga",
+        "name": "Zynga 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Rovio%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Zynga%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 13,
+        "count": 8,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-mobvista",
+        "actorId": "mobvista",
+        "name": "汇量科技 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E6%B1%87%E9%87%8F%E7%A7%91%E6%8A%80%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 6,
+        "checkedAt": "2026-12-23T14:04:35.117Z",
+        "lastSuccessAt": "2026-12-23T14:04:35.117Z"
+      },
+      {
+        "id": "actor-scopely",
+        "actorId": "scopely",
+        "name": "Scopely 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Scopely%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 21,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-supercell",
@@ -23708,7 +23697,21 @@
         "ok": true,
         "count": 11,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-rovio",
+        "actorId": "rovio",
+        "name": "Rovio 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Rovio%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 13,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-mistplay",
@@ -23720,19 +23723,20 @@
         "ok": true,
         "count": 1,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-justplay",
-        "actorId": "justplay",
-        "name": "JustPlay 新闻发现",
+        "id": "actor-playtika",
+        "actorId": "playtika",
+        "name": "Playtika 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22JustPlay%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Playtika%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "count": 17,
+        "checkedAt": "2026-12-23T14:04:35.117Z",
+        "lastSuccessAt": "2026-12-23T14:04:35.117Z"
       },
       {
         "id": "actor-almedia",
@@ -23744,7 +23748,21 @@
         "ok": true,
         "count": 5,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-justplay",
+        "actorId": "justplay",
+        "name": "JustPlay 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22JustPlay%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-digital-turbine",
@@ -23756,7 +23774,8 @@
         "ok": true,
         "count": 10,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-xsolla",
@@ -23768,32 +23787,8 @@
         "ok": true,
         "count": 12,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-adjoe",
-        "actorId": "adjoe",
-        "name": "adjoe 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22adjoe%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": false,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T09:51:08.813Z",
-        "error": "HTTP 429"
-      },
-      {
-        "id": "actor-niko-partners",
-        "actorId": "niko-partners",
-        "name": "Niko Partners 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Niko%20Partners%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 6,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-sensor-tower",
@@ -23805,7 +23800,21 @@
         "ok": true,
         "count": 12,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-niko-partners",
+        "actorId": "niko-partners",
+        "name": "Niko Partners 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Niko%20Partners%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 6,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-centurygames",
@@ -23817,7 +23826,20 @@
         "ok": true,
         "count": 1,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-voodoo",
+        "actorId": "voodoo",
+        "name": "Voodoo 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Voodoo%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 8,
+        "checkedAt": "2026-12-23T14:04:35.117Z",
+        "lastSuccessAt": "2026-12-23T14:04:35.117Z"
       },
       {
         "id": "actor-godot",
@@ -23829,20 +23851,8 @@
         "ok": true,
         "count": 9,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-learnings",
-        "actorId": "learnings",
-        "name": "乐信圣文 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E4%B9%90%E4%BF%A1%E5%9C%A3%E6%96%87%22%20OR%20%22Learnings%22%20%22casual%20games%22%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        "ok": false,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T09:51:08.813Z",
-        "error": "HTTP 429"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-playstation",
@@ -23854,19 +23864,8 @@
         "ok": true,
         "count": 30,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-steam",
-        "actorId": "steam",
-        "name": "Steam / Valve 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Valve%20Corporation%22%20OR%20%22Steam%22%20%22game%20distribution%22%20OR%20%22Steamworks%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 30,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-xbox",
@@ -23878,7 +23877,8 @@
         "ok": true,
         "count": 30,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-googleplay",
@@ -23890,19 +23890,21 @@
         "ok": true,
         "count": 13,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
-        "id": "actor-roblox",
-        "actorId": "roblox",
-        "name": "Roblox 新闻发现",
+        "id": "actor-steam",
+        "actorId": "steam",
+        "name": "Steam / Valve 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Roblox%20Corporation%22%20OR%20%22Roblox%22%20%22developer%20economy%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Valve%20Corporation%22%20OR%20%22Steam%22%20%22game%20distribution%22%20OR%20%22Steamworks%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 0,
+        "count": 30,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-epicgames",
@@ -23914,7 +23916,21 @@
         "ok": true,
         "count": 30,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-roblox",
+        "actorId": "roblox",
+        "name": "Roblox 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22Roblox%20Corporation%22%20OR%20%22Roblox%22%20%22developer%20economy%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:01:51.799Z",
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-nintendo",
@@ -23926,20 +23942,8 @@
         "ok": true,
         "count": 26,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
-      },
-      {
-        "id": "actor-appmagic",
-        "actorId": "appmagic",
-        "name": "AppMagic 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22AppMagic%22%20mobile%20OR%20games%20OR%20revenue%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": false,
-        "count": 0,
-        "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T09:51:08.813Z",
-        "error": "HTTP 429"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-apple-appstore",
@@ -23951,7 +23955,20 @@
         "ok": true,
         "count": 19,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-tencent-games",
+        "actorId": "tencent-games",
+        "name": "腾讯游戏 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 9,
+        "checkedAt": "2026-12-23T14:04:35.117Z",
+        "lastSuccessAt": "2026-12-23T14:04:35.117Z"
       },
       {
         "id": "actor-dataeye",
@@ -23963,7 +23980,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-hungrystudio",
@@ -23975,7 +23993,8 @@
         "ok": true,
         "count": 1,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-oakever",
@@ -23987,7 +24006,8 @@
         "ok": true,
         "count": 0,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-dreamgames",
@@ -23999,7 +24019,8 @@
         "ok": true,
         "count": 2,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-microfun",
@@ -24011,7 +24032,8 @@
         "ok": true,
         "count": 3,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
       },
       {
         "id": "actor-supercent",
@@ -24023,7 +24045,44 @@
         "ok": true,
         "count": 3,
         "checkedAt": "2026-12-23T14:01:51.799Z",
-        "lastSuccessAt": "2026-12-23T14:01:51.799Z"
+        "lastSuccessAt": "2026-12-23T14:01:51.799Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-adjoe",
+        "actorId": "adjoe",
+        "name": "adjoe 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22adjoe%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:04:35.117Z",
+        "lastSuccessAt": "2026-12-23T14:04:35.117Z"
+      },
+      {
+        "id": "actor-learnings",
+        "actorId": "learnings",
+        "name": "乐信圣文 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E4%B9%90%E4%BF%A1%E5%9C%A3%E6%96%87%22%20OR%20%22Learnings%22%20%22casual%20games%22%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 0,
+        "checkedAt": "2026-12-23T14:04:35.117Z",
+        "lastSuccessAt": "2026-12-23T14:04:35.117Z"
+      },
+      {
+        "id": "actor-appmagic",
+        "actorId": "appmagic",
+        "name": "AppMagic 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22AppMagic%22%20mobile%20OR%20games%20OR%20revenue%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 4,
+        "checkedAt": "2026-12-23T14:04:35.117Z",
+        "lastSuccessAt": "2026-12-23T14:04:35.117Z"
       }
     ],
     "items": [
@@ -25808,7 +25867,7 @@
         "noise": false,
         "materialReady": false,
         "undated": false,
-        "archived": false,
+        "archived": true,
         "selectionMode": "rule-v1",
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
       },
@@ -29097,6 +29156,36 @@
         "ruleScore": 35,
         "noise": false,
         "materialReady": true,
+        "undated": false,
+        "archived": true,
+        "selectionMode": "rule-v1",
+        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
+      },
+      {
+        "id": "33a11fe1792748211292",
+        "title": "腾讯游戏安全ACE携手游游多启动游戏安全共建计划 - 凤凰网科技",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMlJCSG1PRHdrMUQxYVp0QlBUUjBneG9hSWY3N1lxM1ZHTXRjNGhkd2lpTjFjVXZOcGcycU5Kemd5eFZNMHRENlh2aDk?oc=5",
+        "source": "凤凰网科技",
+        "sourceId": "actor-tencent-games",
+        "publisherUrl": "https://tech.ifeng.com/",
+        "publishedAt": "2026-12-18T10:34:49.000Z",
+        "discoveredAt": "2026-12-18T21:53:26.641Z",
+        "summary": "腾讯游戏安全ACE携手游游多启动游戏安全共建计划 凤凰网科技",
+        "origin": "discovery",
+        "ownerActorId": null,
+        "collectionActorId": "tencent-games",
+        "evidenceType": "媒体发现 · 原文及事实待核查",
+        "contentType": "news",
+        "actorIds": [
+          "tencent-games"
+        ],
+        "tags": [
+          "行业",
+          "手游"
+        ],
+        "ruleScore": 35,
+        "noise": false,
+        "materialReady": false,
         "undated": false,
         "archived": true,
         "selectionMode": "rule-v1",
@@ -36157,36 +36246,6 @@
           "行业",
           "IAA",
           "买量"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
-        "undated": false,
-        "archived": true,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
-        "id": "33a11fe1792748211292",
-        "title": "腾讯游戏安全ACE携手游游多启动游戏安全共建计划 - 凤凰网科技",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMlJCSG1PRHdrMUQxYVp0QlBUUjBneG9hSWY3N1lxM1ZHTXRjNGhkd2lpTjFjVXZOcGcycU5Kemd5eFZNMHRENlh2aDk?oc=5",
-        "source": "凤凰网科技",
-        "sourceId": "actor-tencent-games",
-        "publisherUrl": "https://tech.ifeng.com/",
-        "publishedAt": "2026-12-15T08:00:00.000Z",
-        "discoveredAt": "2026-12-18T21:53:26.641Z",
-        "summary": "腾讯游戏安全ACE携手游游多启动游戏安全共建计划 凤凰网科技",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "tencent-games",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "tencent-games"
-        ],
-        "tags": [
-          "行业",
-          "手游"
         ],
         "ruleScore": 35,
         "noise": false,
@@ -45586,25 +45645,21 @@
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
       },
       {
-        "id": "95df627b4ee005e89ae9",
+        "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaUlRUWYwZjVwN3lZVlBFaURuY3JnZ3JrVTBpRTdNVjI4aVU1VXE0MWd6a2NrR19UTFBIZGtwM0k5cHloMzZVRVBRaW02LTA?oc=5",
         "title": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 - GameRes",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaUlRUWYwZjVwN3lZVlBFaURuY3JnZ3JrVTBpRTdNVjI4aVU1VXE0MWd6a2NrR19UTFBIZGtwM0k5cHloMzZVRVBRaW02LTA?oc=5",
         "source": "GameRes",
-        "sourceId": "actor-wechat-games",
-        "publisherUrl": "https://www.gameres.com/",
+        "summary": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 GameRes",
         "publishedAt": "2026-12-09T07:37:15.000Z",
         "discoveredAt": "2026-12-09T16:27:18.940Z",
-        "summary": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 GameRes",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "wechat-games",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "wechat-games"
-        ],
         "tags": [
           "小游戏"
+        ],
+        "contentType": "news",
+        "evidenceType": "媒体报道 · 尚未独立核实",
+        "origin": "discovery",
+        "actorIds": [
+          "wechat-games"
         ],
         "ruleScore": 57,
         "noise": false,
@@ -58527,36 +58582,6 @@
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
       },
       {
-        "id": "448b18b7865e8671e322",
-        "title": "Playtika layoffs: CEO says ‘almost every employee is using AI daily’ - The Next Web",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13NlgtTnBRNklqZ1NBOEx1b0VRQW96NTV4WDhmcW1GNFFzQWF5VHpESkZvbmJMQmFzSGZfWEw1Snh3b2VMLThpb0JjeXVERXZqRUI4NVZvdUNEU0VKQkY2dmhUN1ZVYjF2QUFoWWlMcHlsbS1uLXExUHJJVWozQQ?oc=5",
-        "source": "The Next Web",
-        "sourceId": "actor-playtika",
-        "publisherUrl": "https://thenextweb.com/",
-        "publishedAt": "2026-12-02T18:35:11.000Z",
-        "discoveredAt": "2026-12-20T14:01:04.914Z",
-        "summary": "Playtika layoffs: CEO says ‘almost every employee is using AI daily’ The Next Web",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "playtika",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "playtika"
-        ],
-        "tags": [
-          "行业",
-          "手游"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
-        "undated": false,
-        "archived": true,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
         "id": "12fb0099ee9ac3463dbb",
         "title": "AppLovin Stock Has Disappointed for a Year: Why Susquehanna Sees 35% Upside - TIKR.com",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZl9uNlRVMnpURFR3cHQ1ck9WeTZUS0FrZkxNMGpnNkstMWNPN1piWldrRzBaUnl6VWZyRXprcUpxelVwWTkxSWE2OUZKS3l1enRxdU5hdWJsZEpvODhid0lwX2o3YlI4bW9zUWppOENNWlg3cE9laTN3Uy1uY3IwenVxeE9JRmhpQldMOXlpWWQzQ2czUkUyUktGUTFUWkNF?oc=5",
@@ -59768,6 +59793,36 @@
         "ruleScore": 35,
         "noise": false,
         "materialReady": true,
+        "undated": false,
+        "archived": true,
+        "selectionMode": "rule-v1",
+        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
+      },
+      {
+        "id": "448b18b7865e8671e322",
+        "title": "Playtika layoffs: CEO says ‘almost every employee is using AI daily’ - The Next Web",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13NlgtTnBRNklqZ1NBOEx1b0VRQW96NTV4WDhmcW1GNFFzQWF5VHpESkZvbmJMQmFzSGZfWEw1Snh3b2VMLThpb0JjeXVERXZqRUI4NVZvdUNEU0VKQkY2dmhUN1ZVYjF2QUFoWWlMcHlsbS1uLXExUHJJVWozQQ?oc=5",
+        "source": "The Next Web",
+        "sourceId": "actor-playtika",
+        "publisherUrl": "https://thenextweb.com/",
+        "publishedAt": "2026-12-02T08:00:00.000Z",
+        "discoveredAt": "2026-12-20T14:01:04.914Z",
+        "summary": "Playtika layoffs: CEO says ‘almost every employee is using AI daily’ The Next Web",
+        "origin": "discovery",
+        "ownerActorId": null,
+        "collectionActorId": "playtika",
+        "evidenceType": "媒体发现 · 原文及事实待核查",
+        "contentType": "news",
+        "actorIds": [
+          "playtika"
+        ],
+        "tags": [
+          "行业",
+          "手游"
+        ],
+        "ruleScore": 35,
+        "noise": false,
+        "materialReady": false,
         "undated": false,
         "archived": true,
         "selectionMode": "rule-v1",
@@ -63503,14 +63558,14 @@
         "title": "Voodoo and Hungry Studio have launched their own ad products - Mobilegamer.biz",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXNpLVFjcUNjdEVnQ0VUMkVNNVJQUzk4UjZJcExKR3J1eDhBVUJPZE5wdFlYWHJMV1loV2dVYmVBSTM3RjRFYTVQcnVtUDA4RGhsMWxmb1NoUGNnaS0zV2JPUk1lN18wa053aVRIdWdSbE1YNFNXazBpc3N3WkdFTDYwX0E3aVNza0syeUxB?oc=5",
         "source": "Mobilegamer.biz",
-        "sourceId": "actor-hungrystudio",
+        "sourceId": "actor-voodoo",
         "publisherUrl": "https://mobilegamer.biz/",
         "publishedAt": "2026-12-01T08:00:00.000Z",
         "discoveredAt": "2026-12-01T10:48:19.068Z",
         "summary": "Voodoo and Hungry Studio have launched their own ad products Mobilegamer.biz",
         "origin": "discovery",
         "ownerActorId": null,
-        "collectionActorId": "hungrystudio",
+        "collectionActorId": "voodoo",
         "evidenceType": "媒体发现 · 原文及事实待核查",
         "contentType": "news",
         "actorIds": [
@@ -78288,7 +78343,7 @@
         "publishedAt": "2026-12-23T12:21:00.000Z",
         "discoveredAt": "2026-12-23T14:01:49.196Z",
         "firstAt": "2026-12-23T12:21:00.000Z",
-        "heat": 0.953,
+        "heat": 0.951,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -78321,7 +78376,7 @@
         "publishedAt": "2026-12-23T11:36:40.000Z",
         "discoveredAt": "2026-12-23T14:01:49.196Z",
         "firstAt": "2026-12-23T11:36:40.000Z",
-        "heat": 0.932,
+        "heat": 0.931,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78354,7 +78409,7 @@
         "publishedAt": "2026-12-23T09:37:00.000Z",
         "discoveredAt": "2026-12-23T09:51:07.252Z",
         "firstAt": "2026-12-23T09:37:00.000Z",
-        "heat": 0.88,
+        "heat": 0.879,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -78387,7 +78442,7 @@
         "publishedAt": "2026-12-23T09:00:00.000Z",
         "discoveredAt": "2026-12-23T09:51:07.087Z",
         "firstAt": "2026-12-23T09:00:00.000Z",
-        "heat": 0.865,
+        "heat": 0.864,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -78421,7 +78476,7 @@
         "publishedAt": "2026-12-23T08:50:59.000Z",
         "discoveredAt": "2026-12-23T09:51:08.813Z",
         "firstAt": "2026-12-23T08:50:59.000Z",
-        "heat": 0.861,
+        "heat": 0.86,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78490,7 +78545,7 @@
         "publishedAt": "2026-12-23T00:00:00.000Z",
         "discoveredAt": "2026-12-23T02:14:16.852Z",
         "firstAt": "2026-12-23T00:00:00.000Z",
-        "heat": 0.667,
+        "heat": 0.666,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 44,
@@ -78524,7 +78579,7 @@
         "publishedAt": "2026-12-22T20:43:14.000Z",
         "discoveredAt": "2026-12-22T21:25:33.612Z",
         "firstAt": "2026-12-22T20:43:14.000Z",
-        "heat": 0.607,
+        "heat": 0.606,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -78593,7 +78648,7 @@
         "publishedAt": "2026-12-22T18:30:00.000Z",
         "discoveredAt": "2026-12-22T21:25:33.612Z",
         "firstAt": "2026-12-22T18:30:00.000Z",
-        "heat": 0.569,
+        "heat": 0.568,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 44,
@@ -78627,7 +78682,7 @@
         "publishedAt": "2026-12-22T17:00:00.000Z",
         "discoveredAt": "2026-12-22T21:25:33.612Z",
         "firstAt": "2026-12-22T17:00:00.000Z",
-        "heat": 0.545,
+        "heat": 0.544,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 44,
@@ -78695,7 +78750,7 @@
         "publishedAt": "2026-12-22T14:37:40.000Z",
         "discoveredAt": "2026-12-22T15:49:16.340Z",
         "firstAt": "2026-12-22T14:37:40.000Z",
-        "heat": 0.509,
+        "heat": 0.508,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -78763,7 +78818,7 @@
         "publishedAt": "2026-12-22T11:07:10.000Z",
         "discoveredAt": "2026-12-22T14:02:48.450Z",
         "firstAt": "2026-12-22T11:07:10.000Z",
-        "heat": 0.46,
+        "heat": 0.459,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78901,7 +78956,7 @@
         "publishedAt": "2026-12-21T20:04:30.000Z",
         "discoveredAt": "2026-12-22T00:26:45.093Z",
         "firstAt": "2026-12-21T20:04:30.000Z",
-        "heat": 0.298,
+        "heat": 0.297,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -78973,7 +79028,7 @@
         "publishedAt": "2026-12-21T19:00:00.000Z",
         "discoveredAt": "2026-12-22T00:26:46.792Z",
         "firstAt": "2026-12-21T19:00:00.000Z",
-        "heat": 0.289,
+        "heat": 0.288,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -79265,10 +79320,9 @@
             "title": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 - GameRes",
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaUlRUWYwZjVwN3lZVlBFaURuY3JnZ3JrVTBpRTdNVjI4aVU1VXE0MWd6a2NrR19UTFBIZGtwM0k5cHloMzZVRVBRaW02LTA?oc=5",
             "source": "GameRes",
-            "publisherUrl": "https://www.gameres.com/",
             "publishedAt": "2026-12-09T07:37:15.000Z",
             "origin": "discovery",
-            "evidenceType": "媒体发现 · 原文及事实待核查"
+            "evidenceType": "媒体报道 · 尚未独立核实"
           }
         ],
         "verification": "媒体报道；事实待核查"
@@ -120463,10 +120517,10 @@
       "notice": "来源数量表示发布渠道候选，不证明报道独立或事实属实。初始旧文只进历史，未知日期不进入热点与日报。"
     },
     "run": {
-      "at": "2026-12-23T14:01:51.799Z",
-      "success": 66,
-      "failed": 7,
-      "skipped": 0,
+      "at": "2026-12-23T14:04:35.117Z",
+      "success": 7,
+      "failed": 0,
+      "skipped": 66,
       "total": 73
     }
   }
