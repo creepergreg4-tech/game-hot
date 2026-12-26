@@ -103415,186 +103415,296 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-26",
-        "publishedAt": "2026-12-26T01:00:00.000Z",
-        "generatedAt": "2026-12-26T02:56:04.156Z",
-        "windowStart": "2026-12-25T01:00:00.000Z",
-        "windowEnd": "2026-12-26T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-25T14:00:00Z",
+        "windowEnd": "2026-12-26T14:00:00Z",
+        "publishedAt": "2026-12-26T14:07:02.331234+00:00",
+        "generatedAt": "2026-12-26T14:07:02.331234+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-26T14:03:52.465Z",
         "entries": [
           {
-            "id": "1b96986959a162f8fbad",
-            "title": "Singular: Trends in Mobile Game Marketing in Q3'26 | GameDev Reports is powered by Mellow - Substack",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2RydktCWWJNTTlWN2ZzQmJGQXBsWjkyX2RGbzQxeEZfNUpwVU53S24tNl9BRktwYnJTcGZOTDV4dW9YWHVhX1RYZTBtNlRPREExLUVsSThodGJyT0kxY1R1dzMzQXk5Wkh4S1MzUFRGRzFuaHJfMWdwbzhpb3QyZUJnal9wems5S3c?oc=5",
-            "summary": "Singular: Trends in Mobile Game Marketing in Q3'26 | GameDev Reports is powered by Mellow Substack",
+            "id": "2026-12-260",
+            "title": "Singular 样本中，三季度游戏广告支出环比下降 18.59%",
+            "summary": "GameDev Reports 解读 Singular，12 月 25 日。报告只覆盖 Singular 客户，统计的是 2026 年第三季度。复盘时把预算变化与安装成本拆开，再按渠道对照首日广告收入和次日回访成本。不能据此推断全行业全年缩量。",
+            "url": "https://gamedevreports.substack.com/p/singular-trends-in-mobile-game-marketing-af6",
             "actorIds": [
               "singular"
             ],
             "tags": [
-              "行业",
-              "买量"
+              "行业"
             ],
-            "publishedAt": "2026-12-25T14:31:02.000Z",
-            "discoveredAt": "2026-12-25T17:41:15.064Z",
-            "firstAt": "2026-12-25T14:31:02.000Z",
-            "heat": 0.699,
+            "publishedAt": "2026-12-25T14:31:02Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-25T14:31:02Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "Singular: Trends in Mobile Game Marketing in Q3'26 | GameDev Reports is powered by Mellow - Substack",
-                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2RydktCWWJNTTlWN2ZzQmJGQXBsWjkyX2RGbzQxeEZfNUpwVU53S24tNl9BRktwYnJTcGZOTDV4dW9YWHVhX1RYZTBtNlRPREExLUVsSThodGJyT0kxY1R1dzMzQXk5Wkh4S1MzUFRGRzFuaHJfMWdwbzhpb3QyZUJnal9wems5S3c?oc=5",
-                "source": "Substack",
-                "publisherUrl": "https://gamedevreports.substack.com/",
-                "publishedAt": "2026-12-25T14:31:02.000Z",
+                "title": "Singular 样本中，三季度游戏广告支出环比下降 18.59%",
+                "url": "https://gamedevreports.substack.com/p/singular-trends-in-mobile-game-marketing-af6",
+                "source": "GameDev Reports 解读 Singular",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-25T14:31:02Z",
+                "evidenceType": "媒体原文"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "1d2064acc268fe10c11b",
-            "title": "Playtika Announces Marilyn Monroe Collaboration Across Slotomania and Slots Portfolio - Quiver Quantitative",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTTJjbk1TLURfbzVWXzJiZzI0emdhUGlkd0pKNTJXVDduRGVCRU0wcXRVTExfcWtlRS1LRFBZUHZjQWxvbGtMcFQyR3BRUUdyTzlDV3Vua2ZoNXBoZ1AtWXJiUlN3TzZNcFhza1dXVUIzTGZjZFNoZkVqbE1YR25oVzNGcWlnOEo0WWEwcHkxdWxGT0RweG9udDZid0lHSmF1a2UxSFpHUGdiZXpKMnFDbUozaGRFeVpFTGc?oc=5",
-            "summary": "Playtika Announces Marilyn Monroe Collaboration Across Slotomania and Slots Portfolio Quiver Quantitative",
+            "id": "2026-12-261",
+            "title": "《星布谷地》自动捕虫失效，部分玩家质疑装修耗时",
+            "summary": "观察者网，新浪转载，12 月 26 日。更新说明提到同行角色行为异常，未点名自动虫场。玩家反馈停止操作后同伴不再持续捕虫。建议拿同一件装饰作目标，测纯手动和正常离线收益分别需要多久。游戏内货币无法据此折算为现金。",
+            "url": "https://kandian.sina.cn/article_1887344341_707e96d502001zb9d.html",
             "actorIds": [
-              "playtika"
+              "mihoyo"
             ],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-25T13:10:00.000Z",
-            "discoveredAt": "2026-12-25T17:41:15.064Z",
-            "firstAt": "2026-12-25T13:10:00.000Z",
-            "heat": 0.672,
+            "publishedAt": "2026-12-26T01:49:00Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-26T01:49:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "Playtika Announces Marilyn Monroe Collaboration Across Slotomania and Slots Portfolio - Quiver Quantitative",
-                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTTJjbk1TLURfbzVWXzJiZzI0emdhUGlkd0pKNTJXVDduRGVCRU0wcXRVTExfcWtlRS1LRFBZUHZjQWxvbGtMcFQyR3BRUUdyTzlDV3Vua2ZoNXBoZ1AtWXJiUlN3TzZNcFhza1dXVUIzTGZjZFNoZkVqbE1YR25oVzNGcWlnOEo0WWEwcHkxdWxGT0RweG9udDZid0lHSmF1a2UxSFpHUGdiZXpKMnFDbUozaGRFeVpFTGc?oc=5",
-                "source": "Quiver Quantitative",
-                "publisherUrl": "https://www.quiverquant.com/",
-                "publishedAt": "2026-12-25T13:10:00.000Z",
+                "title": "《星布谷地》自动捕虫失效，部分玩家质疑装修耗时",
+                "url": "https://kandian.sina.cn/article_1887344341_707e96d502001zb9d.html",
+                "source": "观察者网，新浪转载",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-26T01:49:00Z",
+                "evidenceType": "媒体原文"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "900b0d66b71abd3debb0",
-            "title": "Playtika Holding Corp. (PLTK) Adds Marilyn Monroe Content Across Three Slots Games - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQclQ2ekZMd0Vlb25iX21mQUdJVUVzMF90MVNjZnNZak9uM3VxSUdjNFdONm5UY2J4OEUyNlo3Q2RYazE4eW9KLVhYcENfSmJzSTlwUXNCUDIwQkRKTzlrUFhxTjczX2M2blZLeC1xMjhfdmZKZUlMbVQ2VzVrNGJiYkRtclFPZnJ6VVUtLWNJR2FiVjRfaHRCSE54NXVyRG9RTTM4VFV4U0w4YW96OG81UjJxREVRSy1Ma1NSYXF6Z0ZPbTN4UENMLVViRXVRMXJHdE5jQU10aEw?oc=5",
-            "summary": "Playtika Holding Corp. (PLTK) Adds Marilyn Monroe Content Across Three Slots Games TradingView",
+            "id": "2026-12-262",
+            "title": "米哈游披露初始号治理案件",
+            "summary": "快科技，12 月 26 日。报道涉及批量生产账号和非法出售个人信息。做新手奖励时，分别跟踪正常首兑耗时、误判申诉率和申诉后补发时长，避免把审核中的奖励显示成已到账。",
+            "url": "https://news.mydrivers.com/1/1176/1176198.htm",
             "actorIds": [
-              "playtika"
+              "mihoyo"
             ],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-25T13:00:00.000Z",
-            "discoveredAt": "2026-12-25T17:41:15.064Z",
-            "firstAt": "2026-12-25T13:00:00.000Z",
-            "heat": 0.669,
+            "publishedAt": "2026-12-25T23:14:47Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-25T23:14:47Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "Playtika Holding Corp. (PLTK) Adds Marilyn Monroe Content Across Three Slots Games - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQclQ2ekZMd0Vlb25iX21mQUdJVUVzMF90MVNjZnNZak9uM3VxSUdjNFdONm5UY2J4OEUyNlo3Q2RYazE4eW9KLVhYcENfSmJzSTlwUXNCUDIwQkRKTzlrUFhxTjczX2M2blZLeC1xMjhfdmZKZUlMbVQ2VzVrNGJiYkRtclFPZnJ6VVUtLWNJR2FiVjRfaHRCSE54NXVyRG9RTTM4VFV4U0w4YW96OG81UjJxREVRSy1Ma1NSYXF6Z0ZPbTN4UENMLVViRXVRMXJHdE5jQU10aEw?oc=5",
-                "source": "TradingView",
-                "publisherUrl": "https://www.tradingview.com/",
-                "publishedAt": "2026-12-25T13:00:00.000Z",
+                "title": "米哈游披露初始号治理案件",
+                "url": "https://news.mydrivers.com/1/1176/1176198.htm",
+                "source": "快科技",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-25T23:14:47Z",
+                "evidenceType": "媒体原文"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "34d97298ef52eacc42d6",
-            "title": "Playtika Brings Marilyn Monroe to Its Slots Games in a Landmark Collaboration Celebrating Her 100th Birthday - GlobeNewswire",
-            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUzNQdnNZMExFaHF6RUZEbjdzSmRjUk1jeHpJTjNoR0dPVG5rVHY5T3BZV0pfOGJXclBJekJNS3R4eVAxSHNOR2NUT3d5aTFUM3RwaEJuVUhmeGhZc2N2a0RUSFFvTWRiNWhiMUl6VHl5aFE4bER2QWFkZ0R2cHV1TUpoc2ZBeThPWDJKMEpPYWstX0hPdjBWcWpfdGhoNHhwd2twbURXMkdNRlZGMVZGMGlPYnF5QThCZFhrYVdVQnAyQlFqcWlVRzRhN2E2ZzVjS3NFSjRsTDI5blJXMC1IdEhEc3AzTkxnRGEyVjVsZ3RSN3B1V3VvSHBhUVM5Q3dZVVFEeVo5UlRKTFRP?oc=5",
-            "summary": "Playtika Brings Marilyn Monroe to Its Slots Games in a Landmark Collaboration Celebrating Her 100th Birthday GlobeNewswire",
-            "actorIds": [
-              "playtika"
-            ],
+            "id": "2026-12-263",
+            "title": "《Gleam Gatherers》宣布预约破十万，计划 1 月 6 日上线",
+            "summary": "gamebiz 报道制作委员会消息，12 月 26 日。团队公布了预约达标奖励，包括 3000 个方块、10 张招募券和限定套装。上线后可对比领完奖励到第一次主动编队的时间。预约数不能当作安装数。",
+            "url": "https://gamebiz.jp/news/437257",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-25T13:00:00.000Z",
-            "discoveredAt": "2026-12-25T17:41:15.064Z",
-            "firstAt": "2026-12-25T13:00:00.000Z",
-            "heat": 0.669,
+            "publishedAt": "2026-12-26T10:00:00Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-26T10:00:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "Playtika Brings Marilyn Monroe to Its Slots Games in a Landmark Collaboration Celebrating Her 100th Birthday - GlobeNewswire",
-                "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUzNQdnNZMExFaHF6RUZEbjdzSmRjUk1jeHpJTjNoR0dPVG5rVHY5T3BZV0pfOGJXclBJekJNS3R4eVAxSHNOR2NUT3d5aTFUM3RwaEJuVUhmeGhZc2N2a0RUSFFvTWRiNWhiMUl6VHl5aFE4bER2QWFkZ0R2cHV1TUpoc2ZBeThPWDJKMEpPYWstX0hPdjBWcWpfdGhoNHhwd2twbURXMkdNRlZGMVZGMGlPYnF5QThCZFhrYVdVQnAyQlFqcWlVRzRhN2E2ZzVjS3NFSjRsTDI5blJXMC1IdEhEc3AzTkxnRGEyVjVsZ3RSN3B1V3VvSHBhUVM5Q3dZVVFEeVo5UlRKTFRP?oc=5",
-                "source": "GlobeNewswire",
-                "publisherUrl": "https://www.globenewswire.com/",
-                "publishedAt": "2026-12-25T13:00:00.000Z",
+                "title": "《Gleam Gatherers》宣布预约破十万，计划 1 月 6 日上线",
+                "url": "https://gamebiz.jp/news/437257",
+                "source": "gamebiz 报道制作委员会消息",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-26T10:00:00Z",
+                "evidenceType": "媒体原文"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "b635be793ce655f128ef",
-            "title": "AppLovin (APP) Could Be a Big Winner Over the Next 5 Years as Its AI Advertising Engine Gets Smarter - Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV1VIMVJET2tuQUt3WTgxTUVRZWFSYUtBZEhieUtpR0FXWFhnM1lVYVA5N2tmM1BoUE14UkxheUVudUdKeGdheUlLQUs1TkxqZHR5YlVibmt6X3hSUEdOMEJULUVGU2w2c2NGczliMWotWEs0RU5YTHRFY3BCcG9CT1BMbXU2LUdqdXBZdWJqVDJXTjFWTkppOHBKMXRjdw?oc=5",
-            "summary": "AppLovin (APP) Could Be a Big Winner Over the Next 5 Years as Its AI Advertising Engine Gets Smarter Yahoo Finance",
-            "actorIds": [
-              "applovin"
-            ],
+            "id": "2026-12-264",
+            "title": "《BanG Dream!》跨年活动分批开放",
+            "summary": "gamebiz 报道 Bushiroad 消息，12 月 26 日。媒体整理 24 日直播，26 日安排新曲，31 日开放比赛曲目、活动与限定招募，1 月 4 日再开新招募。可借鉴分批开放方式，分别测内容更新和奖励更新带来的回访。",
+            "url": "https://gamebiz.jp/news/437276",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "IAA",
-              "买量"
+              "行业"
             ],
-            "publishedAt": "2026-12-25T02:12:00.000Z",
-            "discoveredAt": "2026-12-25T03:01:43.536Z",
-            "firstAt": "2026-12-25T02:12:00.000Z",
-            "heat": 0.49,
+            "publishedAt": "2026-12-26T04:46:00Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-26T04:46:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "AppLovin (APP) Could Be a Big Winner Over the Next 5 Years as Its AI Advertising Engine Gets Smarter - Yahoo Finance",
-                "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV1VIMVJET2tuQUt3WTgxTUVRZWFSYUtBZEhieUtpR0FXWFhnM1lVYVA5N2tmM1BoUE14UkxheUVudUdKeGdheUlLQUs1TkxqZHR5YlVibmt6X3hSUEdOMEJULUVGU2w2c2NGczliMWotWEs0RU5YTHRFY3BCcG9CT1BMbXU2LUdqdXBZdWJqVDJXTjFWTkppOHBKMXRjdw?oc=5",
-                "source": "Yahoo Finance",
-                "publisherUrl": "https://finance.yahoo.com/",
-                "publishedAt": "2026-12-25T02:12:00.000Z",
+                "title": "《BanG Dream!》跨年活动分批开放",
+                "url": "https://gamebiz.jp/news/437276",
+                "source": "gamebiz 报道 Bushiroad 消息",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-26T04:46:00Z",
+                "evidenceType": "媒体原文"
               }
+            ]
+          },
+          {
+            "id": "2026-12-265",
+            "title": "Steamworks 开发者反馈身份核验提速",
+            "summary": "Twisted Voxel，12 月 26 日。部分开发者称新流程在数分钟内完成。样本无法保证每个团队都能获得相同速度，排期时应分别记录身份核验、商店资料审核和版本审核耗时。",
+            "url": "https://twistedvoxel.com/valve-steamworks-faster-identity-verification/",
+            "actorIds": [
+              "steam"
             ],
-            "verification": "媒体报道；事实待核查"
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-26T06:49:47Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-26T06:49:47Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "Steamworks 开发者反馈身份核验提速",
+                "url": "https://twistedvoxel.com/valve-steamworks-faster-identity-verification/",
+                "source": "Twisted Voxel",
+                "origin": "discovery",
+                "publishedAt": "2026-12-26T06:49:47Z",
+                "evidenceType": "媒体原文"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-266",
+            "title": "《Big Walk》让合作解谜可以随时回头再试",
+            "summary": "PC Gamer 年度选评，12 月 25 日。作者提到许多谜题可以离开再回来，失败无需从头开始。可测试卡关时保留进度、先去玩另一题，观察玩家是否主动返回原题。",
+            "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-25T17:00:00.000Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-25T17:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "《Big Walk》让合作解谜可以随时回头再试",
+                "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+                "source": "PC Gamer 年度选评",
+                "origin": "discovery",
+                "publishedAt": "2026-12-25T17:00:00.000Z",
+                "evidenceType": "媒体原文"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-267",
+            "title": "《Paralives》用自由摆放降低装修限制",
+            "summary": "PC Gamer 年度选评，12 月 25 日。作者介绍了脱离网格建墙、改变物品大小和颜色等操作。对照《星布谷地》，分别量出赚够家具费用和完成摆放的时间，判断玩家的耐心耗在哪一步。",
+            "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-25T18:00:00.000Z",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-25T18:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "《Paralives》用自由摆放降低装修限制",
+                "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+                "source": "PC Gamer 年度选评",
+                "origin": "discovery",
+                "publishedAt": "2026-12-25T18:00:00.000Z",
+                "evidenceType": "媒体原文"
+              }
+            ]
           }
         ],
-        "briefs": [],
+        "briefs": [
+          {
+            "id": "2026-12-26-charts",
+            "title": "五款竞品与十四张榜单",
+            "summary": "最值得先试的是日本免费榜第 3 的《ひらめき事件簿》。它把观察矛盾、选择回应和即时结果压进一次三选一，适合验证短局答题能否让玩家愿意再来一题。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-26.html",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-26T14:07:02.331234+00:00",
+            "discoveredAt": "2026-12-26T14:07:02.331234+00:00",
+            "firstAt": "2026-12-25T14:31:02Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "查看完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-26.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-26T14:07:02.331234+00:00",
+                "evidenceType": "榜单对照"
+              }
+            ]
+          }
+        ],
         "quiet": false
       },
       {
