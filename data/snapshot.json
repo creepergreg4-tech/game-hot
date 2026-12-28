@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "公开阅读站 2.0 · 行动者雷达",
-  "updatedAt": "2026-12-28T14:05:09.907Z",
+  "updatedAt": "2026-12-28T14:10:09.722Z",
   "charts": {
     "wechat-played": {
       "id": "wechat-played",
@@ -176,7 +176,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:11.518Z",
+      "updatedAt": "2026-12-28T14:10:11.021Z",
       "sourceUpdatedAt": "2026-12-28",
       "source": "MomoRank 第三方公开榜"
     },
@@ -353,7 +353,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:11.576Z",
+      "updatedAt": "2026-12-28T14:10:11.134Z",
       "sourceUpdatedAt": "2026-12-28",
       "source": "MomoRank 第三方公开榜"
     },
@@ -530,7 +530,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:12.325Z",
+      "updatedAt": "2026-12-28T14:10:11.744Z",
       "sourceUpdatedAt": "2026-12-28",
       "source": "MomoRank 第三方公开榜"
     },
@@ -2048,8 +2048,8 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:10.416Z",
-      "sourceUpdatedAt": "2026-12-28T06:05:10-07:00",
+      "updatedAt": "2026-12-28T14:10:10.041Z",
+      "sourceUpdatedAt": "2026-12-28T06:07:50-07:00",
       "source": "Apple 官方 RSS"
     },
     "jp-grossing": {
@@ -3566,8 +3566,8 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:10.681Z",
-      "sourceUpdatedAt": "2026-12-28T06:05:10-07:00",
+      "updatedAt": "2026-12-28T14:10:10.252Z",
+      "sourceUpdatedAt": "2026-12-28T06:10:10-07:00",
       "source": "Apple 官方 RSS"
     },
     "us-grossing": {
@@ -5084,8 +5084,8 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:10.426Z",
-      "sourceUpdatedAt": "2026-12-28T06:00:41-07:00",
+      "updatedAt": "2026-12-28T14:10:10.048Z",
+      "sourceUpdatedAt": "2026-12-28T06:10:10-07:00",
       "source": "Apple 官方 RSS"
     },
     "jp-free": {
@@ -6602,8 +6602,8 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:10.568Z",
-      "sourceUpdatedAt": "2026-12-28T06:05:10-07:00",
+      "updatedAt": "2026-12-28T14:10:10.183Z",
+      "sourceUpdatedAt": "2026-12-28T06:10:10-07:00",
       "source": "Apple 官方 RSS"
     },
     "play-us-free": {
@@ -6624,7 +6624,7 @@
           "rank": 1,
           "url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=US",
           "developer": "Roblox Corporation",
-          "rating": 4.2772317,
+          "rating": 4.2772303,
           "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE",
           "platform": "Google Play",
           "summary": "",
@@ -6637,7 +6637,7 @@
           "rank": 2,
           "url": "https://play.google.com/store/apps/details?id=com.block.juggle&hl=en&gl=US",
           "developer": "HungryStudio",
-          "rating": 4.822208,
+          "rating": 4.8221717,
           "icon": "https://play-lh.googleusercontent.com/5FLR-EBlfNvoV9ydZkOMDqRF10nV64XcKdZzW_oQzmz2e8Me9PS5Zncnvviki0J3XumjO2a_lg6_IdwOqwnV",
           "platform": "Google Play",
           "summary": "",
@@ -6676,7 +6676,7 @@
           "rank": 5,
           "url": "https://play.google.com/store/apps/details?id=com.puffer.basedemolish&hl=en&gl=US",
           "developer": "VOODOO",
-          "rating": 4.8089433,
+          "rating": 4.8134923,
           "icon": "https://play-lh.googleusercontent.com/ZkGi0oQI2RqGK-MgjX7exGoX-uTqCMExZ4aPcAZg7KVSq4XZSPEJZOrQyflhfRFMWY4tenqNYluoWlXwDcXr",
           "platform": "Google Play",
           "summary": "",
@@ -6702,7 +6702,7 @@
           "rank": 7,
           "url": "https://play.google.com/store/apps/details?id=com.oakever.sortparade&hl=en&gl=US",
           "developer": "Oakever Games",
-          "rating": 4.7415247,
+          "rating": 4.7412395,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbBOhzPIaLC3cMM5GrNKXTXpclO5hHhx5bprq5cj37eW5_UCXLfNKIfxWSGtnnNWwc3vK2lha3NOd2mgjsD1Ou186DW8YI",
           "platform": "Google Play",
           "summary": "",
@@ -6728,7 +6728,7 @@
           "rank": 9,
           "url": "https://play.google.com/store/apps/details?id=com.tocaboca.tocalifeworld&hl=en&gl=US",
           "developer": "Toca Boca",
-          "rating": 4.377972,
+          "rating": 4.3779416,
           "icon": "https://play-lh.googleusercontent.com/lEKobEaVYFjKzD0vrCvemdfwHOcMGMWBjBZ4h_bmN159rdvNOAIc8Zrtc5S6MfDWi9AU8B4_bD07JPT0oBmQng",
           "platform": "Google Play",
           "summary": "",
@@ -6780,7 +6780,7 @@
           "rank": 13,
           "url": "https://play.google.com/store/apps/details?id=com.fungames.blockcraft&hl=en&gl=US",
           "developer": "Wildlife Studios",
-          "rating": 4.4767485,
+          "rating": 4.4768925,
           "icon": "https://play-lh.googleusercontent.com/Nu36aaM2u2mVaItdPaWfHDWp1pi-yExZ_ibd2_ElMmaIuyZ7lB3IxA_p-6tpCTSICDYGQGW9j-Uua20dxBcQEw",
           "platform": "Google Play",
           "summary": "",
@@ -6910,7 +6910,7 @@
           "rank": 23,
           "url": "https://play.google.com/store/apps/details?id=com.sled.surfers.game&hl=en&gl=US",
           "developer": "CrazyLabs LTD",
-          "rating": 4.433553,
+          "rating": 4.433136,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZY38YVemeF_87AeRsd926THCe5NULvmd7jzgvMetPmNbjTvlmetyJ3kC-GAJmwwzvNbaBQt7-F1a5KdvHJMnUNrypjAe4",
           "platform": "Google Play",
           "summary": "",
@@ -6949,7 +6949,7 @@
           "rank": 26,
           "url": "https://play.google.com/store/apps/details?id=com.agavegames.findthecat2&hl=en&gl=US",
           "developer": "Agave Games",
-          "rating": 4.918584,
+          "rating": 4.918324,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZHsZ70PINYahK6eWWkwUagdRsmteGEnDlOT_-9a_nGBEk5HERYbb2y_kAvzUNXWoPkD7sBvtQpNIOwL78yvtmUilM1Og",
           "platform": "Google Play",
           "summary": "",
@@ -6988,7 +6988,7 @@
           "rank": 29,
           "url": "https://play.google.com/store/apps/details?id=com.playrix.township&hl=en&gl=US",
           "developer": "Playrix",
-          "rating": 4.6875134,
+          "rating": 4.6875057,
           "icon": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU",
           "platform": "Google Play",
           "summary": "",
@@ -7014,7 +7014,7 @@
           "rank": 31,
           "url": "https://play.google.com/store/apps/details?id=com.studio27.MelonPlayground&hl=en&gl=US",
           "developer": "playducky.com",
-          "rating": 4.712658,
+          "rating": 4.7126474,
           "icon": "https://play-lh.googleusercontent.com/9KgS1cF6vWMF9Fl25S36bKr8zDh0ddkTOeN7WpBcQAE-pKfahG2DjUxbQ8sespNoe3KW3qbcaVD8H6DfNys6",
           "platform": "Google Play",
           "summary": "",
@@ -7027,7 +7027,7 @@
           "rank": 32,
           "url": "https://play.google.com/store/apps/details?id=com.agavegames.hexaword&hl=en&gl=US",
           "developer": "Agave Plus",
-          "rating": 4.8791947,
+          "rating": 4.8794136,
           "icon": "https://play-lh.googleusercontent.com/F1qDIQUZI7K4rNKNsjEmIwIDPBT6yAHsBsTv7OJKGWzqYmXSU_y13KyIGIf_k6NqgkJxkb49eyJeDKQtsfAXmQ",
           "platform": "Google Play",
           "summary": "",
@@ -7053,7 +7053,7 @@
           "rank": 34,
           "url": "https://play.google.com/store/apps/details?id=com.cyphergames.royalsmash&hl=en&gl=US",
           "developer": "Cypher Games",
-          "rating": 4.636567,
+          "rating": 4.6364427,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZYeZp9_mZCFiivnFmQxTgrhV49R44W-pHQu2SZPIHV0laQyxgxH0Jlpfj7dnT0MldqDaXIkoPbPb-6blTVhsHxY3pZHvU",
           "platform": "Google Play",
           "summary": "",
@@ -7079,7 +7079,7 @@
           "rank": 36,
           "url": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game&hl=en&gl=US",
           "developer": "SayGames Ltd",
-          "rating": 4.486996,
+          "rating": 4.4869246,
           "icon": "https://play-lh.googleusercontent.com/nB3aVJ6eYhfGa1m1EzgvE0RjH3C13v2wLLrwkQYzsG0427-jyQDopxiddjDOQNpOSoePVcl7jNgBUPXOCVmjXg",
           "platform": "Google Play",
           "summary": "",
@@ -7144,7 +7144,7 @@
           "rank": 41,
           "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&hl=en&gl=US",
           "developer": "Scopely",
-          "rating": 4.5881557,
+          "rating": 4.5881457,
           "icon": "https://play-lh.googleusercontent.com/AUGFPG5XqzHukTUDH2mcdOTpEwlDmZ5hUuWPXwu9IcvcyaBTwhV2WJeKKFAj_UA2m05ZxPgJuhrllXIqlW0i",
           "platform": "Google Play",
           "summary": "",
@@ -7157,7 +7157,7 @@
           "rank": 42,
           "url": "https://play.google.com/store/apps/details?id=com.oakever.arrows&hl=en&gl=US",
           "developer": "Oakever Games",
-          "rating": 4.8509736,
+          "rating": 4.8514237,
           "icon": "https://play-lh.googleusercontent.com/if8FX9b5Xc2IfJLSwJs9Gd8CkietQVnCxpm8RKly4G87dJiBrdyBAgsCaVjZ_jW-4unzPv7ccVayfjz16cg72Q",
           "platform": "Google Play",
           "summary": "",
@@ -7183,7 +7183,7 @@
           "rank": 44,
           "url": "https://play.google.com/store/apps/details?id=com.mergegames.gossipharbor&hl=en&gl=US",
           "developer": "Microfun Limited",
-          "rating": 4.4045978,
+          "rating": 4.4043646,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbBFBLVv2fbcYSVOl8_ALHB8_b1IeUl5kUSKzyk_GhCoqGwImoc39_JbL7Z-UJPw4uHvdmW0YilgPywvjjEk8WZRdnqeX2Z",
           "platform": "Google Play",
           "summary": "",
@@ -7196,7 +7196,7 @@
           "rank": 45,
           "url": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=en&gl=US",
           "developer": "King",
-          "rating": 4.6306233,
+          "rating": 4.630649,
           "icon": "https://play-lh.googleusercontent.com/JvMhIxuwArVmcMReJQB8PIEB1MIQNMGf9j5i914JtkBrHrA55K-nMUIVlYCa7SXAdHtzLtsycEo6NpXeHFxLwvI",
           "platform": "Google Play",
           "summary": "",
@@ -7261,7 +7261,7 @@
           "rank": 50,
           "url": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle&hl=en&gl=US",
           "developer": "Lumi Games",
-          "rating": 4.506008,
+          "rating": 4.5099077,
           "icon": "https://play-lh.googleusercontent.com/P5X4m-dDF31hnhlQvGE1L3MAJonj8KmnQQxj4nQl77Eg8kI2K-XFLu3UGStPC7hgP7VMrTf8ieurxA-rqdukwQ",
           "platform": "Google Play",
           "summary": "",
@@ -7269,7 +7269,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:09.907Z",
+      "updatedAt": "2026-12-28T14:10:09.722Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -7291,7 +7291,7 @@
           "rank": 1,
           "url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=US",
           "developer": "Roblox Corporation",
-          "rating": 4.27717,
+          "rating": 4.2771654,
           "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE",
           "platform": "Google Play",
           "summary": "",
@@ -7304,7 +7304,7 @@
           "rank": 2,
           "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&hl=en&gl=US",
           "developer": "Scopely",
-          "rating": 4.5881557,
+          "rating": 4.5881457,
           "icon": "https://play-lh.googleusercontent.com/AUGFPG5XqzHukTUDH2mcdOTpEwlDmZ5hUuWPXwu9IcvcyaBTwhV2WJeKKFAj_UA2m05ZxPgJuhrllXIqlW0i",
           "platform": "Google Play",
           "summary": "",
@@ -7330,7 +7330,7 @@
           "rank": 4,
           "url": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=en&gl=US",
           "developer": "King",
-          "rating": 4.6306233,
+          "rating": 4.630649,
           "icon": "https://play-lh.googleusercontent.com/JvMhIxuwArVmcMReJQB8PIEB1MIQNMGf9j5i914JtkBrHrA55K-nMUIVlYCa7SXAdHtzLtsycEo6NpXeHFxLwvI",
           "platform": "Google Play",
           "summary": "",
@@ -7343,7 +7343,7 @@
           "rank": 5,
           "url": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch&hl=en&gl=US",
           "developer": "Dream Games, Ltd.",
-          "rating": 4.634447,
+          "rating": 4.6344423,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaY0m3zK19uG8VLGLXrYUP2xhqAw7fvWD2QLU4t7dFMEh7D7aheNEYxYQLyUvUufxyJmanglb4wYkc6vHK3_I2yqGHInts",
           "platform": "Google Play",
           "summary": "",
@@ -7356,7 +7356,7 @@
           "rank": 6,
           "url": "https://play.google.com/store/apps/details?id=com.playrix.township&hl=en&gl=US",
           "developer": "Playrix",
-          "rating": 4.6875057,
+          "rating": 4.6875134,
           "icon": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU",
           "platform": "Google Play",
           "summary": "",
@@ -7369,7 +7369,7 @@
           "rank": 7,
           "url": "https://play.google.com/store/apps/details?id=com.run.tower.defense&hl=en&gl=US",
           "developer": "Century Games PTE. LTD.",
-          "rating": 4.3719196,
+          "rating": 4.371995,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbUP-i0I3W9IBFOrLTfgXjPR5PTia8UeLJVXL5NAxWiQe0Ue4ZzTPdOB9pi-_Cn6hkzycGvWUp-x4MYQxT4Yp_-m4z7rlQ",
           "platform": "Google Play",
           "summary": "",
@@ -7382,7 +7382,7 @@
           "rank": 8,
           "url": "https://play.google.com/store/apps/details?id=com.gof.global&hl=en&gl=US",
           "developer": "Century Games PTE. LTD.",
-          "rating": 4.0743976,
+          "rating": 4.0742383,
           "icon": "https://play-lh.googleusercontent.com/tNMaMiJ4wTQy_TeZSWHdSlP5qH0PGig9g9sDJu2QFvCHdnrbo2u17pX55W4i6KITo56v_ZyICkqLgA2svH9ycQ",
           "platform": "Google Play",
           "summary": "",
@@ -7395,7 +7395,7 @@
           "rank": 9,
           "url": "https://play.google.com/store/apps/details?id=com.moonactive.coinmaster&hl=en&gl=US",
           "developer": "Moon Active",
-          "rating": 4.747731,
+          "rating": 4.747713,
           "icon": "https://play-lh.googleusercontent.com/b5QL7lke38opLtJxvaDw1EEyJuaRjzEEL4j4zt5MtYSWz6t6o9DrG6LkH6rA_lNFHBe4cnXEZR0D_q_IW_-rcQ",
           "platform": "Google Play",
           "summary": "",
@@ -7460,7 +7460,7 @@
           "rank": 14,
           "url": "https://play.google.com/store/apps/details?id=com.superplaystudios.disneysolitairedreams&hl=en&gl=US",
           "developer": "SuperPlay.",
-          "rating": 4.8043027,
+          "rating": 4.804308,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbNV5_ZF9nailam7SYYvy6MLRv7YMhWGnDcTlAWaO9bBcwx1qylw7toEt7mUhpQrNKuYjcaNp3uyU7WUOiCSZYJdgHyjHvh",
           "platform": "Google Play",
           "summary": "",
@@ -7473,7 +7473,7 @@
           "rank": 15,
           "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en&gl=US",
           "developer": "Scopely Explore, Inc.",
-          "rating": 3.427772,
+          "rating": 3.4277518,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha52voW5L6gOvpBj6Ab_CAa_Z7rmRJ7deony0livs4LBmWbOInhTwkj69Mbsq0puv5lYWnwE-RqBuEQ3XaxSwZArJqE0kc",
           "platform": "Google Play",
           "summary": "",
@@ -7512,7 +7512,7 @@
           "rank": 18,
           "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en&gl=US",
           "developer": "GARENA INTERNATIONAL I",
-          "rating": 4.3631783,
+          "rating": 4.3631616,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphahcYvDOj9TY2n_Ow0PghMcPHDcOiya9n_yZAhusS4JmV60NpgnRx7omoGLwODEObmeX7WX2lsFvhIDBE-1bPysttMqviE",
           "platform": "Google Play",
           "summary": "",
@@ -7525,7 +7525,7 @@
           "rank": 19,
           "url": "https://play.google.com/store/apps/details?id=com.phs.global&hl=en&gl=US",
           "developer": "37GAMES GLOBAL",
-          "rating": 4.3337235,
+          "rating": 4.3319306,
           "icon": "https://play-lh.googleusercontent.com/HOFXbIOJIZGru5_UM5hdGDmP7HIgxGJEx4dQAbPClmAtrNw3tVL9fY5NNHfa7VgIMFU-Sr3-s5FQGfaYJYhP",
           "platform": "Google Play",
           "summary": "",
@@ -7538,7 +7538,7 @@
           "rank": 20,
           "url": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&hl=en&gl=US",
           "developer": "Playrix",
-          "rating": 4.7569904,
+          "rating": 4.756999,
           "icon": "https://play-lh.googleusercontent.com/C5Yp55qwwU8zJAkfO9DQTtHauJcmQgMM59HH8odxPM6KlHiqO6WY9jZsWnIN1k3pfgwo2o3e3ygiizwHSIPbY-w",
           "platform": "Google Play",
           "summary": "",
@@ -7616,7 +7616,7 @@
           "rank": 26,
           "url": "https://play.google.com/store/apps/details?id=com.playrix.fishdomdd.gplay&hl=en&gl=US",
           "developer": "Playrix",
-          "rating": 4.6277957,
+          "rating": 4.627804,
           "icon": "https://play-lh.googleusercontent.com/4iWk7Uo0NbUJgggXPghystKEj4UhRwUn95h24Id_3qhNAG22Tq5TRt_TXdStzPeIAuS2ljHBebncQApo1e6hswQ",
           "platform": "Google Play",
           "summary": "",
@@ -7733,7 +7733,7 @@
           "rank": 35,
           "url": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter&hl=en&gl=US",
           "developer": "Activision Publishing, Inc.",
-          "rating": 4.2563868,
+          "rating": 4.256391,
           "icon": "https://play-lh.googleusercontent.com/cKXlbU72_2wSXdjcD_zPWED3EVaaOQVqqHgiA9JoRQMprYen49arNUMTngcRc9UWLnv-ANT9gyQBDQpvAn61lg",
           "platform": "Google Play",
           "summary": "",
@@ -7746,7 +7746,7 @@
           "rank": 36,
           "url": "https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en&gl=US",
           "developer": "MULTICAST GAMES",
-          "rating": 4.734266,
+          "rating": 4.7308145,
           "icon": "https://play-lh.googleusercontent.com/M-UK0n-uJBVdk-DNQHbo1-3epaTzVjWeynD-sfo_lJ56i-zpOYVDF9vX78UPrfgfTI0AMiSzIiB_Z3hGoZtFlA",
           "platform": "Google Play",
           "summary": "",
@@ -7785,7 +7785,7 @@
           "rank": 39,
           "url": "https://play.google.com/store/apps/details?id=com.moonactive.jellybusters&hl=en&gl=US",
           "developer": "Moon Active",
-          "rating": 4.7363935,
+          "rating": 4.737598,
           "icon": "https://play-lh.googleusercontent.com/_6_Bnvbpy1CtnBvuoL-nYrrAvkVkmC0AbdKUGdAJ9nzo04gHdlzKkVE2L086QeKmqgxi6_Y2rhM7AZbXH8oY3A",
           "platform": "Google Play",
           "summary": "",
@@ -7824,7 +7824,7 @@
           "rank": 42,
           "url": "https://play.google.com/store/apps/details?id=com.diamondlife.slots.vegas.free&hl=en&gl=US",
           "developer": "SpinX Games Limited",
-          "rating": 4.8336625,
+          "rating": 4.833681,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZvz0LJKbALy3QNSjH5hghQKE5OuDz8kyzSOw2Hzl6xJFCFK17R5VI3WDUzeMWSSd8hpiXYY9xLKc1fV_211EkTIMxm9dI",
           "platform": "Google Play",
           "summary": "",
@@ -7837,7 +7837,7 @@
           "rank": 43,
           "url": "https://play.google.com/store/apps/details?id=com.loomgames.pixelflow&hl=en&gl=US",
           "developer": "Loom Games A.Ş.",
-          "rating": 4.496391,
+          "rating": 4.4960847,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaNGFrb4YcNJ7OGRGfN-ou7IZ52E5qFYDXTs-_UCyioEHNtty9WI7IWSknuUWVM164q43aXhXWWPBQD-XmW1b_zPtV30AY",
           "platform": "Google Play",
           "summary": "",
@@ -7850,7 +7850,7 @@
           "rank": 44,
           "url": "https://play.google.com/store/apps/details?id=com.gamespark.topking.gp&hl=en&gl=US",
           "developer": "GAME SPARK PTE. LTD.",
-          "rating": 4.7106814,
+          "rating": 4.7101827,
           "icon": "https://play-lh.googleusercontent.com/F9Nk01jBia2OZFGndBuTP-rJ-ThbicTHpxJj3iZIk-M1-V8qFhVuVQWYAG_zCuggkiRXHrfqyU5XwZPhAJyAfA",
           "platform": "Google Play",
           "summary": "",
@@ -7936,7 +7936,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:10.014Z",
+      "updatedAt": "2026-12-28T14:10:09.766Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -7984,7 +7984,7 @@
           "rank": 3,
           "url": "https://play.google.com/store/apps/details?id=com.nebula.rotaterings&hl=en&gl=JP",
           "developer": "Nebula  Studio",
-          "rating": 4.614256,
+          "rating": 4.615278,
           "icon": "https://play-lh.googleusercontent.com/DPjwBJC12pcLpMvNxcgIneiJk07hdOtRR7LhZ8-TT7sbJXQ7n6jk0LnCFMwg_vLPHY0WuLH8vWAiqFZmsL0HuQ",
           "platform": "Google Play",
           "summary": "",
@@ -8010,7 +8010,7 @@
           "rank": 5,
           "url": "https://play.google.com/store/apps/details?id=com.nebula.mahjongtile&hl=en&gl=JP",
           "developer": "Nebula  Studio",
-          "rating": 4.7967167,
+          "rating": 4.7970104,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_OeAG7BTEhlrLn14bkuXlNmJR-DMC2HtnyIJkwvMyyI6KDsdIphGZregidf_A3RXTcT7hy-t9vUl1_mOTZGEmrEx0kQ",
           "platform": "Google Play",
           "summary": "",
@@ -8088,7 +8088,7 @@
           "rank": 11,
           "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGSDK24&hl=en&gl=JP",
           "developer": "LINE (LY Corporation)",
-          "rating": 4.160714,
+          "rating": 4.151515,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbs5VVeY3y1jw6RGXZVDxRtLsQs1EblRjgG4JXxnDdtB8DO0NZnd6S1BfqLdxFefJKk-n0IG0Az52D0H4XqFzI8zmwlmris",
           "platform": "Google Play",
           "summary": "",
@@ -8140,7 +8140,7 @@
           "rank": 15,
           "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGTMTM&hl=en&gl=JP",
           "developer": "LINE (LY Corporation)",
-          "rating": 3.8670073,
+          "rating": 3.8670454,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbsdXkT1FAKZ0WkPSDUBxQ4Rf4_nq9-x780FlRtF4FWewjoeRGrD-c_joIroTWlP3sG7tvfjSJKARkO-7DVmaR6spsMfg",
           "platform": "Google Play",
           "summary": "",
@@ -8244,7 +8244,7 @@
           "rank": 23,
           "url": "https://play.google.com/store/apps/details?id=com.goods.sorting.games.triple.match3d.puzzle&hl=en&gl=JP",
           "developer": "Joymaster Puzzle Game Studio",
-          "rating": 4.633748,
+          "rating": 4.633463,
           "icon": "https://play-lh.googleusercontent.com/GLaO9JKjz0ppRzxqoJ7Qlf15DqABe3ODgPNUXSTg_YQlI2I6xtXuGmcpECAaMUQGy3YCodhqWEresPYSv7819xc",
           "platform": "Google Play",
           "summary": "",
@@ -8257,7 +8257,7 @@
           "rank": 24,
           "url": "https://play.google.com/store/apps/details?id=com.gamespark.topking.gp&hl=en&gl=JP",
           "developer": "GAME SPARK PTE. LTD.",
-          "rating": 4.6084337,
+          "rating": 4.6087823,
           "icon": "https://play-lh.googleusercontent.com/F9Nk01jBia2OZFGndBuTP-rJ-ThbicTHpxJj3iZIk-M1-V8qFhVuVQWYAG_zCuggkiRXHrfqyU5XwZPhAJyAfA",
           "platform": "Google Play",
           "summary": "",
@@ -8283,7 +8283,7 @@
           "rank": 26,
           "url": "https://play.google.com/store/apps/details?id=com.nut.stack.sort.puzzle&hl=en&gl=JP",
           "developer": "Nova Games Technology Limited",
-          "rating": 4.7868853,
+          "rating": 4.790323,
           "icon": "https://play-lh.googleusercontent.com/6d2_YnHDPEJF1c3E1XUFzUjNQ5-QrPy-T336qyT7xrsve5J3lsAmG3PlCoRREwJ1hin_FgvodaTMywzuFJfEHw",
           "platform": "Google Play",
           "summary": "",
@@ -8322,7 +8322,7 @@
           "rank": 29,
           "url": "https://play.google.com/store/apps/details?id=com.bunbunstudio.magicblocktiles&hl=en&gl=JP",
           "developer": "Melodya Muses",
-          "rating": 4.596946,
+          "rating": 4.5982795,
           "icon": "https://play-lh.googleusercontent.com/9qnGtHwqKtBwgDEVOW6z8pFCx7IbYKnLLVbXRs0gbihvXpgkHxOWMbtBYEhyGmcoHYBHlnL8QKib1bLG9wKgiA",
           "platform": "Google Play",
           "summary": "",
@@ -8374,7 +8374,7 @@
           "rank": 33,
           "url": "https://play.google.com/store/apps/details?id=puzzle.sand.art.drop&hl=en&gl=JP",
           "developer": "Brave Labs",
-          "rating": 4.4905663,
+          "rating": 4.495327,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZuZIc5n3CKOPLYezSDONPxirLrrIxwvlLWiiEfqk4skXERZwr8n4t0__INjtDikDIDYJU2FPLPlCVbIRPKPsyypE0b-A",
           "platform": "Google Play",
           "summary": "",
@@ -8426,7 +8426,7 @@
           "rank": 37,
           "url": "https://play.google.com/store/apps/details?id=com.zigzagame.paranoize&hl=en&gl=JP",
           "developer": "ZigZaGame Inc.",
-          "rating": 4.6025214,
+          "rating": 4.602785,
           "icon": "https://play-lh.googleusercontent.com/7LQtnB1OywAs4z9kyDT5NiAQtoE_TNMU6OdiPAm0znOARQB6lOlxZ7Dq9SQ8kdCvBAsDjGQKzhV2JMHHN2iuQ5g",
           "platform": "Google Play",
           "summary": "",
@@ -8582,7 +8582,7 @@
           "rank": 49,
           "url": "https://play.google.com/store/apps/details?id=com.vitastudio.mahjong&hl=en&gl=JP",
           "developer": "Vita Studio.",
-          "rating": 4.7388854,
+          "rating": 4.738772,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZGJQh2CExnfEzcTSRA0jCzn3zEJHDC0fFDhE4ejV49JQQcNaoJqQ1SHgEtky7yc4VnwCwMK8t2zijX1MqHC6qzxjquRBk",
           "platform": "Google Play",
           "summary": "",
@@ -8595,7 +8595,7 @@
           "rank": 50,
           "url": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=en&gl=JP",
           "developer": "Supercell",
-          "rating": 4.1800523,
+          "rating": 4.179579,
           "icon": "https://play-lh.googleusercontent.com/QNLPDSxg6A4xz5pRQW30Fec-Q9JtyBe_oNIZ84ssgmaX-06nKgoKu9qbwq1ug1jwdqSD17eZ8P_Oz_IshakH5g",
           "platform": "Google Play",
           "summary": "",
@@ -8603,7 +8603,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:10.016Z",
+      "updatedAt": "2026-12-28T14:10:09.767Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -8638,7 +8638,7 @@
           "rank": 2,
           "url": "https://play.google.com/store/apps/details?id=com.gof.global&hl=en&gl=JP",
           "developer": "Century Games PTE. LTD.",
-          "rating": 3.162977,
+          "rating": 3.1619585,
           "icon": "https://play-lh.googleusercontent.com/tNMaMiJ4wTQy_TeZSWHdSlP5qH0PGig9g9sDJu2QFvCHdnrbo2u17pX55W4i6KITo56v_ZyICkqLgA2svH9ycQ",
           "platform": "Google Play",
           "summary": "",
@@ -8677,7 +8677,7 @@
           "rank": 5,
           "url": "https://play.google.com/store/apps/details?id=game.qualiarts.hololive.dreams.jp&hl=en&gl=JP",
           "developer": "QualiArts, Inc.",
-          "rating": 4.2903137,
+          "rating": 4.289545,
           "icon": "https://play-lh.googleusercontent.com/j00IPpPSDv3cGqoKVIDf0qnCw6EbZQ4KpgMr10UWkf8Rm1qO9vCSoVhJwfCF1PbbKxV_Qt_eqZ_Sp4QMHuhwYBI",
           "platform": "Google Play",
           "summary": "",
@@ -8690,7 +8690,7 @@
           "rank": 6,
           "url": "https://play.google.com/store/apps/details?id=com.global.ztmslg&hl=en&gl=JP",
           "developer": "37GAMES",
-          "rating": 4.3485255,
+          "rating": 4.348843,
           "icon": "https://play-lh.googleusercontent.com/ummlqp5oiU1hRPrz9pt-XYFhbMIITY_b-viFnnMu-RgtdH--uFrcFoEEGrXpRrOTVf94f8GCDQwEK-VBln18",
           "platform": "Google Play",
           "summary": "",
@@ -8755,7 +8755,7 @@
           "rank": 11,
           "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.idolmaster_gakuen&hl=en&gl=JP",
           "developer": "Bandai Namco Entertainment Inc.",
-          "rating": 4.5375466,
+          "rating": 4.5375643,
           "icon": "https://play-lh.googleusercontent.com/ch_SGwCMoLElrzColmSthRPYxzv608YoyBx4tXY3ciM8Bg4fLxKhRHdeoqPSbygFruy62D9p5EdGAwLW8KGTfwI",
           "platform": "Google Play",
           "summary": "",
@@ -8807,7 +8807,7 @@
           "rank": 15,
           "url": "https://play.google.com/store/apps/details?id=jp.co.mixi.monsterstrike&hl=en&gl=JP",
           "developer": "XFLAG, Inc.",
-          "rating": 4.283423,
+          "rating": 4.283434,
           "icon": "https://play-lh.googleusercontent.com/ymrd9gr1V3uQFKFWUtjRq6gxqrzV4FbCH6iIms84LUF1iVTwfzfZzrBWtZVY1UFoPe3cIxmjmow6NOr73OZv3Q",
           "platform": "Google Play",
           "summary": "",
@@ -8833,7 +8833,7 @@
           "rank": 17,
           "url": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch&hl=en&gl=JP",
           "developer": "Dream Games, Ltd.",
-          "rating": 4.140329,
+          "rating": 4.140372,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaY0m3zK19uG8VLGLXrYUP2xhqAw7fvWD2QLU4t7dFMEh7D7aheNEYxYQLyUvUufxyJmanglb4wYkc6vHK3_I2yqGHInts",
           "platform": "Google Play",
           "summary": "",
@@ -8846,7 +8846,7 @@
           "rank": 18,
           "url": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=en&gl=JP",
           "developer": "KONAMI",
-          "rating": 4.477973,
+          "rating": 4.477804,
           "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ",
           "platform": "Google Play",
           "summary": "",
@@ -8885,7 +8885,7 @@
           "rank": 21,
           "url": "https://play.google.com/store/apps/details?id=com.playrix.township&hl=en&gl=JP",
           "developer": "Playrix",
-          "rating": 4.5680246,
+          "rating": 4.5681076,
           "icon": "https://play-lh.googleusercontent.com/R57nBnvKx2fcs-Ct1wKW2j85S4f8h2dPsn2L9jO4G0pxZIHRozdwPRZ_tAvT6Kh-P8I7A6CDJFu8cYuvBzccvIU",
           "platform": "Google Play",
           "summary": "",
@@ -8950,7 +8950,7 @@
           "rank": 26,
           "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&hl=en&gl=JP",
           "developer": "FUNFLY PTE. LTD.",
-          "rating": 4.4353404,
+          "rating": 4.437791,
           "icon": "https://play-lh.googleusercontent.com/pugw09Lkr4dsuVQWRFVp82xe9YXD1ST5wPJRS-aj2Msr5oq297sR0KESQUHLgwR-e5IyHwnqTe_f00FAokXlGMc",
           "platform": "Google Play",
           "summary": "",
@@ -8976,7 +8976,7 @@
           "rank": 28,
           "url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=JP",
           "developer": "Roblox Corporation",
-          "rating": 4.744557,
+          "rating": 4.744577,
           "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE",
           "platform": "Google Play",
           "summary": "",
@@ -9041,7 +9041,7 @@
           "rank": 33,
           "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGTMTM&hl=en&gl=JP",
           "developer": "LINE (LY Corporation)",
-          "rating": 3.8670073,
+          "rating": 3.8670454,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbsdXkT1FAKZ0WkPSDUBxQ4Rf4_nq9-x780FlRtF4FWewjoeRGrD-c_joIroTWlP3sG7tvfjSJKARkO-7DVmaR6spsMfg",
           "platform": "Google Play",
           "summary": "",
@@ -9080,7 +9080,7 @@
           "rank": 36,
           "url": "https://play.google.com/store/apps/details?id=com.dreamgames.royalkingdom&hl=en&gl=JP",
           "developer": "Dream Games, Ltd.",
-          "rating": 4.6882305,
+          "rating": 4.688352,
           "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaOt-kFflvNkdjnhpnIqrlNJauqHwVNsNk3dyfjWOZMtAxL3TwTp-LF4ScUQgYFR4jKvGmBdgR6olmsViNlOcFbrVb5YA",
           "platform": "Google Play",
           "summary": "",
@@ -9270,7 +9270,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:10.379Z",
+      "updatedAt": "2026-12-28T14:10:10.024Z",
       "sourceUpdatedAt": null,
       "source": "Google Play 官方商店榜"
     },
@@ -9447,7 +9447,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:11.709Z",
+      "updatedAt": "2026-12-28T14:10:11.430Z",
       "sourceUpdatedAt": "2026-12-28",
       "source": "MomoRank 第三方公开榜"
     },
@@ -9624,7 +9624,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:11.908Z",
+      "updatedAt": "2026-12-28T14:10:11.485Z",
       "sourceUpdatedAt": "2026-12-28",
       "source": "MomoRank 第三方公开榜"
     },
@@ -9801,7 +9801,7 @@
           "isNew": false
         }
       ],
-      "updatedAt": "2026-12-28T14:05:12.037Z",
+      "updatedAt": "2026-12-28T14:10:11.531Z",
       "sourceUpdatedAt": "2026-12-28",
       "source": "MomoRank 第三方公开榜"
     }
@@ -18220,164 +18220,164 @@
       "checkedAt": "2026-10-08T06:05:05.58Z"
     },
     {
+      "id": "play-us-grossing",
+      "ok": true,
+      "count": 50,
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+      "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
+    },
+    {
       "id": "play-us-free",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
     },
     {
       "id": "play-jp-free",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
-    },
-    {
-      "id": "play-us-grossing",
-      "ok": true,
-      "count": 50,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-      "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
     },
     {
       "id": "play-jp-grossing",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
-    },
-    {
-      "id": "us-grossing",
-      "ok": true,
-      "count": 100,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-      "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014"
-    },
-    {
-      "id": "jp-grossing",
-      "ok": true,
-      "count": 100,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-      "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014"
-    },
-    {
-      "id": "jp-free",
-      "ok": true,
-      "count": 100,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-      "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
     },
     {
       "id": "us-free",
       "ok": true,
       "count": 100,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://apps.apple.com/us/iphone/charts/6014?chart=top-free"
+    },
+    {
+      "id": "jp-free",
+      "ok": true,
+      "count": 100,
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+      "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
+    },
+    {
+      "id": "jp-grossing",
+      "ok": true,
+      "count": 100,
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+      "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014"
     },
     {
       "id": "wechat-played",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://www.momorank.com/rankings/most_played"
+    },
+    {
+      "id": "wechat-grossing",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+      "webUrl": "https://www.momorank.com/rankings/bestseller"
+    },
+    {
+      "id": "us-grossing",
+      "ok": true,
+      "count": 100,
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+      "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014"
     },
     {
       "id": "wechat-popular",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://www.momorank.com/rankings/popular"
-    },
-    {
-      "id": "douyin-popular",
-      "ok": true,
-      "count": 10,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-      "webUrl": "https://www.momorank.com/douyin/rankings/popular"
     },
     {
       "id": "wechat-rising",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://www.momorank.com/rising"
+    },
+    {
+      "id": "douyin-popular",
+      "ok": true,
+      "count": 10,
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+      "webUrl": "https://www.momorank.com/douyin/rankings/popular"
     },
     {
       "id": "douyin-grossing",
       "ok": true,
       "count": 10,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://www.momorank.com/douyin/rankings/bestseller"
     },
     {
       "id": "mini-news",
       "ok": true,
       "count": 40,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://news.google.com/search?q=%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F"
-    },
-    {
-      "id": "wechat-grossing",
-      "ok": true,
-      "count": 10,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-      "webUrl": "https://www.momorank.com/rankings/bestseller"
     },
     {
       "id": "industry",
       "ok": true,
       "count": 40,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://www.gamesindustry.biz/"
     },
     {
       "id": "iaa-news",
       "ok": true,
       "count": 40,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://news.google.com/search?q=%E5%B0%8F%E6%B8%B8%E6%88%8F%20%E5%B9%BF%E5%91%8A%E5%8F%98%E7%8E%B0"
     },
     {
       "id": "pcgamer",
       "ok": true,
       "count": 40,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://www.pcgamer.com/games/"
-    },
-    {
-      "id": "eurogamer",
-      "ok": true,
-      "count": 40,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-      "webUrl": "https://www.eurogamer.net/"
     },
     {
       "id": "reward-news",
       "ok": true,
       "count": 40,
-      "checkedAt": "2026-12-28T14:05:09.907Z",
-      "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
       "webUrl": "https://news.google.com/search?q=rewarded%20gaming"
+    },
+    {
+      "id": "eurogamer",
+      "ok": true,
+      "count": 40,
+      "checkedAt": "2026-12-28T14:10:09.722Z",
+      "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+      "webUrl": "https://www.eurogamer.net/"
     }
   ],
   "history": [],
@@ -18389,9 +18389,9 @@
       "url": "https://play.google.com/store/apps/details?id=com.block.juggle&hl=en&gl=US",
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.822207927703857,
+      "rating": 4.822171688079834,
       "ratingCount": 6144612,
-      "checkedAt": "2026-12-28T14:05:13.372Z",
+      "checkedAt": "2026-12-28T14:10:12.622Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.block.juggle&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "HungryStudio",
@@ -18420,8 +18420,8 @@
       "installs": "100M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.858534336090088,
-      "ratingCount": 6811770,
-      "checkedAt": "2026-12-28T14:05:13.896Z",
+      "ratingCount": 6811772,
+      "checkedAt": "2026-12-28T14:10:13.050Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.vitastudio.mahjong&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Vita Studio.",
@@ -18449,9 +18449,9 @@
       "url": "https://play.google.com/store/apps/details?id=com.oakever.meowdoku&hl=en&gl=US",
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.6731414794921875,
+      "rating": 4.673335075378418,
       "ratingCount": 814143,
-      "checkedAt": "2026-12-28T14:05:13.355Z",
+      "checkedAt": "2026-12-28T14:10:12.632Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.oakever.meowdoku&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Oakever Games",
@@ -18480,8 +18480,8 @@
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.440038204193115,
-      "ratingCount": 671016,
-      "checkedAt": "2026-12-28T14:05:14.004Z",
+      "ratingCount": 671025,
+      "checkedAt": "2026-12-28T14:10:13.174Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=cashgiraffe.app&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Cash Giraffe",
@@ -18510,8 +18510,8 @@
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.413246154785156,
-      "ratingCount": 626541,
-      "checkedAt": "2026-12-28T14:05:14.016Z",
+      "ratingCount": 626544,
+      "checkedAt": "2026-12-28T14:10:13.170Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=online.moneywell.app&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "Money Well",
@@ -18541,7 +18541,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.387148380279541,
       "ratingCount": 1830127,
-      "checkedAt": "2026-12-28T14:05:14.105Z",
+      "checkedAt": "2026-12-28T14:10:13.254Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.justplay.app&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "JustPlay GmbH",
@@ -18569,9 +18569,9 @@
       "url": "https://play.google.com/store/apps/details?id=com.mistplay.mistplay&hl=en&gl=US",
       "installs": "50M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.373151779174805,
+      "rating": 4.373082160949707,
       "ratingCount": 1085459,
-      "checkedAt": "2026-12-28T14:05:14.133Z",
+      "checkedAt": "2026-12-28T14:10:13.269Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.mistplay.mistplay&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "MISTPLAY",
@@ -18601,7 +18601,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.092756748199463,
       "ratingCount": 450766,
-      "checkedAt": "2026-12-28T14:05:14.258Z",
+      "checkedAt": "2026-12-28T14:10:13.374Z",
       "evidenceUrl": "https://play.google.com/store/apps/details?id=com.winrgames.bigtime&hl=en&gl=US",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "developer": "WINR Games Inc",
@@ -18633,7 +18633,7 @@
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.197754383087158,
       "ratingCountLabel": "248K",
-      "checkedAt": "2026-12-28T14:05:14.218Z",
+      "checkedAt": "2026-12-28T14:10:13.355Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "containsAds": true,
       "id": "google:com.affinity.rewarded_play",
@@ -18670,7 +18670,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.390Z",
+      "checkedAt": "2026-12-28T14:10:13.652Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.bandainamcoent.gget_JP:JP",
       "tags": [
@@ -18689,12 +18689,12 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaCiWzdLdFa7Icz5moPgYXwkHJiOzmUO8UKMYBDApltGtlv-fCRIzH7wxKm_kug1RmSBHv7T93bHLrZ5IAI_JX_IAMPZR4",
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.479940891265869,
+      "rating": 4.480223178863525,
       "ratingCount": 813752,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.404Z",
+      "checkedAt": "2026-12-28T14:10:13.469Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.oakever.meowdoku:JP",
       "tags": [
@@ -18713,12 +18713,12 @@
       "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE",
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.277165412902832,
-      "ratingCount": 55312475,
+      "rating": 4.277230262756348,
+      "ratingCount": 55315209,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.324Z",
+      "checkedAt": "2026-12-28T14:10:12.627Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.roblox.client",
       "tags": [
@@ -18742,7 +18742,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.632Z",
+      "checkedAt": "2026-12-28T14:10:12.859Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.nebula.rotaterings:JP",
       "tags": [
@@ -18761,12 +18761,12 @@
       "icon": "https://play-lh.googleusercontent.com/AUGFPG5XqzHukTUDH2mcdOTpEwlDmZ5hUuWPXwu9IcvcyaBTwhV2WJeKKFAj_UA2m05ZxPgJuhrllXIqlW0i",
       "installs": "100M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.588145732879639,
+      "rating": 4.588155746459961,
       "ratingCount": 3250475,
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.463Z",
+      "checkedAt": "2026-12-28T14:10:12.720Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.scopely.monopolygo",
       "tags": [
@@ -18785,12 +18785,12 @@
       "icon": "https://play-lh.googleusercontent.com/JvMhIxuwArVmcMReJQB8PIEB1MIQNMGf9j5i914JtkBrHrA55K-nMUIVlYCa7SXAdHtzLtsycEo6NpXeHFxLwvI",
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.6306233406066895,
-      "ratingCount": 38801927,
+      "rating": 4.630649089813232,
+      "ratingCount": 38801979,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.503Z",
+      "checkedAt": "2026-12-28T14:10:13.571Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.king.candycrushsaga",
       "tags": [
@@ -18814,7 +18814,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.528Z",
+      "checkedAt": "2026-12-28T14:10:13.619Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:triple.sorting.bubble.fish.match:JP",
       "tags": [
@@ -18834,11 +18834,11 @@
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.304464340209961,
-      "ratingCount": 539327,
+      "ratingCount": 539311,
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:15.019Z",
+      "checkedAt": "2026-12-28T14:10:13.682Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.kurogame.wutheringwaves.global:JP",
       "tags": [
@@ -18862,7 +18862,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.644Z",
+      "checkedAt": "2026-12-28T14:10:13.746Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:game.qualiarts.hololive.dreams.jp:JP",
       "tags": [
@@ -18886,7 +18886,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.753Z",
+      "checkedAt": "2026-12-28T14:10:12.954Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.aniplex.fategrandorder:JP",
       "tags": [
@@ -18910,7 +18910,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.750Z",
+      "checkedAt": "2026-12-28T14:10:13.760Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.grandgames.magicsort",
       "tags": [
@@ -18934,7 +18934,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.854Z",
+      "checkedAt": "2026-12-28T14:10:14.526Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:jp.co.mixi.monsterstrike:JP",
       "tags": [
@@ -18958,7 +18958,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:01:51.090Z",
+      "checkedAt": "2026-12-28T14:10:13.851Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.nebula.rotaterings",
       "tags": [
@@ -18978,11 +18978,11 @@
       "installs": "100M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 4.404364585876465,
-      "ratingCount": 762491,
+      "ratingCount": 762503,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.500Z",
+      "checkedAt": "2026-12-28T14:10:12.738Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.mergegames.gossipharbor",
       "tags": [
@@ -19001,12 +19001,12 @@
       "icon": "https://play-lh.googleusercontent.com/5FLR-EBlfNvoV9ydZkOMDqRF10nV64XcKdZzW_oQzmz2e8Me9PS5Zncnvviki0J3XumjO2a_lg6_IdwOqwnV",
       "installs": "1B+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.7451252937316895,
-      "ratingCount": 6144612,
+      "rating": 4.745169639587402,
+      "ratingCount": 6144992,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.977Z",
+      "checkedAt": "2026-12-28T14:10:13.923Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.block.juggle:JP",
       "tags": [
@@ -19030,7 +19030,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:15.090Z",
+      "checkedAt": "2026-12-28T14:10:13.997Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.YoStarJP.Arknights:JP",
       "tags": [
@@ -19054,7 +19054,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:15.151Z",
+      "checkedAt": "2026-12-28T14:10:14.038Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.zigzagame.paranoize:JP",
       "tags": [
@@ -19078,7 +19078,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:15.225Z",
+      "checkedAt": "2026-12-28T14:10:14.095Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.mrtgd2.jp.and:JP",
       "tags": [
@@ -19097,12 +19097,12 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZYeZp9_mZCFiivnFmQxTgrhV49R44W-pHQu2SZPIHV0laQyxgxH0Jlpfj7dnT0MldqDaXIkoPbPb-6blTVhsHxY3pZHvU",
       "installs": "10M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
-      "rating": 4.636567115783691,
+      "rating": 4.6364426612854,
       "ratingCount": 629431,
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:15.286Z",
+      "checkedAt": "2026-12-28T14:10:14.130Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.cyphergames.royalsmash",
       "tags": [
@@ -19338,11 +19338,11 @@
       "installs": "100M+",
       "installsLabel": "Google Play 全球累计安装门槛；非今日下载量、非美日单区下载量",
       "rating": 3.1629769802093506,
-      "ratingCount": 1595876,
+      "ratingCount": 1595857,
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.773Z",
+      "checkedAt": "2026-12-28T14:10:12.979Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.gof.global:JP",
       "tags": [
@@ -20134,7 +20134,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:14.793Z",
+      "checkedAt": "2026-12-28T14:10:12.769Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:find.tidy.house.sort.puzzle.game:JP",
       "tags": [
@@ -20422,7 +20422,7 @@
       "price": null,
       "containsAds": false,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.648Z",
+      "checkedAt": "2026-12-28T14:10:12.841Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:com.puffer.basedemolish:JP",
       "tags": [
@@ -20470,7 +20470,7 @@
       "price": null,
       "containsAds": true,
       "containsIAP": true,
-      "checkedAt": "2026-12-28T14:05:13.883Z",
+      "checkedAt": "2026-12-28T14:10:13.501Z",
       "notes": "安装门槛与评分数口径不同；奖励/提现说明是开发者宣称，未经实际兑现测试。",
       "id": "google:jp.gungho.pad:JP",
       "tags": [
@@ -20479,6 +20479,11 @@
     }
   },
   "snapshots": [
+    {
+      "key": "history/2026-12-28T14-10-14-531Z.json",
+      "at": "2026-12-28T14:10:14.539Z",
+      "chartCount": 14
+    },
     {
       "key": "history/2026-12-28T14-05-26-801Z.json",
       "at": "2026-12-28T14:05:26.805Z",
@@ -20713,182 +20718,177 @@
       "key": "history/2026-12-21T01-13-12-478Z.json",
       "at": "2026-12-21T01:13:12.482Z",
       "chartCount": 14
-    },
-    {
-      "key": "history/2026-12-20T21-29-57-072Z.json",
-      "at": "2026-12-20T21:29:57.081Z",
-      "chartCount": 14
     }
   ],
   "lastRun": {
-    "at": "2026-12-28T14:05:09.907Z",
+    "at": "2026-12-28T14:10:09.722Z",
     "success": 20,
     "failed": 0,
     "total": 20,
     "items": [
       {
+        "id": "play-us-grossing",
+        "ok": true,
+        "count": 50,
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+        "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
+      },
+      {
         "id": "play-us-free",
         "ok": true,
         "count": 50,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
       },
       {
         "id": "play-jp-free",
         "ok": true,
         "count": 50,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
-      },
-      {
-        "id": "play-us-grossing",
-        "ok": true,
-        "count": 50,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-        "webUrl": "https://play.google.com/store/games?hl=en&gl=US&device=phone"
       },
       {
         "id": "play-jp-grossing",
         "ok": true,
         "count": 50,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://play.google.com/store/games?hl=en&gl=JP&device=phone"
-      },
-      {
-        "id": "us-grossing",
-        "ok": true,
-        "count": 100,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-        "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014"
-      },
-      {
-        "id": "jp-grossing",
-        "ok": true,
-        "count": 100,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-        "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014"
-      },
-      {
-        "id": "jp-free",
-        "ok": true,
-        "count": 100,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-        "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
       },
       {
         "id": "us-free",
         "ok": true,
         "count": 100,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://apps.apple.com/us/iphone/charts/6014?chart=top-free"
+      },
+      {
+        "id": "jp-free",
+        "ok": true,
+        "count": 100,
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+        "webUrl": "https://apps.apple.com/jp/iphone/charts/6014?chart=top-free"
+      },
+      {
+        "id": "jp-grossing",
+        "ok": true,
+        "count": 100,
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+        "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/jp/genre/6014"
       },
       {
         "id": "wechat-played",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://www.momorank.com/rankings/most_played"
+      },
+      {
+        "id": "wechat-grossing",
+        "ok": true,
+        "count": 10,
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+        "webUrl": "https://www.momorank.com/rankings/bestseller"
+      },
+      {
+        "id": "us-grossing",
+        "ok": true,
+        "count": 100,
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+        "webUrl": "https://www.qimai.cn/rank/index/brand/grossing/device/iphone/country/us/genre/6014"
       },
       {
         "id": "wechat-popular",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://www.momorank.com/rankings/popular"
-      },
-      {
-        "id": "douyin-popular",
-        "ok": true,
-        "count": 10,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-        "webUrl": "https://www.momorank.com/douyin/rankings/popular"
       },
       {
         "id": "wechat-rising",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://www.momorank.com/rising"
+      },
+      {
+        "id": "douyin-popular",
+        "ok": true,
+        "count": 10,
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+        "webUrl": "https://www.momorank.com/douyin/rankings/popular"
       },
       {
         "id": "douyin-grossing",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://www.momorank.com/douyin/rankings/bestseller"
       },
       {
         "id": "mini-news",
         "ok": true,
         "count": 40,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://news.google.com/search?q=%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F"
-      },
-      {
-        "id": "wechat-grossing",
-        "ok": true,
-        "count": 10,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-        "webUrl": "https://www.momorank.com/rankings/bestseller"
       },
       {
         "id": "industry",
         "ok": true,
         "count": 40,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://www.gamesindustry.biz/"
       },
       {
         "id": "iaa-news",
         "ok": true,
         "count": 40,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://news.google.com/search?q=%E5%B0%8F%E6%B8%B8%E6%88%8F%20%E5%B9%BF%E5%91%8A%E5%8F%98%E7%8E%B0"
       },
       {
         "id": "pcgamer",
         "ok": true,
         "count": 40,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://www.pcgamer.com/games/"
-      },
-      {
-        "id": "eurogamer",
-        "ok": true,
-        "count": 40,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
-        "webUrl": "https://www.eurogamer.net/"
       },
       {
         "id": "reward-news",
         "ok": true,
         "count": 40,
-        "checkedAt": "2026-12-28T14:05:09.907Z",
-        "lastSuccessAt": "2026-12-28T14:05:09.907Z",
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
         "webUrl": "https://news.google.com/search?q=rewarded%20gaming"
+      },
+      {
+        "id": "eurogamer",
+        "ok": true,
+        "count": 40,
+        "checkedAt": "2026-12-28T14:10:09.722Z",
+        "lastSuccessAt": "2026-12-28T14:10:09.722Z",
+        "webUrl": "https://www.eurogamer.net/"
       }
     ]
   },
-  "attemptedAt": "2026-12-28T14:05:09.907Z",
+  "attemptedAt": "2026-12-28T14:10:09.722Z",
   "lastSync": {
     "at": "2026-10-08T06:53:33.468Z",
     "accepted": [
@@ -21152,7 +21152,7 @@
   ],
   "intelligence": {
     "version": 2,
-    "updatedAt": "2026-12-28T14:05:26.806Z",
+    "updatedAt": "2026-12-28T14:10:14.540Z",
     "actors": [
       {
         "id": "wechat-games",
@@ -23358,6 +23358,19 @@
         "skipped": true
       },
       {
+        "id": "actor-wechat-games",
+        "actorId": "wechat-games",
+        "name": "微信小游戏 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E5%B9%B3%E5%8F%B0%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 3,
+        "checkedAt": "2026-12-28T14:05:26.806Z",
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
+      },
+      {
         "id": "actor-douyin-games",
         "actorId": "douyin-games",
         "name": "抖音小游戏 新闻发现",
@@ -23433,6 +23446,19 @@
         "count": 0,
         "checkedAt": "2026-12-28T14:01:57.594Z",
         "lastSuccessAt": "2026-12-28T14:01:57.594Z",
+        "skipped": true
+      },
+      {
+        "id": "actor-net-ease",
+        "actorId": "net-ease",
+        "name": "网易游戏 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22%E7%BD%91%E6%98%93%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "ok": true,
+        "count": 2,
+        "checkedAt": "2026-12-28T14:05:26.806Z",
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
         "skipped": true
       },
       {
@@ -23579,6 +23605,19 @@
         "skipped": true
       },
       {
+        "id": "actor-applovin",
+        "actorId": "applovin",
+        "name": "AppLovin 新闻发现",
+        "kind": "discovery",
+        "intervalHours": 1,
+        "url": "https://news.google.com/rss/search?q=%22AppLovin%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "count": 30,
+        "checkedAt": "2026-12-28T14:05:26.806Z",
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
+      },
+      {
         "id": "actor-unity",
         "actorId": "unity",
         "name": "Unity 新闻发现",
@@ -23644,16 +23683,17 @@
         "skipped": true
       },
       {
-        "id": "actor-wechat-games",
-        "actorId": "wechat-games",
-        "name": "微信小游戏 新闻发现",
+        "id": "actor-voodoo",
+        "actorId": "voodoo",
+        "name": "Voodoo 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E5%BE%AE%E4%BF%A1%E5%B0%8F%E6%B8%B8%E6%88%8F%22%20%E5%B9%B3%E5%8F%B0%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "url": "https://news.google.com/rss/search?q=%22Voodoo%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 3,
+        "count": 7,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
         "id": "actor-saygames",
@@ -23669,40 +23709,43 @@
         "skipped": true
       },
       {
-        "id": "actor-net-ease",
-        "actorId": "net-ease",
-        "name": "网易游戏 新闻发现",
+        "id": "actor-homa",
+        "actorId": "homa",
+        "name": "Homa 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22%E7%BD%91%E6%98%93%E6%B8%B8%E6%88%8F%22%20%E6%B8%B8%E6%88%8F%20OR%20%E5%B9%BF%E5%91%8A%20OR%20%E5%8F%91%E8%A1%8C%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "url": "https://news.google.com/rss/search?q=%22Homa%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
-        "id": "actor-applovin",
-        "actorId": "applovin",
-        "name": "AppLovin 新闻发现",
+        "id": "actor-kwalee",
+        "actorId": "kwalee",
+        "name": "Kwalee 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22AppLovin%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Kwalee%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 30,
+        "count": 0,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
-        "id": "actor-voodoo",
-        "actorId": "voodoo",
-        "name": "Voodoo 新闻发现",
+        "id": "actor-crazylabs",
+        "actorId": "crazylabs",
+        "name": "CrazyLabs 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Voodoo%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22CrazyLabs%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 7,
+        "count": 0,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
         "id": "actor-supersonic",
@@ -23887,16 +23930,17 @@
         "skipped": true
       },
       {
-        "id": "actor-homa",
-        "actorId": "homa",
-        "name": "Homa 新闻发现",
+        "id": "actor-centurygames",
+        "actorId": "centurygames",
+        "name": "Century Games 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Homa%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Century%20Games%22%20games%20OR%20gaming%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
         "id": "actor-learnings",
@@ -23951,28 +23995,30 @@
         "skipped": true
       },
       {
-        "id": "actor-crazylabs",
-        "actorId": "crazylabs",
-        "name": "CrazyLabs 新闻发现",
+        "id": "actor-googleplay",
+        "actorId": "googleplay",
+        "name": "Google Play 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22CrazyLabs%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Google%20Play%22%20games%20OR%20gaming%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 0,
+        "count": 13,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
-        "id": "actor-kwalee",
-        "actorId": "kwalee",
-        "name": "Kwalee 新闻发现",
+        "id": "actor-steam",
+        "actorId": "steam",
+        "name": "Steam / Valve 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Kwalee%22%20games%20OR%20gaming%20OR%20advertising%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Valve%20Corporation%22%20OR%20%22Steam%22%20%22game%20distribution%22%20OR%20%22Steamworks%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 0,
+        "count": 28,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
         "id": "actor-epicgames",
@@ -24001,16 +24047,17 @@
         "skipped": true
       },
       {
-        "id": "actor-centurygames",
-        "actorId": "centurygames",
-        "name": "Century Games 新闻发现",
+        "id": "actor-nintendo",
+        "actorId": "nintendo",
+        "name": "Nintendo 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Century%20Games%22%20games%20OR%20gaming%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Nintendo%22%20OR%20%22%E4%BB%BB%E5%A4%A9%E5%A0%82%22%20Switch%20OR%20games%20OR%20%E8%B4%A2%E6%8A%A5%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
         "ok": true,
-        "count": 1,
+        "count": 28,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
         "id": "actor-apple-appstore",
@@ -24078,16 +24125,17 @@
         "skipped": true
       },
       {
-        "id": "actor-steam",
-        "actorId": "steam",
-        "name": "Steam / Valve 新闻发现",
+        "id": "actor-dreamgames",
+        "actorId": "dreamgames",
+        "name": "Dream Games 新闻发现",
         "kind": "discovery",
         "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Valve%20Corporation%22%20OR%20%22Steam%22%20%22game%20distribution%22%20OR%20%22Steamworks%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=%22Dream%20Games%22%20%22Royal%20Match%22%20OR%20%22Royal%20Kingdom%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
         "ok": true,
-        "count": 28,
+        "count": 3,
         "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
+        "lastSuccessAt": "2026-12-28T14:05:26.806Z",
+        "skipped": true
       },
       {
         "id": "actor-microfun",
@@ -24114,42 +24162,6 @@
         "checkedAt": "2026-12-28T14:01:57.594Z",
         "lastSuccessAt": "2026-12-28T14:01:57.594Z",
         "skipped": true
-      },
-      {
-        "id": "actor-dreamgames",
-        "actorId": "dreamgames",
-        "name": "Dream Games 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Dream%20Games%22%20%22Royal%20Match%22%20OR%20%22Royal%20Kingdom%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 3,
-        "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
-      },
-      {
-        "id": "actor-googleplay",
-        "actorId": "googleplay",
-        "name": "Google Play 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Google%20Play%22%20games%20OR%20gaming%20OR%20publishing%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "ok": true,
-        "count": 13,
-        "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
-      },
-      {
-        "id": "actor-nintendo",
-        "actorId": "nintendo",
-        "name": "Nintendo 新闻发现",
-        "kind": "discovery",
-        "intervalHours": 1,
-        "url": "https://news.google.com/rss/search?q=%22Nintendo%22%20OR%20%22%E4%BB%BB%E5%A4%A9%E5%A0%82%22%20Switch%20OR%20games%20OR%20%E8%B4%A2%E6%8A%A5%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-        "ok": true,
-        "count": 28,
-        "checkedAt": "2026-12-28T14:05:26.806Z",
-        "lastSuccessAt": "2026-12-28T14:05:26.806Z"
       }
     ],
     "items": [
@@ -24326,36 +24338,6 @@
         "why": "关注用户获取、奖励设计、广告变现或小游戏生态；先核对原文中的数据口径。"
       },
       {
-        "id": "ae9afe0c43aa4b43aee8",
-        "title": "A EF-5 Tornado dropped on me in Supercell - YouTube - Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42M2F6cGpCRTZCalpESEdLS3hCdGpNSkpuR1c3UDViMlRoMDQ5WVcyN2NrOVhqWGVnYmhF?oc=5",
-        "source": "Howl.link",
-        "sourceId": "actor-supercell",
-        "publisherUrl": "https://t.co/",
-        "publishedAt": "2026-12-28T04:19:45.000Z",
-        "discoveredAt": "2026-12-28T06:09:23.786Z",
-        "summary": "A EF-5 Tornado dropped on me in Supercell - YouTube Howl.link",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "supercell",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "supercell"
-        ],
-        "tags": [
-          "行业",
-          "手游"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
-        "undated": false,
-        "archived": false,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
         "id": "290752ff1d41c96e149d",
         "title": "全世界都在“感我此言黄脚立”，米哈游新游戏《星布谷地》带火盒马一条鱼 - 上观",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuZF9DTTdzMGRaMlVMNmpKYlJhM1BPcVRSQmhObDBUaHUxekdIT3FYSzl4RmU2UndpWTN4eU9oWUJBY2pmUDlmZWppbFVXdndRbEpZbVQ2TERLUQ?oc=5",
@@ -24446,36 +24428,6 @@
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
       },
       {
-        "id": "1ae213906bb35ceb7fce",
-        "title": "Avalanche Adjust Lineup Against Ducks as 2 Veterans Near Return - Sports Illustrated",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlozOU9DYjdtdWtjM1Z4c0I0SWREQUd0cmhmMkhZQ21mYnNlOEZXcDVZNzFDZGRQMzFEM092aktURm43S1ktYl9GbGlxSVpUb1lkeDZMeVk5aVZJZ3RMZVc2X0tOdzhPZmVmSHZHc2dFdEVSZGViWGROVUVHbTBobk01TWhhc21KeWE5Tjh5akFRMHRjRVNnMmVtbVE1aElhZ3g3cTZB?oc=5",
-        "source": "Sports Illustrated",
-        "sourceId": "actor-adjust",
-        "publisherUrl": "https://www.si.com/",
-        "publishedAt": "2026-12-27T23:00:00.000Z",
-        "discoveredAt": "2026-12-27T23:45:41.864Z",
-        "summary": "Avalanche Adjust Lineup Against Ducks as 2 Veterans Near Return Sports Illustrated",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "adjust",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "adjust"
-        ],
-        "tags": [
-          "行业",
-          "买量"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
-        "undated": false,
-        "archived": false,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
         "id": "735e3ebcc3b72c0be44e",
         "title": "Clearing Out Our Backlog: Three Events We Forgot to Recap - Supercell",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWJzWmRxZkJ4aEZHRzBPdjVfZHkwLWhWMVhkZ1BfMGdKVTkxdmZlX0lDdjJHdGFnaGROb3QzNTRjSTc3X3Z5Z0FuWlcwS1lZdjhMS3ZtaUxTRGN4bTZFMGpWOFh3bEJYM0JJS1V6MlBudlpnREs4Z1MxUzhNaWtTMnBqQXUwMWV5YnJKU2Z0R3I?oc=5",
@@ -24504,37 +24456,6 @@
         "archived": false,
         "selectionMode": "rule-v1",
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
-        "id": "635ef9a4f7cd39eb11ba",
-        "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure - Yahoo Autos",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0M1WVltak5Yek5WR2Z4Q0FwelF2bkpMX1ltM18xMDNSU19XcTk3SHRkNDRDV3Z5TVlEVVFmS0FxNmo1NDNvaVpLZVZMQUxMS2M1UHBtQjVpN0ZMUWFac3V0V2VfVTJMd2ZEcTk3bzBsWHltQ290b01ERjE0eC05dEJ5NVdwaXVpX1R0ZFVwYjdmZWozQllEQk9lbGlYdw?oc=5",
-        "source": "Yahoo Autos",
-        "sourceId": "actor-voodoo",
-        "publisherUrl": "https://autos.yahoo.com/",
-        "publishedAt": "2026-12-27T21:00:00.000Z",
-        "discoveredAt": "2026-12-27T23:45:41.864Z",
-        "summary": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure Yahoo Autos",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "voodoo",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "voodoo"
-        ],
-        "tags": [
-          "行业",
-          "手游",
-          "休闲"
-        ],
-        "ruleScore": 47,
-        "noise": false,
-        "materialReady": true,
-        "undated": false,
-        "archived": false,
-        "selectionMode": "rule-v1",
-        "why": "关注用户获取、奖励设计、广告变现或小游戏生态；先核对原文中的数据口径。"
       },
       {
         "id": "35be8193658f89e76075",
@@ -24617,37 +24538,6 @@
         "ruleScore": 35,
         "noise": false,
         "materialReady": false,
-        "undated": false,
-        "archived": false,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
-        "id": "f0fee8442fb3ed955511",
-        "title": "2027款九号N3系列发布首发4399元起预约开启 - www.itsdw.cn",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fWndwcm8xN01aMTltWGMyOTBBT3J1VzFaOUVFOTJTeVZUVjZjOUE2cDllSU03RmlnZS1XQ1A1TmxxanFzdnNqNjVQR0k?oc=5",
-        "source": "www.itsdw.cn",
-        "sourceId": "actor-4399",
-        "publisherUrl": "https://www.itsdw.cn/",
-        "publishedAt": "2026-12-27T14:18:25.000Z",
-        "discoveredAt": "2026-12-27T19:40:26.109Z",
-        "summary": "2027款九号N3系列发布首发4399元起预约开启 www.itsdw.cn",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "4399",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "4399"
-        ],
-        "tags": [
-          "行业",
-          "小游戏",
-          "手游"
-        ],
-        "ruleScore": 45,
-        "noise": false,
-        "materialReady": true,
         "undated": false,
         "archived": false,
         "selectionMode": "rule-v1",
@@ -47972,37 +47862,6 @@
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
       },
       {
-        "id": "756e9ccc7a29a4ed10e9",
-        "title": "16GB+512GB才卖4399元，这是年底最值得捡漏的老机皇 - 搜狐网",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmxsRTUxWl9KYkF5QW1rSm5rMVhJU2o4dXA3bHc1UGtLaTF1LWFhdm5fdmd5VThPNU40SFY2RUNwdTZLNktNeU1JVWRGTkFwekZzN2NsQWZaTVFsamM2ZHNWTTlPQWtVLUhKNm5neVdaSG1CM1puT2JZUTMwOEdGOUVqWDdoLTJNeEFQcA?oc=5",
-        "source": "搜狐网",
-        "sourceId": "actor-4399",
-        "publisherUrl": "https://m.sohu.com/",
-        "publishedAt": "2026-12-10T08:33:14.000Z",
-        "discoveredAt": "2026-12-11T00:01:01.621Z",
-        "summary": "16GB+512GB才卖4399元，这是年底最值得捡漏的老机皇 搜狐网",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "4399",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "4399"
-        ],
-        "tags": [
-          "行业",
-          "小游戏",
-          "手游"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
-        "undated": false,
-        "archived": true,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
         "id": "5bc909d97eb2cb1c4cde",
         "title": "Wedbush Sees Major Upside in AppLovin Stock Despite Risks - TradingView",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGRJdV9PSzBnd1ZmMW5QNEt2c1NwSUN6ZUJ1d1ROd3N0cXpTSTFJU042WnFhU0QyNHI2aUhmMkkzYVpYX2NpaldiRXRqYlBPOEtXem0zck1kNU9qN3JveDhUUjF6VElGNFhQY1JfWmRsMlRKUFVEWk5Zc1hPOFBocHBZa0JkQVd5QnVNc0xweS0wU1RDcV90Zml4LWNyZndNLU1sQmtWX1Jhb05URHhlU0ZhcEJLZGQ5?oc=5",
@@ -50618,68 +50477,6 @@
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
       },
       {
-        "id": "f338db16b4a3951a7dc5",
-        "title": "vivo X300这个预算能买吗？4399元起3个维度说清值不值+FAQ - 新浪财经",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83OUpwc0ZDU01UM2dodmxMY2xTTmM2LXc3V3hxTzlfQjRDajIxRVl1NnZFWklkQ2tldVM3MG9kUUZPVGtiRG81ZVZmSW9xOEEzN0tYZENpcG5DVzRBdEFOUFc5cDNKSUlNZk9LcldxYw?oc=5",
-        "source": "新浪财经",
-        "sourceId": "actor-4399",
-        "publisherUrl": "https://cj.sina.cn/",
-        "publishedAt": "2026-12-09T08:00:00.000Z",
-        "discoveredAt": "2026-12-19T22:03:22.631Z",
-        "summary": "vivo X300这个预算能买吗？4399元起3个维度说清值不值+FAQ 新浪财经",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "4399",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "4399"
-        ],
-        "tags": [
-          "行业",
-          "小游戏",
-          "手游"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
-        "undated": false,
-        "archived": true,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
-        "id": "7b3955d1e397feae587d",
-        "title": "vivo X300这个预算能买吗？4399元起3个维度说清值不值+FAQ - 手机新浪网",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbWdNWVhSbVAtSk8tN1FnR1pVVzZMV2JvaWc1b1RPZ2plRFFSZFFYWUl3OTlkRkI4VnNleG9PNWk0TFJzcjB6cmdycmVkYWxKa2pDUm5UMUtEc2pqZ2R2cFNSck42N3pMOXc?oc=5",
-        "source": "手机新浪网",
-        "sourceId": "actor-4399",
-        "publisherUrl": "https://www.sina.cn/",
-        "publishedAt": "2026-12-09T08:00:00.000Z",
-        "discoveredAt": "2026-12-10T06:48:29.850Z",
-        "summary": "vivo X300这个预算能买吗？4399元起3个维度说清值不值+FAQ 手机新浪网",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "4399",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "4399"
-        ],
-        "tags": [
-          "行业",
-          "小游戏",
-          "手游"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
-        "undated": false,
-        "archived": true,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
         "id": "a4a9664dcac3e95cef3b",
         "title": "Valve Bans External Setup Wizards in Updated Steamworks Rules - Geeky Gadgets",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFOTNKNFNxbV9nTnJTSDcyU21Ec3oxd3RiSGdzMUw5Q25UQklSLUhScnZkZ0dNV1ZubkRmX3FXblRiRGZoR3pZZWQ4MUFFbU9HWmQwbFViWFBBTnVxSlJYdGhVc29wYTl6N1k2bWVsZmJrazdjTmc?oc=5",
@@ -50957,25 +50754,21 @@
         "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
       },
       {
-        "id": "95df627b4ee005e89ae9",
+        "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaUlRUWYwZjVwN3lZVlBFaURuY3JnZ3JrVTBpRTdNVjI4aVU1VXE0MWd6a2NrR19UTFBIZGtwM0k5cHloMzZVRVBRaW02LTA?oc=5",
         "title": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 - GameRes游资网",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaUlRUWYwZjVwN3lZVlBFaURuY3JnZ3JrVTBpRTdNVjI4aVU1VXE0MWd6a2NrR19UTFBIZGtwM0k5cHloMzZVRVBRaW02LTA?oc=5",
         "source": "GameRes游资网",
-        "sourceId": "actor-wechat-games",
-        "publisherUrl": "https://www.gameres.com/",
+        "summary": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 GameRes游资网",
         "publishedAt": "2026-12-09T07:37:15.000Z",
         "discoveredAt": "2026-12-09T16:27:18.940Z",
-        "summary": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 GameRes游资网",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "wechat-games",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "wechat-games"
-        ],
         "tags": [
           "小游戏"
+        ],
+        "contentType": "news",
+        "evidenceType": "媒体报道 · 尚未独立核实",
+        "origin": "discovery",
+        "actorIds": [
+          "wechat-games"
         ],
         "ruleScore": 57,
         "noise": false,
@@ -51488,37 +51281,6 @@
         "ruleScore": 44,
         "noise": false,
         "materialReady": true,
-        "undated": false,
-        "archived": true,
-        "selectionMode": "rule-v1",
-        "why": "跟踪产品、平台与发行变化；原文主张不等于独立验证。"
-      },
-      {
-        "id": "bcd3d9b03d634dca2b46",
-        "title": "vivo X300这个预算能买吗？4399元起3个维度说清值不值+FAQ - 新浪财经_金融信息服务商",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQ19VOHFBYmhOdWxkUGdHUDNsRmxHNFBSX1Nhb2NmLVNGV0VmQWhQQ0R1MU1xazA4R3RJQVZrNEpDQVJpT19MYno0LWRCSkt0YWlRNFYyYU9iUURtdUhjd09nODVRd05LRTNvb0hXNkY2dHhEd3Q3VUlsUmRjUQ?oc=5",
-        "source": "新浪财经_金融信息服务商",
-        "sourceId": "actor-4399",
-        "publisherUrl": "https://cj.sina.cn/",
-        "publishedAt": "2026-12-08T19:55:40.000Z",
-        "discoveredAt": "2026-12-11T00:01:01.621Z",
-        "summary": "vivo X300这个预算能买吗？4399元起3个维度说清值不值+FAQ 新浪财经_金融信息服务商",
-        "origin": "discovery",
-        "ownerActorId": null,
-        "collectionActorId": "4399",
-        "evidenceType": "媒体发现 · 原文及事实待核查",
-        "contentType": "news",
-        "actorIds": [
-          "4399"
-        ],
-        "tags": [
-          "行业",
-          "小游戏",
-          "手游"
-        ],
-        "ruleScore": 35,
-        "noise": false,
-        "materialReady": false,
         "undated": false,
         "archived": true,
         "selectionMode": "rule-v1",
@@ -78464,7 +78226,7 @@
         "publishedAt": "2026-12-28T12:51:00.000Z",
         "discoveredAt": "2026-12-28T14:01:49.032Z",
         "firstAt": "2026-12-28T12:51:00.000Z",
-        "heat": 0.965,
+        "heat": 0.963,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78497,7 +78259,7 @@
         "publishedAt": "2026-12-28T08:49:10.000Z",
         "discoveredAt": "2026-12-28T14:01:57.594Z",
         "firstAt": "2026-12-28T08:49:10.000Z",
-        "heat": 0.859,
+        "heat": 0.857,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78531,7 +78293,7 @@
         "publishedAt": "2026-12-28T01:37:05.000Z",
         "discoveredAt": "2026-12-28T06:09:23.786Z",
         "firstAt": "2026-12-28T01:37:05.000Z",
-        "heat": 0.698,
+        "heat": 0.696,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78544,41 +78306,6 @@
             "source": "Inven Global",
             "publisherUrl": "https://www.invenglobal.com/",
             "publishedAt": "2026-12-28T01:37:05.000Z",
-            "origin": "discovery",
-            "evidenceType": "媒体发现 · 原文及事实待核查"
-          }
-        ],
-        "verification": "媒体报道；事实待核查"
-      },
-      {
-        "id": "66a3bc9e2fc99e450e36",
-        "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure - Yahoo Autos",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0M1WVltak5Yek5WR2Z4Q0FwelF2bkpMX1ltM18xMDNSU19XcTk3SHRkNDRDV3Z5TVlEVVFmS0FxNmo1NDNvaVpLZVZMQUxMS2M1UHBtQjVpN0ZMUWFac3V0V2VfVTJMd2ZEcTk3bzBsWHltQ290b01ERjE0eC05dEJ5NVdwaXVpX1R0ZFVwYjdmZWozQllEQk9lbGlYdw?oc=5",
-        "summary": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure Yahoo Autos",
-        "actorIds": [
-          "voodoo"
-        ],
-        "tags": [
-          "行业",
-          "手游",
-          "休闲"
-        ],
-        "publishedAt": "2026-12-27T21:00:00.000Z",
-        "discoveredAt": "2026-12-27T23:45:41.864Z",
-        "firstAt": "2026-12-27T21:00:00.000Z",
-        "heat": 0.61,
-        "participants": 1,
-        "reportCount": 1,
-        "ruleScore": 47,
-        "officialCount": 0,
-        "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-        "evidence": [
-          {
-            "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure - Yahoo Autos",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0M1WVltak5Yek5WR2Z4Q0FwelF2bkpMX1ltM18xMDNSU19XcTk3SHRkNDRDV3Z5TVlEVVFmS0FxNmo1NDNvaVpLZVZMQUxMS2M1UHBtQjVpN0ZMUWFac3V0V2VfVTJMd2ZEcTk3bzBsWHltQ290b01ERjE0eC05dEJ5NVdwaXVpX1R0ZFVwYjdmZWozQllEQk9lbGlYdw?oc=5",
-            "source": "Yahoo Autos",
-            "publisherUrl": "https://autos.yahoo.com/",
-            "publishedAt": "2026-12-27T21:00:00.000Z",
             "origin": "discovery",
             "evidenceType": "媒体发现 · 原文及事实待核查"
           }
@@ -78600,7 +78327,7 @@
         "publishedAt": "2026-12-27T18:01:35.000Z",
         "discoveredAt": "2026-12-27T19:40:23.680Z",
         "firstAt": "2026-12-27T18:01:35.000Z",
-        "heat": 0.56,
+        "heat": 0.559,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78614,41 +78341,6 @@
             "publishedAt": "2026-12-27T18:01:35.000Z",
             "origin": "discovery",
             "evidenceType": "媒体报道 · 尚未独立核实"
-          }
-        ],
-        "verification": "媒体报道；事实待核查"
-      },
-      {
-        "id": "a024292f4058d27bbc1c",
-        "title": "2027款九号N3系列发布首发4399元起预约开启 - www.itsdw.cn",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fWndwcm8xN01aMTltWGMyOTBBT3J1VzFaOUVFOTJTeVZUVjZjOUE2cDllSU03RmlnZS1XQ1A1TmxxanFzdnNqNjVQR0k?oc=5",
-        "summary": "2027款九号N3系列发布首发4399元起预约开启 www.itsdw.cn",
-        "actorIds": [
-          "4399"
-        ],
-        "tags": [
-          "行业",
-          "小游戏",
-          "手游"
-        ],
-        "publishedAt": "2026-12-27T14:18:25.000Z",
-        "discoveredAt": "2026-12-27T19:40:26.109Z",
-        "firstAt": "2026-12-27T14:18:25.000Z",
-        "heat": 0.503,
-        "participants": 1,
-        "reportCount": 1,
-        "ruleScore": 45,
-        "officialCount": 0,
-        "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-        "evidence": [
-          {
-            "title": "2027款九号N3系列发布首发4399元起预约开启 - www.itsdw.cn",
-            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fWndwcm8xN01aMTltWGMyOTBBT3J1VzFaOUVFOTJTeVZUVjZjOUE2cDllSU03RmlnZS1XQ1A1TmxxanFzdnNqNjVQR0k?oc=5",
-            "source": "www.itsdw.cn",
-            "publisherUrl": "https://www.itsdw.cn/",
-            "publishedAt": "2026-12-27T14:18:25.000Z",
-            "origin": "discovery",
-            "evidenceType": "媒体发现 · 原文及事实待核查"
           }
         ],
         "verification": "媒体报道；事实待核查"
@@ -78670,7 +78362,7 @@
         "publishedAt": "2026-12-27T06:01:35.000Z",
         "discoveredAt": "2026-12-27T14:04:17.167Z",
         "firstAt": "2026-12-27T06:01:35.000Z",
-        "heat": 0.396,
+        "heat": 0.395,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 45,
@@ -78738,7 +78430,7 @@
         "publishedAt": "2026-12-26T15:23:49.000Z",
         "discoveredAt": "2026-12-26T16:17:16.932Z",
         "firstAt": "2026-12-26T15:23:49.000Z",
-        "heat": 0.26,
+        "heat": 0.259,
         "participants": 1,
         "reportCount": 1,
         "ruleScore": 35,
@@ -78892,10 +78584,9 @@
             "title": "「微信小游戏开发者助手」Skill已就绪！从一句话想法到小游戏上线 - GameRes游资网",
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaUlRUWYwZjVwN3lZVlBFaURuY3JnZ3JrVTBpRTdNVjI4aVU1VXE0MWd6a2NrR19UTFBIZGtwM0k5cHloMzZVRVBRaW02LTA?oc=5",
             "source": "GameRes游资网",
-            "publisherUrl": "https://www.gameres.com/",
             "publishedAt": "2026-12-09T07:37:15.000Z",
             "origin": "discovery",
-            "evidenceType": "媒体发现 · 原文及事实待核查"
+            "evidenceType": "媒体报道 · 尚未独立核实"
           }
         ],
         "verification": "媒体报道；事实待核查"
@@ -120393,10 +120084,10 @@
       "notice": "来源数量表示发布渠道候选，不证明报道独立或事实属实。初始旧文只进历史，未知日期不进入热点与日报。"
     },
     "run": {
-      "at": "2026-12-28T14:05:26.806Z",
-      "success": 12,
+      "at": "2026-12-28T14:10:14.540Z",
+      "success": 0,
       "failed": 0,
-      "skipped": 61,
+      "skipped": 73,
       "total": 73
     }
   }
