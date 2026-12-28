@@ -103146,154 +103146,271 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-28",
-        "publishedAt": "2026-12-28T01:00:00.000Z",
-        "generatedAt": "2026-12-28T06:09:23.786Z",
-        "windowStart": "2026-12-27T01:00:00.000Z",
-        "windowEnd": "2026-12-28T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-27T14:00:00Z",
+        "windowEnd": "2026-12-28T14:00:00Z",
+        "publishedAt": "2026-12-28T14:08:56.694171+00:00",
+        "generatedAt": "2026-12-28T14:08:56.694171+00:00",
+        "mode": "中文核查版，纽约时间上午九点截止",
+        "dataCutoff": "2026-12-28T14:01:44.836Z",
         "entries": [
           {
-            "id": "66a3bc9e2fc99e450e36",
-            "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure - Yahoo Autos",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0M1WVltak5Yek5WR2Z4Q0FwelF2bkpMX1ltM18xMDNSU19XcTk3SHRkNDRDV3Z5TVlEVVFmS0FxNmo1NDNvaVpLZVZMQUxMS2M1UHBtQjVpN0ZMUWFac3V0V2VfVTJMd2ZEcTk3bzBsWHltQ290b01ERjE0eC05dEJ5NVdwaXVpX1R0ZFVwYjdmZWozQllEQk9lbGlYdw?oc=5",
-            "summary": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure Yahoo Autos",
+            "id": "gh1228-0",
+            "title": "手游下载量五年下降约 18%，单次下载对应收入上升",
+            "summary": "Sensor Tower，Mobile Goddess 解读（媒体），12月28日。据媒体转述，全球手游下载量从 2021 年 546 亿次降至 2026 年估计 448 亿次，单次下载对应收入从 1.51 美元升至 1.75 美元。年度行业估算不能当作单款游戏买量回收。建议按渠道分开算首日广告和七日内购贡献。",
+            "url": "https://www.mgoddess.com/news/18-1-75-98f93cffa2/?lang=en",
+            "publishedAt": "2026-12-28T08:49:10Z",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-28T08:49:10Z",
             "actorIds": [
-              "voodoo"
+              "sensor-tower"
             ],
             "tags": [
-              "行业",
-              "手游",
-              "休闲"
+              "行业"
             ],
-            "publishedAt": "2026-12-27T21:00:00.000Z",
-            "discoveredAt": "2026-12-27T23:45:41.864Z",
-            "firstAt": "2026-12-27T21:00:00.000Z",
-            "heat": 0.768,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 47,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure - Yahoo Autos",
-                "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0M1WVltak5Yek5WR2Z4Q0FwelF2bkpMX1ltM18xMDNSU19XcTk3SHRkNDRDV3Z5TVlEVVFmS0FxNmo1NDNvaVpLZVZMQUxMS2M1UHBtQjVpN0ZMUWFac3V0V2VfVTJMd2ZEcTk3bzBsWHltQ290b01ERjE0eC05dEJ5NVdwaXVpX1R0ZFVwYjdmZWozQllEQk9lbGlYdw?oc=5",
-                "source": "Yahoo Autos",
-                "publisherUrl": "https://autos.yahoo.com/",
-                "publishedAt": "2026-12-27T21:00:00.000Z",
+                "title": "手游下载量五年下降约 18%，单次下载对应收入上升",
+                "url": "https://www.mgoddess.com/news/18-1-75-98f93cffa2/?lang=en",
+                "source": "Mobile Goddess 解读（媒体）",
+                "publishedAt": "2026-12-28T08:49:10Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "6368cbbb24588111481d",
-            "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+            "id": "gh1228-1",
+            "title": "《猫咪村》联动集卡设在第 41 关，集齐可换限定服装",
+            "summary": "PONOS，gamebiz（媒体），12月28日。12 月 28 日起，达到第 41 关才能参加联动。玩家从多项活动拿卡包，集齐后获得服装。可测试第 10 关提前展示收藏目标是否提高第 41 关到达率，同时观察未达门槛的退出率。",
+            "url": "https://gamebiz.jp/news/437324",
+            "publishedAt": "2026-12-28T08:45:00Z",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-28T08:45:00Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《猫咪村》联动集卡设在第 41 关，集齐可换限定服装",
+                "url": "https://gamebiz.jp/news/437324",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-28T08:45:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1228-2",
+            "title": "《龙珠 Z 爆裂大战》开启跨年活动，日本 iOS 畅销升至第四",
+            "summary": "万代南梦宫，gamebiz（媒体），12月28日。活动包含四天登录奖励与两名新 SSR。同期日本 iOS 畅销榜从第 70 升至第 4，无法仅凭排名判断是哪项活动带动。可将领取后立即离开、完成活动关和进入招募的玩家分开观察。",
+            "url": "https://gamebiz.jp/news/437312",
+            "publishedAt": "2026-12-28T06:42:00Z",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-28T06:42:00Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《龙珠 Z 爆裂大战》开启跨年活动，日本 iOS 畅销升至第四",
+                "url": "https://gamebiz.jp/news/437312",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-28T06:42:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1228-3",
+            "title": "腾讯游戏助手从推荐阵容扩展到筛选精灵",
+            "summary": "腾讯游戏，新浪电竞（媒体），12月28日。报道回顾斯嘉丽从 7 月以来的变化。玩家可以直接说出筛选条件，找出未获奖牌的精灵。收集玩法可先尝试一个“还差哪些”按钮，比较找到下一个目标的时间。",
+            "url": "https://games.sina.cn/esports/2026-12-28/edetail-inkfsswf0187359.d.html?his=0&pos=108&vt=4",
+            "publishedAt": "2026-12-28T09:02:00Z",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-28T09:02:00Z",
+            "actorIds": [
+              "tencent-games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "腾讯游戏助手从推荐阵容扩展到筛选精灵",
+                "url": "https://games.sina.cn/esports/2026-12-28/edetail-inkfsswf0187359.d.html?his=0&pos=108&vt=4",
+                "source": "新浪电竞（媒体）",
+                "publishedAt": "2026-12-28T09:02:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1228-4",
+            "title": "《星布谷地》钓鱼梗出现在盒马商品页",
+            "summary": "米哈游与盒马，上观新闻，东方财富转载（媒体），12月28日。玩家经常从大鱼影下钓到普通鱼黄脚立，衍生的谐音梗被写入商品推荐语。可试验连续抽到重复收藏品时增加趣味统计，再观察分享率。报道没有证明游戏内可以兑换实物。",
+            "url": "https://finance.eastmoney.com/a/202612283965459872.html",
+            "publishedAt": "2026-12-28T03:00:00Z",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-28T03:00:00Z",
+            "actorIds": [
+              "mihoyo"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《星布谷地》钓鱼梗出现在盒马商品页",
+                "url": "https://finance.eastmoney.com/a/202612283965459872.html",
+                "source": "上观新闻，东方财富转载（媒体）",
+                "publishedAt": "2026-12-28T03:00:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1228-5",
+            "title": "VRChat 在 Steam 的同时在线峰值接近九万",
+            "summary": "VRChat，PC Gamer（媒体），12月27日。媒体援引 SteamDB，报道前一天的峰值为 89979 人，仅覆盖 Steam。节日活动复盘可把首次登录与老友组队分开，观察节后还有多少队伍再次开局。",
             "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-            "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
+            "publishedAt": "2026-12-27T18:01:35.000Z",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-27T18:01:35.000Z",
             "actorIds": [
               "steam"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-27T18:01:35.000Z",
-            "discoveredAt": "2026-12-27T19:40:23.680Z",
-            "firstAt": "2026-12-27T18:01:35.000Z",
-            "heat": 0.704,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+                "title": "VRChat 在 Steam 的同时在线峰值接近九万",
                 "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-                "source": "PC Gamer",
+                "source": "PC Gamer（媒体）",
                 "publishedAt": "2026-12-27T18:01:35.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "a024292f4058d27bbc1c",
-            "title": "2027款九号N3系列发布首发4399元起预约开启 - www.itsdw.cn",
-            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fWndwcm8xN01aMTltWGMyOTBBT3J1VzFaOUVFOTJTeVZUVjZjOUE2cDllSU03RmlnZS1XQ1A1TmxxanFzdnNqNjVQR0k?oc=5",
-            "summary": "2027款九号N3系列发布首发4399元起预约开启 www.itsdw.cn",
-            "actorIds": [
-              "4399"
-            ],
+            "id": "gh1228-6",
+            "title": "《Nivalis Nights》如何让经营玩家记住常客",
+            "summary": "ION LANDS，PC Gamer 年度选评（媒体），12月27日。作者提到游戏里有 134 名配音角色，初见用鲜明特征让人记住，关系加深后再展现另一面。便利店原型可先做三名常客，在第三次到访时改变订单，测试玩家能否认出他们。",
+            "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
+            "publishedAt": "2026-12-27T18:00:00.000Z",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-27T18:00:00.000Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "小游戏",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-27T14:18:25.000Z",
-            "discoveredAt": "2026-12-27T19:40:26.109Z",
-            "firstAt": "2026-12-27T14:18:25.000Z",
-            "heat": 0.633,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "2027款九号N3系列发布首发4399元起预约开启 - www.itsdw.cn",
-                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fWndwcm8xN01aMTltWGMyOTBBT3J1VzFaOUVFOTJTeVZUVjZjOUE2cDllSU03RmlnZS1XQ1A1TmxxanFzdnNqNjVQR0k?oc=5",
-                "source": "www.itsdw.cn",
-                "publisherUrl": "https://www.itsdw.cn/",
-                "publishedAt": "2026-12-27T14:18:25.000Z",
+                "title": "《Nivalis Nights》如何让经营玩家记住常客",
+                "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
+                "source": "PC Gamer 年度选评（媒体）",
+                "publishedAt": "2026-12-27T18:00:00.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "ac1742f79b561bbe3d4f",
-            "title": "Need for Speed Underground 2 Unreal Engine 5 Fan Remake Releases Updated Demo 2 - TechEBlog -",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzl2TVpWRjhSQ09FczU2VDQxYi1rcWNER2xZVFlNenNLWXBidldzVFc2MVNLblpOLVdMem1FbWNZXzRpREthY0xwN01xQ2NYa1BYcVZXN1dzaHRnSEw1aHdUcnBKU01abXpGZC1tdlNQNGdOQ2dpT1lCVjNiS1hnX05XLURYZExCbUpxbk85TTJEMjNBMkZuV1RSOGpidXJ0VEVNMg?oc=5",
-            "summary": "Need for Speed Underground 2 Unreal Engine 5 Fan Remake Releases Updated Demo 2 TechEBlog -",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-27T06:01:35.000Z",
-            "discoveredAt": "2026-12-27T14:04:17.167Z",
-            "firstAt": "2026-12-27T06:01:35.000Z",
-            "heat": 0.498,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Need for Speed Underground 2 Unreal Engine 5 Fan Remake Releases Updated Demo 2 - TechEBlog -",
-                "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzl2TVpWRjhSQ09FczU2VDQxYi1rcWNER2xZVFlNenNLWXBidldzVFc2MVNLblpOLVdMem1FbWNZXzRpREthY0xwN01xQ2NYa1BYcVZXN1dzaHRnSEw1aHdUcnBKU01abXpGZC1tdlNQNGdOQ2dpT1lCVjNiS1hnX05XLURYZExCbUpxbk85TTJEMjNBMkZuV1RSOGpidXJ0VEVNMg?oc=5",
-                "source": "TechEBlog -",
-                "publisherUrl": "https://www.techeblog.com/",
-                "publishedAt": "2026-12-27T06:01:35.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
-        "briefs": [],
+        "briefs": [
+          {
+            "id": "gh1228-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "先看 Roadside Empire 和まちかどマート。两款经营游戏都在升榜。比较时用同一个目标，记录从第一笔收入到第一次扩建，玩家实际操作、等待和看广告各花了多久。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-28.html",
+            "publishedAt": "2026-12-28T14:08:56.694171+00:00",
+            "discoveredAt": "2026-12-28T14:08:56.694171+00:00",
+            "firstAt": "2026-12-28T08:49:10Z",
+            "actorIds": [
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-28.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-28T14:08:56.694171+00:00",
+                "evidenceType": "榜位对照和实测建议"
+              }
+            ]
+          }
+        ],
         "quiet": false
       },
       {

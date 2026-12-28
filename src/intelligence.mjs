@@ -15,11 +15,12 @@ export function parseFeed(xml,source,now=Date.now()){
  }).filter(x=>x.title&&x.url);
 }
 export function actorMatches(text,actor){
+ if(actor.id==='4399')text=text.replace(/4399\s*\u5143/g,' ');
  const unrelated={
-  adjust:/\badjust (?:flights?|their (?:defensive|travel)|the onscreen keyboard)\b|\b(?:must|should|need to|how to|can)\s+adjust\s+to\b/i,
+  adjust:/\badjust lineup\b|\badjust (?:flights?|their (?:defensive|travel)|the onscreen keyboard)\b|\b(?:must|should|need to|how to|can)\s+adjust\s+to\b/i,
   liftoff:/\b(?:ready for liftoff|rocket liftoff|space plan)\b/i,
-  voodoo:/\bpurple voodoo strain\b|\baudubon aquarium\b|\bafrican penguin\b|\bvoodoo\s+(?:caf[eé]|ranger|[34]\s+\d{4})\b/i,
-  supercell:/\bsupercell\s+(?:thunderstorms?|storms?|tornadoes?)\b/i
+  voodoo:/\bvoodoo v8\b|\bpurple voodoo strain\b|\baudubon aquarium\b|\bafrican penguin\b|\bvoodoo\s+(?:caf[eé]|ranger|[34]\s+\d{4})\b/i,
+  supercell:/\bef-?\d tornado\b|\bsupercell\s+(?:thunderstorms?|storms?|tornadoes?)\b/i
  };
  if(Object.hasOwn(unrelated,actor.id)&&unrelated[actor.id].test(text))return false;
  if(actor.id==='homa'&&(/\bhoma bay\b/i.test(text)&&!/\bhoma games\b/i.test(text)||!/homa games|games?|gaming|hyper.?casual|publish(?:er|ing)|游戏|发行商/i.test(text)))return false;if(actor.id==='supersonic'&&!/supersonic studios|games?|gaming|hyper.?casual|publish(?:er|ing)|游戏|发行商/i.test(text))return false;return actor.aliases.some(alias=>{const escaped=alias.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return new RegExp(/^[\x00-\x7f]+$/.test(alias)?'(?<![a-z0-9])'+escaped+'(?![a-z0-9])':escaped,'i').test(text)})}
