@@ -103100,292 +103100,299 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-29",
-        "publishedAt": "2026-12-29T01:00:00.000Z",
-        "generatedAt": "2026-12-29T01:03:23.374Z",
-        "windowStart": "2026-12-28T01:00:00.000Z",
-        "windowEnd": "2026-12-29T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-28T01:00:00Z",
+        "windowEnd": "2026-12-29T01:00:00Z",
+        "publishedAt": "2026-12-29T01:53:43.986036+00:00",
+        "generatedAt": "2026-12-29T01:53:43.986036+00:00",
+        "mode": "中文核查版，北京时间上午九点截止",
+        "dataCutoff": "2026-12-29T01:03:19.252Z",
         "entries": [
           {
-            "id": "ab13106886f361a9eb5f",
-            "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-            "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-            "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
-            "actorIds": [
-              "playstation"
-            ],
+            "id": "gh1229-0",
+            "title": "Netflix 在美国部分安卓用户中测试六款即点即玩小游戏",
+            "summary": "Netflix，DataEye，36氪刊载（媒体），12月28日。报道列出水排序、数字门等玩法。部分用户能在应用内直接开局，尚无全面上线时间。可把同一条素材分别接到可操作首关和玩法介绍页，比较首次操作率及第二关到达成本。",
+            "url": "https://eu.36kr.com/zh/p/4131237305230853",
+            "publishedAt": "2026-12-28T03:17:00Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-28T03:17:00Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-28T12:51:00.000Z",
-            "discoveredAt": "2026-12-28T14:01:49.032Z",
-            "firstAt": "2026-12-28T12:51:00.000Z",
-            "heat": 0.703,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-                "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-28T12:51:00.000Z",
+                "title": "Netflix 在美国部分安卓用户中测试六款即点即玩小游戏",
+                "url": "https://eu.36kr.com/zh/p/4131237305230853",
+                "source": "DataEye，36氪刊载（媒体）",
+                "publishedAt": "2026-12-28T03:17:00Z",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "dd654f89047c214cd5a9",
-            "title": "Sensor Tower reports mobile game downloads fell 18% by 2026 - Mobile Goddess",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aUpsVVZaSy0xaVpzaVFUdmRXZmpFLXpmYjhtZlF2ZFo2SzhObE9BdTZyZS1CUnVhZ3ZvNXZoYWZ2c290emhSUkU5QnRjcDZkUV90REdVX3dMWlpQb0dWakYyYnFWTURo?oc=5",
-            "summary": "Sensor Tower reports mobile game downloads fell 18% by 2026 Mobile Goddess",
-            "actorIds": [
-              "sensor-tower"
-            ],
+            "id": "gh1229-1",
+            "title": "TapTap Play 让玩家接手正在运行的游戏",
+            "summary": "心动，Enjoy 出海（媒体），12月28日。报道回顾 18 日公布的平台，截至 24 日发现页有 396 款游戏。游客点击即可接手，上下滑切换。做投放试玩时，可在第一个需要判断的位置交给玩家，对比直接从空白初始局开始的完成率。",
+            "url": "https://enjoyglobal.net/detail/news/2026122801",
+            "publishedAt": "2026-12-28T09:38:09Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-28T09:38:09Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-28T08:49:10.000Z",
-            "discoveredAt": "2026-12-28T14:01:57.594Z",
-            "firstAt": "2026-12-28T08:49:10.000Z",
-            "heat": 0.626,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Sensor Tower reports mobile game downloads fell 18% by 2026 - Mobile Goddess",
-                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aUpsVVZaSy0xaVpzaVFUdmRXZmpFLXpmYjhtZlF2ZFo2SzhObE9BdTZyZS1CUnVhZ3ZvNXZoYWZ2c290emhSUkU5QnRjcDZkUV90REdVX3dMWlpQb0dWakYyYnFWTURo?oc=5",
-                "source": "Mobile Goddess",
-                "publisherUrl": "https://www.mgoddess.com/",
-                "publishedAt": "2026-12-28T08:49:10.000Z",
+                "title": "TapTap Play 让玩家接手正在运行的游戏",
+                "url": "https://enjoyglobal.net/detail/news/2026122801",
+                "source": "Enjoy 出海（媒体）",
+                "publishedAt": "2026-12-28T09:38:09Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "3a2d41c515045d7c2137",
-            "title": "Sensor Tower tracks seasonal revenue spikes in mobile games - Inven Global",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUhfdm5JMXV5TGlDNF9LbHJhRUZwN2ZRbjZBTDBkT2xtM2N4Y256azA4ckRUcHRBc2FQc3VnVDFUa3o1YkRMME5mU2FoTm9LYWFnNGZlcGhEQU50XzVIWWNBTDZUTUZpUE5wd2VWc0hCbEN6R1ZLWHZSYmlQNGoySlVxbGJRdEpnYldxZm5PSnZGbXl2S3N6NkJZWlRSR24xd1ppeA?oc=5",
-            "summary": "Sensor Tower tracks seasonal revenue spikes in mobile games Inven Global",
-            "actorIds": [
-              "sensor-tower"
-            ],
+            "id": "gh1229-2",
+            "title": "《职业棒球之魂 A》倒计时奖励要求进入个人页",
+            "summary": "KONAMI，gamebiz（媒体），12月28日。日本时间 27 日至 1 月 2 日凌晨开展活动，登录后要进入个人页，奖励才发到限时礼物箱。游戏在日本 iOS 畅销榜从第 2 升至第 1。榜位变化原因未核实。可分开记录登录、进入个人页、发放和领取，检查玩家在哪一步误认为已到账。",
+            "url": "https://gamebiz.jp/news/437299",
+            "publishedAt": "2026-12-28T05:00:00Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-28T05:00:00Z",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-28T01:37:05.000Z",
-            "discoveredAt": "2026-12-28T06:09:23.786Z",
-            "firstAt": "2026-12-28T01:37:05.000Z",
-            "heat": 0.508,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "Sensor Tower tracks seasonal revenue spikes in mobile games - Inven Global",
-                "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUhfdm5JMXV5TGlDNF9LbHJhRUZwN2ZRbjZBTDBkT2xtM2N4Y256azA4ckRUcHRBc2FQc3VnVDFUa3o1YkRMME5mU2FoTm9LYWFnNGZlcGhEQU50XzVIWWNBTDZUTUZpUE5wd2VWc0hCbEN6R1ZLWHZSYmlQNGoySlVxbGJRdEpnYldxZm5PSnZGbXl2S3N6NkJZWlRSR24xd1ppeA?oc=5",
-                "source": "Inven Global",
-                "publisherUrl": "https://www.invenglobal.com/",
-                "publishedAt": "2026-12-28T01:37:05.000Z",
+                "title": "《职业棒球之魂 A》倒计时奖励要求进入个人页",
+                "url": "https://gamebiz.jp/news/437299",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-28T05:00:00Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "b5fb38668b6064e02ce1",
-            "title": "The Elder Scrolls: A Legacy of Innovation",
+            "id": "gh1229-3",
+            "title": "《妖怪手表 噗尼噗尼》公布元旦第二轮联动",
+            "summary": "LEVEL5 与 NHN PlayArt，gamebiz（媒体），12月29日。计划 2027 年 1 月 1 日开启，既有老角色的新年装扮，也有首次登场的角色。可分别给老用户展示熟悉角色的新外观、给新用户展示新增能力，比较回流后的首局完成率。",
+            "url": "https://gamebiz.jp/news/437334",
+            "publishedAt": "2026-12-29T00:16:00Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-29T00:16:00Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《妖怪手表 噗尼噗尼》公布元旦第二轮联动",
+                "url": "https://gamebiz.jp/news/437334",
+                "source": "gamebiz（媒体）",
+                "publishedAt": "2026-12-29T00:16:00Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1229-4",
+            "title": "《Sonic Rumble Party》联动用活动币连接对局与抽奖箱",
+            "summary": "SEGA 与 Rovio，Bleeding Cool（媒体），12月28日。报道介绍正在进行的联动，活动至 2027 年 1 月 7 日，可收集活动币开箱获取角色和外观等奖励。记录首次开箱所需局数，以及开出普通奖品后离下个目标还有多远。游戏道具不折为现金。",
+            "url": "https://bleedingcool.com/games/sonic-rumble-party-is-hosting-an-angry-birds-crossover/",
+            "publishedAt": "2026-12-29T00:18:45Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-29T00:18:45Z",
+            "actorIds": [
+              "rovio"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Sonic Rumble Party》联动用活动币连接对局与抽奖箱",
+                "url": "https://bleedingcool.com/games/sonic-rumble-party-is-hosting-an-angry-birds-crossover/",
+                "source": "Bleeding Cool（媒体）",
+                "publishedAt": "2026-12-29T00:18:45Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1229-5",
+            "title": "《桌游模拟器》团队说明 AI 在更新中的用途",
+            "summary": "Berserk Games，PC Gamer（媒体），12月28日。报道回顾团队上周声明。开发者确认使用 AI 辅助编程，并否认使用 AI 生成玩家可见的美术。可把宣传素材、美术源文件和程序工具分开留档，方便核对版本。",
+            "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+            "publishedAt": "2026-12-28T22:42:48.000Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-28T22:42:48.000Z",
+            "actorIds": [
+              "steam"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《桌游模拟器》团队说明 AI 在更新中的用途",
+                "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+                "source": "PC Gamer（媒体）",
+                "publishedAt": "2026-12-28T22:42:48.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1229-6",
+            "title": "《Creature Kitchen》用短篇烹饪串起探索",
+            "summary": "The Rat Zone，PC Gamer 年度选评（媒体），12月28日。作者称自己约三小时完成主流程，仍有额外收集目标。可试做三道连续订单，每道只增加一种新操作，记录玩家完成主目标后会不会主动留下来补收集。",
+            "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+            "publishedAt": "2026-12-28T17:29:20.000Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-28T17:29:20.000Z",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "《Creature Kitchen》用短篇烹饪串起探索",
+                "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+                "source": "PC Gamer 年度选评（媒体）",
+                "publishedAt": "2026-12-28T17:29:20.000Z",
+                "origin": "discovery",
+                "evidenceType": "已核对发布内容"
+              }
+            ]
+          },
+          {
+            "id": "gh1229-7",
+            "title": "《上古卷轴》回顾如何让玩家离开主路探索",
+            "summary": "Bethesda，Xbox Wire 杂志转载（官方），12月28日。Xbox 于 28 日刊登周年杂志旧文，探讨系列如何引导自主探索。可在经营游戏首次等待时开放一个短支线，比较玩家完成支线后回到主任务的比例。本文属于回顾。",
             "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
-            "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. A ship arriving at the docks at Seyda Neen. A cell in the Imperial Prison. “You’re finally awake.” If",
+            "publishedAt": "2026-12-28T17:00:00.000Z",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-28T17:00:00.000Z",
             "actorIds": [
               "xbox"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-28T17:00:00.000Z",
-            "discoveredAt": "2026-12-29T01:03:23.374Z",
-            "firstAt": "2026-12-28T17:00:00.000Z",
-            "heat": 0.792,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 44,
+            "ruleScore": 55,
             "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
             "evidence": [
               {
-                "title": "The Elder Scrolls: A Legacy of Innovation",
+                "title": "《上古卷轴》回顾如何让玩家离开主路探索",
                 "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
+                "source": "Xbox Wire 杂志转载（官方）",
                 "publishedAt": "2026-12-28T17:00:00.000Z",
                 "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
+                "evidenceType": "已核对发布内容"
               }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "ed16e07a7c7788a0d3cc",
-            "title": "How modern indie games are channeling the original PlayStation era",
-            "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
-            "summary": "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we’ve come a long way since the 1990s, but since then we’ve seen a resurgence of that era’s chunky aesthetic to craft some uni",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-28T16:00:00.000Z",
-            "discoveredAt": "2026-12-29T01:03:23.374Z",
-            "firstAt": "2026-12-28T16:00:00.000Z",
-            "heat": 0.77,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "How modern indie games are channeling the original PlayStation era",
-                "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-28T16:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "e6fafa93270793bc058c",
-            "title": "6 ways to stick to your 2027 resolutions with Search",
-            "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-            "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-            "actorIds": [
-              "google-ads"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-28T16:00:00.000Z",
-            "discoveredAt": "2026-12-29T01:03:23.374Z",
-            "firstAt": "2026-12-28T16:00:00.000Z",
-            "heat": 0.77,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "6 ways to stick to your 2027 resolutions with Search",
-                "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-                "source": "Google Ads 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-28T16:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "8d5252804b2ae524c226",
-            "title": "Judge Orders Review of 50 Apple Documents in Epic Games App Store Commission Dispute - The Mac Observer",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUlRWC0xWFZPNkE1MEhNQ2kzVnRhUHRWa1BXck5FZlNKZ2RCOGt6QWs0YzJqQ2VkTTlLTG9JMFlNY0U2ODhWdlNXTWVHN3FJbkxNbFlWV1lRMkJKQzJ3MmZoSlgtakxJa1dkalpoYlhtUjZXOVAyQVZ0dmJVTU5sVU41ZXQ4V2VGZDU0aDY1YjFiTmpQNGkxZzFwejlqeE42VEZuaUltOVg1YXdhNnNxYWExb1hnamxJM2c?oc=5",
-            "summary": "Judge Orders Review of 50 Apple Documents in Epic Games App Store Commission Dispute The Mac Observer",
-            "actorIds": [
-              "epicgames",
-              "apple-appstore"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-28T19:20:55.000Z",
-            "discoveredAt": "2026-12-29T01:03:23.374Z",
-            "firstAt": "2026-12-28T19:20:55.000Z",
-            "heat": 0.848,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Judge Orders Review of 50 Apple Documents in Epic Games App Store Commission Dispute - The Mac Observer",
-                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUlRWC0xWFZPNkE1MEhNQ2kzVnRhUHRWa1BXck5FZlNKZ2RCOGt6QWs0YzJqQ2VkTTlLTG9JMFlNY0U2ODhWdlNXTWVHN3FJbkxNbFlWV1lRMkJKQzJ3MmZoSlgtakxJa1dkalpoYlhtUjZXOVAyQVZ0dmJVTU5sVU41ZXQ4V2VGZDU0aDY1YjFiTmpQNGkxZzFwejlqeE42VEZuaUltOVg1YXdhNnNxYWExb1hnamxJM2c?oc=5",
-                "source": "The Mac Observer",
-                "publisherUrl": "https://www.macobserver.com/",
-                "publishedAt": "2026-12-28T19:20:55.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "bf2934fc1563c9050de0",
-            "title": "Epic Games Store Makes One of the Best Horror Games of the Century Free for 24 Hours - ComicBook.com",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGRDSTVhZEFDN0F6WC1XOER4Mi1TUG1iZXBRajJlSWJfTTJ2RlRQeDNRZ0NRYzVFdk9OWFVobTRPM2NHSUJjRV94Ynh6dHhXMU1IZE56YkMtTTF5d0dIaVc0QXpGZVd6SXU0VGJ5b0pVcW9mYnFjZGhRZ2JfYWt3M08zOEdDblpXUzRCaGtOVDBFWHJVNUE?oc=5",
-            "summary": "Epic Games Store Makes One of the Best Horror Games of the Century Free for 24 Hours ComicBook.com",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-28T16:11:37.000Z",
-            "discoveredAt": "2026-12-29T01:03:23.374Z",
-            "firstAt": "2026-12-28T16:11:37.000Z",
-            "heat": 0.774,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Epic Games Store Makes One of the Best Horror Games of the Century Free for 24 Hours - ComicBook.com",
-                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGRDSTVhZEFDN0F6WC1XOER4Mi1TUG1iZXBRajJlSWJfTTJ2RlRQeDNRZ0NRYzVFdk9OWFVobTRPM2NHSUJjRV94Ynh6dHhXMU1IZE56YkMtTTF5d0dIaVc0QXpGZVd6SXU0VGJ5b0pVcW9mYnFjZGhRZ2JfYWt3M08zOEdDblpXUzRCaGtOVDBFWHJVNUE?oc=5",
-                "source": "ComicBook.com",
-                "publisherUrl": "https://comicbook.com/",
-                "publishedAt": "2026-12-28T16:11:37.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
-        "briefs": [],
+        "briefs": [
+          {
+            "id": "gh1229-research",
+            "title": "五款竞品与十四张榜单",
+            "summary": "今天先看《斬撃豆腐》。角色缺口直接显示玩家刚才损失了什么。把这一点放进即点即玩的首局，值得验证玩家能否看懂失败并马上改进。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-29.html",
+            "publishedAt": "2026-12-29T01:53:43.986036+00:00",
+            "discoveredAt": "2026-12-29T01:53:43.986036+00:00",
+            "firstAt": "2026-12-28T03:17:00Z",
+            "actorIds": [
+              "googleplay",
+              "apple-appstore",
+              "wechat-games",
+              "douyin-games"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "原文已核，效果未实测",
+            "evidence": [
+              {
+                "title": "本期完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-29.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-29T01:53:43.986036+00:00",
+                "evidenceType": "榜位对照和实测建议"
+              }
+            ]
+          }
+        ],
         "quiet": false
       },
       {
