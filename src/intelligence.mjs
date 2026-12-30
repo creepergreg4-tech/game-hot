@@ -17,9 +17,9 @@ export function parseFeed(xml,source,now=Date.now()){
 export function actorMatches(text,actor){
  if(actor.id==='4399')text=text.replace(/4399\s*\u5143/g,' ');
  const unrelated={
-  adjust:/\badjust lineup\b|\badjust (?:flights?|their (?:defensive|travel)|the onscreen keyboard)\b|\b(?:must|should|need to|how to|can)\s+adjust\s+to\b/i,
+  adjust:/\badjust (?:holiday travel|christmas eve hours|to post christmas)\b|\badjust lineup\b|\badjust (?:flights?|their (?:defensive|travel)|the onscreen keyboard)\b|\b(?:must|should|need to|how to|can)\s+adjust\s+to\b/i,
   liftoff:/\b(?:ready for liftoff|rocket liftoff|space plan)\b/i,
-  voodoo:/\bvoodoo v8\b|\bpurple voodoo strain\b|\baudubon aquarium\b|\bafrican penguin\b|\bvoodoo\s+(?:caf[eé]|ranger|[34]\s+\d{4})\b/i,
+  voodoo:/\b3dfx voodoo\b|\bvoodoo v8\b|\bpurple voodoo strain\b|\baudubon aquarium\b|\bafrican penguin\b|\bvoodoo\s+(?:caf[eé]|ranger|[34]\s+\d{4})\b/i,
   supercell:/\bef-?\d tornado\b|\bsupercell\s+(?:thunderstorms?|storms?|tornadoes?)\b/i
  };
  if(Object.hasOwn(unrelated,actor.id)&&unrelated[actor.id].test(text))return false;

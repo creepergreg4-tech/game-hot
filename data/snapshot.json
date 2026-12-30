@@ -103105,284 +103105,266 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-30",
-        "publishedAt": "2026-12-30T01:00:00.000Z",
-        "generatedAt": "2026-12-30T01:32:39.316Z",
-        "windowStart": "2026-12-29T01:00:00.000Z",
-        "windowEnd": "2026-12-30T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-29T01:00:00Z",
+        "windowEnd": "2026-12-30T01:00:00Z",
+        "publishedAt": "2026-12-30T01:35:09.194852+00:00",
+        "generatedAt": "2026-12-30T01:35:09.194852+00:00",
+        "mode": "中文核查版，北京时间上午九点截止",
+        "dataCutoff": "2026-12-30T01:32:21.215Z",
         "entries": [
           {
-            "id": "1ec8c67a8736bca05f5b",
-            "title": "微信小游戏《跳一跳》上线9周年，每天依然有超150万玩家-yeeyi - yeeyi",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEazN4c2g2UENZemttYWE1dEV6d2RPTEg1ZXkyd2ROM0oxYVJ3SURMb2s4NENKdTJmamZHNVhoc3h3NVVVaGJlTENqWjdNOERDODFoMXln?oc=5",
-            "summary": "微信小游戏《跳一跳》上线9周年，每天依然有超150万玩家-yeeyi yeeyi",
-            "actorIds": [
-              "wechat-games"
-            ],
+            "id": "2026-12-300",
+            "title": "广东小程序游戏年营收达 522.09 亿元，同比增长 40.93%",
+            "summary": "21财经报道广东省游戏产业协会年度报告，12 月 29 日。报告称广东占全国小程序游戏收入的 72.5%。这一口径涵盖多种变现方式。做 IAA 选题时，应单独查看广告展示、看完比例和次日回访，不能拿整体营收增幅推算广告收益。",
+            "url": "https://m.21jingji.com/article/20261229/herald/339b2325ff691ddb5d04f7316e97507a.html",
+            "actorIds": [],
             "tags": [
-              "小游戏"
+              "行业"
             ],
-            "publishedAt": "2026-12-29T03:02:48.000Z",
-            "discoveredAt": "2026-12-29T22:42:04.857Z",
-            "firstAt": "2026-12-29T03:02:48.000Z",
-            "heat": 0.522,
+            "publishedAt": "2026-12-29T09:54:00Z",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
+            "firstAt": "2026-12-29T09:54:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 57,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "微信小游戏《跳一跳》上线9周年，每天依然有超150万玩家-yeeyi - yeeyi",
-                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEazN4c2g2UENZemttYWE1dEV6d2RPTEg1ZXkyd2ROM0oxYVJ3SURMb2s4NENKdTJmamZHNVhoc3h3NVVVaGJlTENqWjdNOERDODFoMXln?oc=5",
-                "source": "yeeyi",
-                "publisherUrl": "https://www.yeeyi.com/",
-                "publishedAt": "2026-12-29T03:02:48.000Z",
+                "title": "广东小程序游戏年营收达 522.09 亿元，同比增长 40.93%",
+                "url": "https://m.21jingji.com/article/20261229/herald/339b2325ff691ddb5d04f7316e97507a.html",
+                "source": "21财经报道广东省游戏产业协会年度报告",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-29T09:54:00Z",
+                "evidenceType": "原文已核"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "639002775f26efb6650f",
-            "title": "每天依然有超 150 万玩家！微信小游戏《跳一跳》上线 9 周年 - 17173",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zUTBfSkg1RWFmaDJJM29OeHBGSHVGbXVlUnJBMU14VkE3ZUdyQ0JrX0hxZlp5Wm4weUFndnpURW56OUc1M05mSnhxVG1MUTlaQlR3ZGtwUFV3S3BwMm5YVVF3Uk1Hdw?oc=5",
-            "summary": "每天依然有超 150 万玩家！微信小游戏《跳一跳》上线 9 周年 17173",
+            "id": "2026-12-301",
+            "title": "Scopely 复盘《MONOPOLY GO!》电影预告式广告",
+            "summary": "GamesBeat，12 月 29 日。12 月 3 日推出的 Rent Collector 广告据报道跨平台播放超过 6000 万次，其中 YouTube 约 5100 万次。两者有包含关系。建议用相同首关分别测试剧情冲突和直接操作两种开头，比较每名完成首关玩家的获客成本。",
+            "url": "https://gamesbeat.com/how-scopely-turned-a-fake-movie-trailer-into-a-viral-ad-for-monopoly-go/",
             "actorIds": [
-              "wechat-games"
+              "scopely"
             ],
             "tags": [
-              "小游戏"
+              "行业"
             ],
-            "publishedAt": "2026-12-29T02:45:41.000Z",
-            "discoveredAt": "2026-12-29T17:10:50.121Z",
-            "firstAt": "2026-12-29T02:45:41.000Z",
-            "heat": 0.518,
+            "publishedAt": "2026-12-29T13:01:08Z",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
+            "firstAt": "2026-12-29T13:01:08Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 57,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "每天依然有超 150 万玩家！微信小游戏《跳一跳》上线 9 周年 - 17173",
-                "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zUTBfSkg1RWFmaDJJM29OeHBGSHVGbXVlUnJBMU14VkE3ZUdyQ0JrX0hxZlp5Wm4weUFndnpURW56OUc1M05mSnhxVG1MUTlaQlR3ZGtwUFV3S3BwMm5YVVF3Uk1Hdw?oc=5",
-                "source": "17173",
-                "publisherUrl": "https://news.17173.com/",
-                "publishedAt": "2026-12-29T02:45:41.000Z",
+                "title": "Scopely 复盘《MONOPOLY GO!》电影预告式广告",
+                "url": "https://gamesbeat.com/how-scopely-turned-a-fake-movie-trailer-into-a-viral-ad-for-monopoly-go/",
+                "source": "GamesBeat",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-29T13:01:08Z",
+                "evidenceType": "原文已核"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "ff8b1b3339f112edba6d",
-            "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-            "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-            "summary": "I am altering the deal, pray I don't alter it any further.",
-            "actorIds": [
-              "playstation"
-            ],
+            "id": "2026-12-302",
+            "title": "《アワーノーツ》把前三次游玩设计成分段奖励",
+            "summary": "gamebiz 报道 Bushiroad 活动，12 月 29 日。28 日维护后加入任务，完成第一、第二场各得 5 张券，第三场得 SSR 保底券。新年另有全体累计积分任务。可以比较提前展示第三场奖励与逐场揭晓两版的三场完成率和第四场自愿开启率。",
+            "url": "https://gamebiz.jp/news/437342",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-29T18:56:30.000Z",
-            "discoveredAt": "2026-12-29T22:42:05.375Z",
-            "firstAt": "2026-12-29T18:56:30.000Z",
-            "heat": 0.826,
+            "publishedAt": "2026-12-29T02:35:00Z",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
+            "firstAt": "2026-12-29T02:35:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-                "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-29T18:56:30.000Z",
+                "title": "《アワーノーツ》把前三次游玩设计成分段奖励",
+                "url": "https://gamebiz.jp/news/437342",
+                "source": "gamebiz 报道 Bushiroad 活动",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "publishedAt": "2026-12-29T02:35:00Z",
+                "evidenceType": "原文已核"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "0e53a6ef439578e83177",
-            "title": "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29) - Pure Xbox",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUVh2UUNFWjFlOTFRWkxBb24yY1pacUptQUI2UFFXS2g2eVdtcUN0N2xNbjZOM2lEcjRaQ19tbWhwaUZPMFI2VDB0YlRQUFJHYmdvSlVNYzZ5SjlwQ3lfNE9UaFQ0S25JOVVZd0lTLW4wWEdjSFNjZ1ltNjRZRmhCVGlaVjE4VU81dEhialc2enFtbnlxTm5JOGFhcVJOMURjQmZ2WDQtOUhDRFRxRVFvdU5MMFYxdjNtWWpqMGZZa19sZS1MQzBBTTByaDl5bHQ3aHc?oc=5",
-            "summary": "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29) Pure Xbox",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-29T11:00:00.000Z",
-            "discoveredAt": "2026-12-30T01:32:39.316Z",
-            "firstAt": "2026-12-29T11:00:00.000Z",
-            "heat": 0.657,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29) - Pure Xbox",
-                "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUVh2UUNFWjFlOTFRWkxBb24yY1pacUptQUI2UFFXS2g2eVdtcUN0N2xNbjZOM2lEcjRaQ19tbWhwaUZPMFI2VDB0YlRQUFJHYmdvSlVNYzZ5SjlwQ3lfNE9UaFQ0S25JOVVZd0lTLW4wWEdjSFNjZ1ltNjRZRmhCVGlaVjE4VU81dEhialc2enFtbnlxTm5JOGFhcVJOMURjQmZ2WDQtOUhDRFRxRVFvdU5MMFYxdjNtWWpqMGZZa19sZS1MQzBBTTByaDl5bHQ3aHc?oc=5",
-                "source": "Pure Xbox",
-                "publisherUrl": "https://www.purexbox.com/",
-                "publishedAt": "2026-12-29T11:00:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "00ece397811d1598c281",
-            "title": "侦探推理主题大世界动作冒险RPG《白银之城》现已上线！#白银之城 ##游戏#4399游戏盒#白银之城的拉比林斯 - 搜狐网",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRUG9abFotY1hWWTlVczZKRFRLREpjZl9ORHRKUHdPR3RUSFhGSllKSmFGbllNTzVBT3FMTjJDSkFLMllBMURCVGJSVWhVS0g1b3M5R01PTG52d2xmRW52QWZ3UHZ5QUxEeDhJ?oc=5",
-            "summary": "侦探推理主题大世界动作冒险RPG《白银之城》现已上线！#白银之城 ##游戏#4399游戏盒#白银之城的拉比林斯 搜狐网",
-            "actorIds": [
-              "4399"
-            ],
-            "tags": [
-              "行业",
-              "小游戏",
-              "手游"
-            ],
-            "publishedAt": "2026-12-29T09:34:07.000Z",
-            "discoveredAt": "2026-12-29T17:10:56.761Z",
-            "firstAt": "2026-12-29T09:34:07.000Z",
-            "heat": 0.63,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "侦探推理主题大世界动作冒险RPG《白银之城》现已上线！#白银之城 ##游戏#4399游戏盒#白银之城的拉比林斯 - 搜狐网",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRUG9abFotY1hWWTlVczZKRFRLREpjZl9ORHRKUHdPR3RUSFhGSllKSmFGbllNTzVBT3FMTjJDSkFLMllBMURCVGJSVWhVS0g1b3M5R01PTG52d2xmRW52QWZ3UHZ5QUxEeDhJ?oc=5",
-                "source": "搜狐网",
-                "publisherUrl": "https://m.sohu.com/",
-                "publishedAt": "2026-12-29T09:34:07.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "7faf4ea99688b2ed9c58",
-            "title": "Introducing the Lunar New Year Special Edition Controller",
-            "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-            "summary": "The Breaker Series started with three. Now it’s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition. To celebrate Lunar New Year in red and gold, this controller pairs vibran",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-29T17:05:00.000Z",
-            "discoveredAt": "2026-12-29T17:10:56.761Z",
-            "firstAt": "2026-12-29T17:05:00.000Z",
-            "heat": 0.783,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Introducing the Lunar New Year Special Edition Controller",
-                "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-29T17:05:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "3beb1780f1019ee1755c",
-            "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
-            "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
-            "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Every studio is unique – from the people who make them up, to their histories in the industry, to the",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-29T16:00:00.000Z",
-            "discoveredAt": "2026-12-29T17:10:56.761Z",
-            "firstAt": "2026-12-29T16:00:00.000Z",
-            "heat": 0.759,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
-                "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-29T16:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "aca1f2d631d7fee210c2",
-            "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+            "id": "2026-12-303",
+            "title": "《Marbles on Stream》团队回应生成式美术争议",
+            "summary": "Eurogamer 报道 Pixel by Pixel Studios，12 月 29 日。工作室披露在季节美术、加载图与推广素材中使用生成式 AI，并由团队审核修改。制作广告时可以逐项对照素材和实机，记录哪些角色、奖励与操作确实可在首局看到。",
             "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-            "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
             "actorIds": [
               "steam"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
             "publishedAt": "2026-12-29T15:52:10.000Z",
-            "discoveredAt": "2026-12-29T17:10:50.629Z",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
             "firstAt": "2026-12-29T15:52:10.000Z",
-            "heat": 0.756,
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+                "title": "《Marbles on Stream》团队回应生成式美术争议",
                 "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-29T15:52:10.000Z",
+                "source": "Eurogamer 报道 Pixel by Pixel Studios",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "publishedAt": "2026-12-29T15:52:10.000Z",
+                "evidenceType": "原文已核"
               }
+            ]
+          },
+          {
+            "id": "2026-12-304",
+            "title": "Steam 年度发行量约 3.5 万款，编辑讨论筛选难题",
+            "summary": "PC Gamer 评论，引用 SteamDB，12 月 29 日。文章对比上年约 2.1 万款的发行量，讨论平台加强筛选的取舍。数字为截至写稿时的约数。做竞品库时建议把同一开发商的同玩法变体归组，再看有多少独立团队在跟进。",
+            "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+            "actorIds": [
+              "steam"
             ],
-            "verification": "媒体报道；事实待核查"
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-29T20:00:00.000Z",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
+            "firstAt": "2026-12-29T20:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "Steam 年度发行量约 3.5 万款，编辑讨论筛选难题",
+                "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+                "source": "PC Gamer 评论，引用 SteamDB",
+                "origin": "discovery",
+                "publishedAt": "2026-12-29T20:00:00.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-305",
+            "title": "科乐美制作人谈《寂静岭》后续开发计划",
+            "summary": "Eurogamer 转述冈本基发言，12 月 29 日。制作人表达继续推进多批作品的意向，并预告将分享重制版消息。具体档期未定。做题材验证时，可先看玩家是否愿意跨作品继续体验同一核心机制。",
+            "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-29T14:30:30.000Z",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
+            "firstAt": "2026-12-29T14:30:30.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "科乐美制作人谈《寂静岭》后续开发计划",
+                "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+                "source": "Eurogamer 转述冈本基发言",
+                "origin": "discovery",
+                "publishedAt": "2026-12-29T14:30:30.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-306",
+            "title": "Xbox 公布农历新年限定手柄",
+            "summary": "Xbox Wire 官方，12 月 29 日。官方展示了红金配色、金色方向键和带纹理握把。做节日主题时，可以仅更换装饰和奖励外观，保留高频按键的位置与辨识度，再测首次操作的误触率。",
+            "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+            "actorIds": [
+              "xbox"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-29T17:05:00.000Z",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
+            "firstAt": "2026-12-29T17:05:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "Xbox 公布农历新年限定手柄",
+                "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+                "source": "Xbox Wire 官方",
+                "origin": "official",
+                "publishedAt": "2026-12-29T17:05:00.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
           }
         ],
-        "briefs": [],
+        "briefs": [
+          {
+            "id": "2026-12-30-charts",
+            "title": "五款竞品与十四张榜单",
+            "summary": "美国榜值得并排看两组产品。Hole It 3D 的免费榜和畅销榜都在上升。三款麻将游戏也进入美国免费榜前列，其中现金比赛与普通配对玩法应分别看待。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-30.html",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-30T01:35:09.194852+00:00",
+            "discoveredAt": "2026-12-30T01:35:09.194852+00:00",
+            "firstAt": "2026-12-29T09:54:00Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "查看完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-30.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-30T01:35:09.194852+00:00",
+                "evidenceType": "榜单对照"
+              }
+            ]
+          }
+        ],
         "quiet": false
       },
       {
