@@ -103340,481 +103340,298 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2026-12-31",
-        "publishedAt": "2026-12-31T01:00:00.000Z",
-        "generatedAt": "2026-12-31T01:06:28.356Z",
-        "windowStart": "2026-12-30T01:00:00.000Z",
-        "windowEnd": "2026-12-31T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-30T01:00:00Z",
+        "windowEnd": "2026-12-31T01:00:00Z",
+        "publishedAt": "2026-12-31T01:08:25.565584+00:00",
+        "generatedAt": "2026-12-31T01:08:25.565584+00:00",
+        "mode": "中文核查版，北京时间上午九点截止",
+        "dataCutoff": "2026-12-31T00:59:39.119Z",
         "entries": [
           {
-            "id": "1719198979ffc0182429",
-            "title": "增长数据、AI买量、品类机会，巨量引擎2026游戏行业大会讲了什么？ - News.QQ.com",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fSnVFQ0VUbXNndmFub2IxR1RlTmRNNGdUMFpYVmx4TjI2VzBoQTlXa1o4UTFjOXZnWk9CZF9iOWdyLU9PWFdjNTZ4bEtaV0JWaVB4TGxB?oc=5",
-            "summary": "增长数据、AI买量、品类机会，巨量引擎2026游戏行业大会讲了什么？ News.QQ.com",
+            "id": "2026-12-310",
+            "title": "巨量引擎披露抖音小游戏 30 日投放目标进展",
+            "summary": "人人都是产品经理刊载大会复盘，12 月 30 日。据大会披露，抖音小游戏下半年已推出面向 30 日回收的投放产品，UBMax Pro 计划于 2027 年全面上线。报道谈及付费人群，纯广告产品的适用条件仍需在后台核对。先按同一批用户比较第 7 天与第 30 天的累计广告收入和获客成本，再决定是否加预算。",
+            "url": "https://www.woshipm.com/it/6520100.html",
             "actorIds": [
               "oceanengine"
             ],
             "tags": [
-              "行业",
-              "IAA",
-              "买量"
+              "行业"
             ],
-            "publishedAt": "2026-12-30T14:33:05.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T14:33:05.000Z",
-            "heat": 0.737,
+            "publishedAt": "2026-12-30T14:17:00Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T14:17:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 59,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "增长数据、AI买量、品类机会，巨量引擎2026游戏行业大会讲了什么？ - News.QQ.com",
-                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fSnVFQ0VUbXNndmFub2IxR1RlTmRNNGdUMFpYVmx4TjI2VzBoQTlXa1o4UTFjOXZnWk9CZF9iOWdyLU9PWFdjNTZ4bEtaV0JWaVB4TGxB?oc=5",
-                "source": "News.QQ.com",
-                "publisherUrl": "https://news.qq.com/",
-                "publishedAt": "2026-12-30T14:33:05.000Z",
+                "title": "巨量引擎披露抖音小游戏 30 日投放目标进展",
+                "url": "https://www.woshipm.com/it/6520100.html",
+                "source": "人人都是产品经理刊载大会复盘",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-30T14:17:00Z",
+                "evidenceType": "原文已核"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "886d51ab9eec72622b35",
-            "title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry - GameDev.net",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpieTBvVklaMm9feTdicDNOV2Z2SWw4WHJEVDVqUDVWOFBqQ2xlZ3J6cDdoVnM1T1pkUlBEMlViaEdmT1BJcENHRXlkRTNXQWdZSGhhVWNMbEFaaE9MM29rcko2Y2hzWlJUQVg3eENrQVRSWGd6eExtckJfd0RZRllEU2Q4b1ZRWVZkdWUtVU9raGptUUlr?oc=5",
-            "summary": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry GameDev.net",
-            "actorIds": [
-              "xsolla"
-            ],
+            "id": "2026-12-311",
+            "title": "《绯染天空》把最多 170 抽拆成登录和任务两部分",
+            "summary": "gamebiz 报道 WFS 与 Key，12 月 30 日。元旦活动预告中，抽签登录奖励最多 100 抽，宾果任务最多 70 抽。可把当日可领、做任务可得和活动上限分行展示，观察玩家能否准确复述首日收益。活动尚未开始，奖励属于游戏道具。",
+            "url": "https://gamebiz.jp/news/437329",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "技术工具"
+              "行业"
             ],
-            "publishedAt": "2026-12-30T19:32:57.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T19:32:57.000Z",
-            "heat": 0.852,
+            "publishedAt": "2026-12-30T12:00:00Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T12:00:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 45,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "Xsolla Is Preparing a New Report on Azerbaijan’s Game Industry - GameDev.net",
-                "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpieTBvVklaMm9feTdicDNOV2Z2SWw4WHJEVDVqUDVWOFBqQ2xlZ3J6cDdoVnM1T1pkUlBEMlViaEdmT1BJcENHRXlkRTNXQWdZSGhhVWNMbEFaaE9MM29rcko2Y2hzWlJUQVg3eENrQVRSWGd6eExtckJfd0RZRllEU2Q4b1ZRWVZkdWUtVU9raGptUUlr?oc=5",
-                "source": "GameDev.net",
-                "publisherUrl": "https://gamedev.net/",
-                "publishedAt": "2026-12-30T19:32:57.000Z",
+                "title": "《绯染天空》把最多 170 抽拆成登录和任务两部分",
+                "url": "https://gamebiz.jp/news/437329",
+                "source": "gamebiz 报道 WFS 与 Key",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-30T12:00:00Z",
+                "evidenceType": "原文已核"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "543303704f492b91cd39",
-            "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-            "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-            "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-30T16:14:20.000Z",
-            "discoveredAt": "2026-12-30T23:17:46.821Z",
-            "firstAt": "2026-12-30T16:14:20.000Z",
-            "heat": 0.774,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-                "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-30T16:14:20.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "007a3b6e75a1f57ea7d3",
-            "title": "Kirill and Roman Gurskiy of GEM Capital on 2026: “HOMM: Olden Era and REPLACED became two of the biggest games of the year, ILL entered the top 10 most anticipated, and AppMagic was acquired by Sensor Tower” - Game World Observer",
-            "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWmZKNVpHU28zVHR3OXAyX01kcXVXcllfUHc3VjFTbS1aVUFfM01oWlg5bWx1YVd3LWhkYWV2eV9FM2lHcXlZS0hxMFQxaTB3eDlQajA5STdmQjc2NC1VczlZLWQ3dmEtcXdBemt6aURYeWNLdTUwT1M4eDhUY2RSTm1sdjhTUW93SGV6QUNGcHJqWVRfY09naWNOX2c5cFRVemhZVTFaNGdyZ2RQcnY5eTZWcDg2R3A0X0RCLWxVa3BQVGFZbVpmd2hDNFIxQlNOSHVpemFNdzBrUHNqd0N4SUVUN1VHd0JrNndRc3FSUklycTN4OFlMRHhaZXZpVVR1d0Y1TnNwVmo2QjgwM0VBbTk4MkhWTHAyWEthZDdyaVNxUlFlUWM0NDJKRzkzMWdVNHpXSUtJVi1hVGtwU2JFWUlFR2h6V2tUT0NNNw?oc=5",
-            "summary": "Kirill and Roman Gurskiy of GEM Capital on 2026: “HOMM: Olden Era and REPLACED became two of the biggest games of the year, ILL entered the top 10 most anticipated, and AppMagic was acquired by Sensor Tower” Game World Observer",
-            "actorIds": [
-              "sensor-tower",
-              "appmagic"
-            ],
-            "tags": [
-              "行业",
-              "手游"
-            ],
-            "publishedAt": "2026-12-30T10:27:11.000Z",
-            "discoveredAt": "2026-12-30T11:47:36.110Z",
-            "firstAt": "2026-12-30T10:27:11.000Z",
-            "heat": 0.655,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 45,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Kirill and Roman Gurskiy of GEM Capital on 2026: “HOMM: Olden Era and REPLACED became two of the biggest games of the year, ILL entered the top 10 most anticipated, and AppMagic was acquired by Sensor Tower” - Game World Observer",
-                "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWmZKNVpHU28zVHR3OXAyX01kcXVXcllfUHc3VjFTbS1aVUFfM01oWlg5bWx1YVd3LWhkYWV2eV9FM2lHcXlZS0hxMFQxaTB3eDlQajA5STdmQjc2NC1VczlZLWQ3dmEtcXdBemt6aURYeWNLdTUwT1M4eDhUY2RSTm1sdjhTUW93SGV6QUNGcHJqWVRfY09naWNOX2c5cFRVemhZVTFaNGdyZ2RQcnY5eTZWcDg2R3A0X0RCLWxVa3BQVGFZbVpmd2hDNFIxQlNOSHVpemFNdzBrUHNqd0N4SUVUN1VHd0JrNndRc3FSUklycTN4OFlMRHhaZXZpVVR1d0Y1TnNwVmo2QjgwM0VBbTk4MkhWTHAyWEthZDdyaVNxUlFlUWM0NDJKRzkzMWdVNHpXSUtJVi1hVGtwU2JFWUlFR2h6V2tUT0NNNw?oc=5",
-                "source": "Game World Observer",
-                "publisherUrl": "https://gameworldobserver.com/",
-                "publishedAt": "2026-12-30T10:27:11.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "d641cb42d91309e01919",
-            "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
-            "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
-            "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Developers, directors, testers, artists, writers – these are all gaming jobs we’re familiar with. But",
-            "actorIds": [
-              "xbox"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-30T17:00:00.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T17:00:00.000Z",
-            "heat": 0.791,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
-                "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
-                "source": "Xbox Wire 官方消息",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-30T17:00:00.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "6502eb7a6249d3ddce74",
-            "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
-            "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
-            "summary": "Battle supernatural warriors, cultivate spirits, and put up your paws, and adventure across a snow-ravaged land with the PlayStation Plus Monthly Games for January. Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, and Tails o",
-            "actorIds": [
-              "playstation"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-30T16:30:05.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T16:30:05.000Z",
-            "heat": 0.78,
-            "participants": 1,
-            "reportCount": 2,
-            "ruleScore": 44,
-            "officialCount": 1,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
-                "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
-                "source": "PlayStation 官方订阅",
-                "publisherUrl": null,
-                "publishedAt": "2026-12-30T16:30:05.000Z",
-                "origin": "official",
-                "evidenceType": "官方发布 · 效果与收益宣称仍需验证"
-              },
-              {
-                "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter - PlayStation.Blog",
-                "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVm9yUndpQnkwWHhPMkRmbXUxcDgyNG9MOU42aDZScG0wNUt5Unh6WnBCWWQ3eC1ycUViTVRrNFh5SHF0ZlZqdmxNODFPeXVPMENPdXJCcjhZVHg4NDlWbkgyZXJTV1oydnpfRWRHUUdrUHpCOU85bTd0NWw2bDV0RnNFN2ZmWDA1SU15Y2lVUDA3N1lDYzh0X25malBiekkzNm1xN09sSHh2YlM5QTdXQzNlSER2NkFVOFFtMXNSa21xX1dSSW0tV3lnbHIwQ0JUbU9TcVJRdkFQYXJZeXpkLXFSNmdhNEJXbmM4OGdOcG5rcXJPay0zYUhoVzZMTzh1WG1ST3YwR3B5QQ?oc=5",
-                "source": "PlayStation.Blog",
-                "publisherUrl": "https://blog.playstation.com/",
-                "publishedAt": "2026-12-30T16:30:05.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "有官方发布；宣传效果未独立验证"
-          },
-          {
-            "id": "078fd6d5496e70978e6f",
-            "title": "The definition of a PC is changing, and I don't mind",
-            "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-            "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year.",
-            "actorIds": [
-              "steam"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-30T16:19:01.000Z",
-            "discoveredAt": "2026-12-30T23:17:47.035Z",
-            "firstAt": "2026-12-30T16:19:01.000Z",
-            "heat": 0.776,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "The definition of a PC is changing, and I don't mind",
-                "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-                "source": "PC Gamer",
-                "publishedAt": "2026-12-30T16:19:01.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "4416b432f9c6dc11bb56",
-            "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-            "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-            "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more",
-            "actorIds": [
-              "steam"
-            ],
-            "tags": [
-              "行业",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-30T15:01:40.000Z",
-            "discoveredAt": "2026-12-30T23:17:46.821Z",
-            "firstAt": "2026-12-30T15:01:40.000Z",
-            "heat": 0.747,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-                "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-30T15:01:40.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "b72ac872b6ff33962a2b",
-            "title": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 - 搜狐网",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdzl4bExlOWF0eWYyUGV2SlE4YTVuUnZMem5rVXN6Y1lVVVBidkVkYkpUMUYtanl0ZkNBOXJaR2MtLU9WYnNLOURuNUxkU1plX3VJWVUtLVh2ZFhwV3NIS1FhSUpFUEJyVFpPRHNtWGpJTkZuLUY2dndwMXh5RENWbFdUUEo3OHAy?oc=5",
-            "summary": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 搜狐网",
-            "actorIds": [
-              "oceanengine"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-30T14:17:00.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T14:17:00.000Z",
-            "heat": 0.732,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 - 搜狐网",
-                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdzl4bExlOWF0eWYyUGV2SlE4YTVuUnZMem5rVXN6Y1lVVVBidkVkYkpUMUYtanl0ZkNBOXJaR2MtLU9WYnNLOURuNUxkU1plX3VJWVUtLVh2ZFhwV3NIS1FhSUpFUEJyVFpPRHNtWGpJTkZuLUY2dndwMXh5RENWbFdUUEo3OHAy?oc=5",
-                "source": "搜狐网",
-                "publisherUrl": "https://m.sohu.com/",
-                "publishedAt": "2026-12-30T14:17:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "7153ffeed6b0d5d15739",
-            "title": "米哈游推出AI创作平台HoYoArc丨游值洞察 - 21财经",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM2dPVkRmUzdHaU1OUm52ajE2cjFMSGNCSFE2Vm80Z2JLOTRlRnRjQmo3LTM4X1lUZ2t3VG5kMHNlWHdrVXpLenJRLUhHQ1Vhd093NmVuVC1vbTRDRzRseXE5bjVyTF9QUkdHWmpVRHNSM196SUZYTFFmNEF0TGdzQUF1d2EzRzJId2FraQ?oc=5",
-            "summary": "米哈游推出AI创作平台HoYoArc丨游值洞察 21财经",
+            "id": "2026-12-312",
+            "title": "米哈游 HoYoArc 提供从模板到精细分镜的三种创作方式",
+            "summary": "21财经，12 月 30 日。报道介绍一键成片、按地图点位选用实机片段以及导演模式。买量团队可用同一段真实关卡做三种开头，比较完成首关的单人成本和次日回访。",
+            "url": "https://m.21jingji.com/article/20261230/herald/a4c13d46d248032165d6ac5f0026d7fc.html",
             "actorIds": [
               "mihoyo"
             ],
             "tags": [
-              "行业",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-30T13:39:00.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T13:39:00.000Z",
-            "heat": 0.718,
+            "publishedAt": "2026-12-30T13:39:00Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T13:39:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "米哈游推出AI创作平台HoYoArc丨游值洞察 - 21财经",
-                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM2dPVkRmUzdHaU1OUm52ajE2cjFMSGNCSFE2Vm80Z2JLOTRlRnRjQmo3LTM4X1lUZ2t3VG5kMHNlWHdrVXpLenJRLUhHQ1Vhd093NmVuVC1vbTRDRzRseXE5bjVyTF9QUkdHWmpVRHNSM196SUZYTFFmNEF0TGdzQUF1d2EzRzJId2FraQ?oc=5",
+                "title": "米哈游 HoYoArc 提供从模板到精细分镜的三种创作方式",
+                "url": "https://m.21jingji.com/article/20261230/herald/a4c13d46d248032165d6ac5f0026d7fc.html",
                 "source": "21财经",
-                "publisherUrl": "https://m.21jingji.com/",
-                "publishedAt": "2026-12-30T13:39:00.000Z",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-30T13:39:00Z",
+                "evidenceType": "原文已核"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "6fe5da310caa49e68fa8",
-            "title": "The biggest games of 2027: Final Fantasy VII Revelation, Iron Man, Judas and more - Epic Games",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJS3lqVGdaOGVrMERGWjgxWmRZTnhNRFJiRncyZlF0eFB1b1FDZzJMUmg5SS1jemhpbTFFa1E4UDRETXV0c1Q3M3lrMmZQNHMwYjFmYTZSZFFUVWtvSGdzSlYzZzZQS1hQbU5TcXJFWllaeTFrS0M4Sg?oc=5",
-            "summary": "The biggest games of 2027: Final Fantasy VII Revelation, Iron Man, Judas and more Epic Games",
+            "id": "2026-12-313",
+            "title": "12 月国产与进口游戏合计 233 款获批",
+            "summary": "新京报据国家新闻出版署信息整理，12 月 30 日。其中国产 226 款、进口 7 款，包含《雨之城》《遗落灯塔》等。可按首次预约、首次测试、正式上线分别建档，避免把拿到版号的日期当成上线日期。",
+            "url": "https://www.bjnews.com.cn/detail/1798624844129565.html",
             "actorIds": [
-              "epicgames"
+              "mihoyo"
             ],
             "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-30T13:04:25.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T13:04:05.000Z",
-            "heat": 0.706,
-            "participants": 1,
-            "reportCount": 2,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "The biggest games of 2027: Final Fantasy VII Revelation, Iron Man, Judas and more - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJS3lqVGdaOGVrMERGWjgxWmRZTnhNRFJiRncyZlF0eFB1b1FDZzJMUmg5SS1jemhpbTFFa1E4UDRETXV0c1Q3M3lrMmZQNHMwYjFmYTZSZFFUVWtvSGdzSlYzZzZQS1hQbU5TcXJFWllaeTFrS0M4Sg?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-30T13:04:25.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "The biggest games of 2027: Final Fantasy VII Revelation, Iron Man, Judas and more - Epic Games",
-                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xWkR4cXNYalNQVURpRUxWc2tqa0xBOHpZczhfMFdoSUJFNjJobl9TVTFpTG9wRmRhNUxsOGEwY0N2RGE2d3JON2FETWVVQzdCdmtLcndJVy1paWJCeHB5VUFRUzVDN2R5TUZfZlVXYl9RcldjM0UzVQ?oc=5",
-                "source": "Epic Games",
-                "publisherUrl": "https://store.epicgames.com/",
-                "publishedAt": "2026-12-30T13:04:05.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "50bf841111a6ce0f9493",
-            "title": "Roblox, Liftoff Mobile lead 10 communication services stocks with highest RSI readings - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYnNoaF9Ld01KT21LLTdGWHlEWUFSUmduLWpiT1cyQmFMQUJwbjR6RVpnMDFjVnJXa2k2M0lVVGZzb19ieWNLY0FSckpjNVhnQi1KbUFLYWlCZnlFSGgwdUdRRi1hRnJ1a1pIOHdpZ0hna2h0TENSbm9XSFhZNk14UTR0VzRic1FhX29FVFpXZlBGdEJJclBGeGJ6QlNxN0pySWR2TWl5TnhOcXZYSmhWdXpwLTJBRWRmeDNvUFJZVjd5clVJeVNqUEVTMVcwU0VLVzNZcWJoanllSDVYVVpaRXlB?oc=5",
-            "summary": "Roblox, Liftoff Mobile lead 10 communication services stocks with highest RSI readings TradingView",
-            "actorIds": [
-              "liftoff",
-              "roblox"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量",
-              "技术工具",
-              "手游",
-              "PC主机"
-            ],
-            "publishedAt": "2026-12-30T12:40:36.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T12:40:36.000Z",
-            "heat": 0.698,
+            "publishedAt": "2026-12-30T12:24:00Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T12:24:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "Roblox, Liftoff Mobile lead 10 communication services stocks with highest RSI readings - TradingView",
-                "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYnNoaF9Ld01KT21LLTdGWHlEWUFSUmduLWpiT1cyQmFMQUJwbjR6RVpnMDFjVnJXa2k2M0lVVGZzb19ieWNLY0FSckpjNVhnQi1KbUFLYWlCZnlFSGgwdUdRRi1hRnJ1a1pIOHdpZ0hna2h0TENSbm9XSFhZNk14UTR0VzRic1FhX29FVFpXZlBGdEJJclBGeGJ6QlNxN0pySWR2TWl5TnhOcXZYSmhWdXpwLTJBRWRmeDNvUFJZVjd5clVJeVNqUEVTMVcwU0VLVzNZcWJoanllSDVYVVpaRXlB?oc=5",
-                "source": "TradingView",
-                "publisherUrl": "https://www.tradingview.com/",
-                "publishedAt": "2026-12-30T12:40:36.000Z",
+                "title": "12 月国产与进口游戏合计 233 款获批",
+                "url": "https://www.bjnews.com.cn/detail/1798624844129565.html",
+                "source": "新京报据国家新闻出版署信息整理",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-30T12:24:00Z",
+                "evidenceType": "原文已核"
               }
+            ]
+          },
+          {
+            "id": "2026-12-314",
+            "title": "Steam 年榜把最常玩和最畅销分开统计",
+            "summary": "Eurogamer 报道 Valve 年榜，12 月 30 日。最常玩白金档 12 款中只有两款标注为 2026 年发行。档内随机排列。做竞品对照时，可分开看参与规模与收入，优先查同时进入两类榜单的产品。",
+            "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+            "actorIds": [
+              "steam"
             ],
-            "verification": "媒体报道；事实待核查"
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-30T15:01:40.000Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T15:01:40.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "Steam 年榜把最常玩和最畅销分开统计",
+                "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+                "source": "Eurogamer 报道 Valve 年榜",
+                "origin": "discovery",
+                "publishedAt": "2026-12-30T15:01:40.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-315",
+            "title": "PlayStation Plus 公布一月四款会免游戏",
+            "summary": "PlayStation Blog 官方，12 月 30 日。官方公布 1 月 5 日至 2 月 1 日的阵容，包括《猛兽派对》等。订阅型奖励页可同时展示领取期限、使用条件与已领取状态，减少玩家把入库误当成永久拥有。",
+            "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+            "actorIds": [
+              "playstation"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-30T16:30:05.000Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T16:30:05.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "PlayStation Plus 公布一月四款会免游戏",
+                "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+                "source": "PlayStation Blog 官方",
+                "origin": "official",
+                "publishedAt": "2026-12-30T16:30:05.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-316",
+            "title": "《战锤 40000：黑暗异端》延期四周",
+            "summary": "Eurogamer 报道 Owlcat，12 月 30 日。团队将计划发售日从 2027 年 1 月 28 日调整至 2 月 25 日。延期通知也涉及预购节点。小游戏活动改期时，建议一并核对倒计时、商店入口和待领奖励。",
+            "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-30T17:12:50.000Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T17:12:50.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "《战锤 40000：黑暗异端》延期四周",
+                "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+                "source": "Eurogamer 报道 Owlcat",
+                "origin": "discovery",
+                "publishedAt": "2026-12-30T17:12:50.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2026-12-317",
+            "title": "暴雪世界观团队如何追踪长期内容",
+            "summary": "Xbox Wire 官方杂志转载，12 月 30 日。访谈回顾 Sean Copeland 从测试岗位转向维护世界观的经历。可把同样方法用于奖励活动，记录任务名称、旧版本条件、变动时间和玩家看到的文案，方便核对历史争议。",
+            "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+            "actorIds": [
+              "xbox"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-30T17:00:00.000Z",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T17:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "暴雪世界观团队如何追踪长期内容",
+                "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+                "source": "Xbox Wire 官方杂志转载",
+                "origin": "official",
+                "publishedAt": "2026-12-30T17:00:00.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
           }
         ],
         "briefs": [
           {
-            "id": "90d28ddabb1d38794eb9",
-            "title": "Pulsar’s P1 Supercaliber gaming mouse uses two sensors to adjust tracking position - Gizmo Times",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVpkQWlRdU9PUGRfVWY2ZTVGNWdaX2laTi1PNzZzNVFIU25kZ3Mta0ZVUDRJOGtHUGplN01aUDNJekY1Q3F0b2dYTE5Qb1duTE1VSHpMeUw2ME16RWRyNXR2M20zUjE3MExaSFBidXl1eFJVWTFDVnZqWmFiTVdlR0MwV1BndW9wcE1FRXJiRWdFZ3BWclN1dVdn?oc=5",
-            "summary": "Pulsar’s P1 Supercaliber gaming mouse uses two sensors to adjust tracking position Gizmo Times",
-            "actorIds": [
-              "adjust"
-            ],
+            "id": "2026-12-31-charts",
+            "title": "五款竞品与十四张榜单",
+            "summary": "今天先看 Goods 3D Sorting。日本 Google Play 免费榜从第 42 升至第 23。第一轮试玩要分清两件事，玩家究竟是找不到目标，还是找到了却没有空位。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-31.html",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "买量"
+              "行业"
             ],
-            "publishedAt": "2026-12-30T06:08:24.000Z",
-            "discoveredAt": "2026-12-30T11:47:36.110Z",
-            "firstAt": "2026-12-30T06:08:24.000Z",
-            "heat": 0.578,
+            "publishedAt": "2026-12-31T01:08:25.565584+00:00",
+            "discoveredAt": "2026-12-31T01:08:25.565584+00:00",
+            "firstAt": "2026-12-30T14:17:00Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
             "evidence": [
               {
-                "title": "Pulsar’s P1 Supercaliber gaming mouse uses two sensors to adjust tracking position - Gizmo Times",
-                "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVpkQWlRdU9PUGRfVWY2ZTVGNWdaX2laTi1PNzZzNVFIU25kZ3Mta0ZVUDRJOGtHUGplN01aUDNJekY1Q3F0b2dYTE5Qb1duTE1VSHpMeUw2ME16RWRyNXR2M20zUjE3MExaSFBidXl1eFJVWTFDVnZqWmFiTVdlR0MwV1BndW9wcE1FRXJiRWdFZ3BWclN1dVdn?oc=5",
-                "source": "Gizmo Times",
-                "publisherUrl": "https://www.gizmotimes.com/",
-                "publishedAt": "2026-12-30T06:08:24.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "title": "查看完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2026-12-31.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2026-12-31T01:08:25.565584+00:00",
+                "evidenceType": "榜单对照"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           }
         ],
         "quiet": false
