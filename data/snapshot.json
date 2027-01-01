@@ -103272,285 +103272,264 @@
     ],
     "digests": [
       {
+        "editorialVerified": true,
         "date": "2027-01-01",
-        "publishedAt": "2027-01-01T01:00:00.000Z",
-        "generatedAt": "2027-01-01T01:06:27.423Z",
-        "windowStart": "2026-12-31T01:00:00.000Z",
-        "windowEnd": "2027-01-01T01:00:00.000Z",
-        "mode": "规则编排 · 保留原标题与原文摘要",
+        "windowStart": "2026-12-31T01:00:00Z",
+        "windowEnd": "2027-01-01T01:00:00Z",
+        "publishedAt": "2027-01-01T01:09:23.826191+00:00",
+        "generatedAt": "2027-01-01T01:09:23.826191+00:00",
+        "mode": "中文核查版，北京时间上午九点截止",
+        "dataCutoff": "2027-01-01T01:06:23.449Z",
         "entries": [
           {
-            "id": "b72ac872b6ff33962a2b",
-            "title": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 - 证券之星",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DVWtHWWdTVm5GQzJzdUp1RkdHR3ctR2p5VGtwNUx4eUpYUzE2X0h2cE1KSUhwR01EUFM0b1NZZmVaaWZwMnM0V0lBWGJYb1VSTDBtNE5hYWJ3MVNINV9Ddi1CTUk?oc=5",
-            "summary": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 证券之星",
+            "id": "2027-01-010",
+            "title": "《疯狂水世界》把买量漫剧接进游戏，追剧可领海水过滤器",
+            "summary": "游戏陀螺刊载益世界分享，2026 年 12 月 31 日。团队介绍，热门漫剧进入游戏后，玩家可以继续看并领取相关材料。没有披露可独立核对的留存增幅。建议同一条素材分两组，一组领通用金币，另一组领过滤器并立刻完成净水任务。对照领奖后两分钟内的任务完成率与次日回访率。",
+            "url": "https://www.youxituoluo.com/535198.html",
             "actorIds": [
-              "oceanengine"
+              "douyin-games"
             ],
             "tags": [
-              "行业",
-              "IAA",
-              "买量"
+              "行业"
             ],
-            "publishedAt": "2026-12-31T09:02:00.000Z",
-            "discoveredAt": "2026-12-30T23:17:53.137Z",
-            "firstAt": "2026-12-30T14:17:00.000Z",
-            "heat": 2.138,
-            "participants": 4,
-            "reportCount": 4,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 - 证券之星",
-                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DVWtHWWdTVm5GQzJzdUp1RkdHR3ctR2p5VGtwNUx4eUpYUzE2X0h2cE1KSUhwR01EUFM0b1NZZmVaaWZwMnM0V0lBWGJYb1VSTDBtNE5hYWJ3MVNINV9Ddi1CTUk?oc=5",
-                "source": "证券之星",
-                "publisherUrl": "https://finance.stockstar.com/",
-                "publishedAt": "2026-12-31T09:02:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 - 证券之星",
-                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyLWtwSDNuNkR4Wk9YUjVZaHgxNHpxWUstOXBYcWVBSEZTTFl6N2J6Ukg1OEVuYlNtd1pQeWstaWRRcHhfQjNNdVJFRE12cFg1aE1meWN6X1QzV3NzNDdTcA?oc=5",
-                "source": "证券之星",
-                "publisherUrl": "https://wap.stockstar.com/",
-                "publishedAt": "2026-12-31T09:02:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "从内容、玩法到AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 - TOM",
-                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5TDY0eTlKTlQ3UHNWYS1XQklwREFrQUFEc0s4ZTdZWmc5WGNRYU02dFE0ZUplQTFKTmxzYUN2alNQeWdrZXc4SFY0Q2VfclJIaldITUtB?oc=5",
-                "source": "TOM",
-                "publisherUrl": "https://news.tom.com/",
-                "publishedAt": "2026-12-31T02:07:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              },
-              {
-                "title": "从内容、玩法到 AI ，游戏行业的下一个生意增长锚点在哪？2026 OEGC 巨量引擎游戏大会给出新解法 - 搜狐网",
-                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdzl4bExlOWF0eWYyUGV2SlE4YTVuUnZMem5rVXN6Y1lVVVBidkVkYkpUMUYtanl0ZkNBOXJaR2MtLU9WYnNLOURuNUxkU1plX3VJWVUtLVh2ZFhwV3NIS1FhSUpFUEJyVFpPRHNtWGpJTkZuLUY2dndwMXh5RENWbFdUUEo3OHAy?oc=5",
-                "source": "搜狐网",
-                "publisherUrl": "https://m.sohu.com/",
-                "publishedAt": "2026-12-30T14:17:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "49d66447ed7a72fe4d98",
-            "title": "New Year’s Day: What’s open and closed as US stores adjust hours for federal holiday - Yahoo",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTk5pYmFpdVR2X1VLLU1kemYxbWE0YWg0VEwxR1R6S25yaFl2d2VIZ21LOFVrQzBSd2ZYLWhqRGhJRlZVYUxsYmc4U1FtOHNlMTEzUjF6Z0J0QjA5Y1Mwa1FWeGVkVzc1MXgzYmhRZTNkdGNHSlEtU0p4NV9HTzZwZURnVC1ySU5XRHc?oc=5",
-            "summary": "New Year’s Day: What’s open and closed as US stores adjust hours for federal holiday Yahoo",
-            "actorIds": [
-              "adjust"
-            ],
-            "tags": [
-              "行业",
-              "买量"
-            ],
-            "publishedAt": "2026-12-31T18:46:28.000Z",
-            "discoveredAt": "2027-01-01T01:06:27.423Z",
-            "firstAt": "2026-12-31T18:46:28.000Z",
-            "heat": 0.833,
+            "publishedAt": "2026-12-31T07:50:14Z",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T07:50:14Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "New Year’s Day: What’s open and closed as US stores adjust hours for federal holiday - Yahoo",
-                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTk5pYmFpdVR2X1VLLU1kemYxbWE0YWg0VEwxR1R6S25yaFl2d2VIZ21LOFVrQzBSd2ZYLWhqRGhJRlZVYUxsYmc4U1FtOHNlMTEzUjF6Z0J0QjA5Y1Mwa1FWeGVkVzc1MXgzYmhRZTNkdGNHSlEtU0p4NV9HTzZwZURnVC1ySU5XRHc?oc=5",
-                "source": "Yahoo",
-                "publisherUrl": "https://shopping.yahoo.com/",
-                "publishedAt": "2026-12-31T18:46:28.000Z",
+                "title": "《疯狂水世界》把买量漫剧接进游戏，追剧可领海水过滤器",
+                "url": "https://www.youxituoluo.com/535198.html",
+                "source": "游戏陀螺刊载益世界分享",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-31T07:50:14Z",
+                "evidenceType": "媒体原文"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "3905c49600f9864b0386",
-            "title": "PlayStation Plus Monthly Games lineup for January 2027 announced - Gematsu",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlRhalV0RnlxeG5sTy15LUZuSUV6Uk0wOGtlN2tJUERQcVdsNl9zSEJtVW5iX2lpa1EzOFhUbW1NVGtUZ1R2R3BUSHdSX2ZiZzVVVW1tWWd4RzlnRkNGaDY5QjZ4RjZJQk0zUmExYjVzek4wMVowM25CZDFYSjFMTGJhLUtqYk0tNnZ5YkFpZmE1T1cwZmhwT05WYno?oc=5",
-            "summary": "PlayStation Plus Monthly Games lineup for January 2027 announced Gematsu",
-            "actorIds": [
-              "playstation"
-            ],
+            "id": "2027-01-011",
+            "title": "《Butcher Hero》靠钩取与吞噬串起成长",
+            "summary": "游戏陀螺分析 Multicast Games，2026 年 12 月 31 日。报道引用 GamerScroll 估算，截至 12 月 29 日当月内购接近 1300 万美元。标题中的 1400 万美元为整月推算。建议记录新手第一次判断错目标的位置，对比显示可吞噬标记和让玩家先试一次的学习成本。",
+            "url": "https://www.youxituoluo.com/535196.html",
+            "actorIds": [],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-31T16:40:50.000Z",
-            "discoveredAt": "2026-12-31T07:54:36.927Z",
-            "firstAt": "2026-12-31T16:40:50.000Z",
-            "heat": 0.784,
+            "publishedAt": "2026-12-31T02:12:39Z",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T02:12:39Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "PlayStation Plus Monthly Games lineup for January 2027 announced - Gematsu",
-                "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlRhalV0RnlxeG5sTy15LUZuSUV6Uk0wOGtlN2tJUERQcVdsNl9zSEJtVW5iX2lpa1EzOFhUbW1NVGtUZ1R2R3BUSHdSX2ZiZzVVVW1tWWd4RzlnRkNGaDY5QjZ4RjZJQk0zUmExYjVzek4wMVowM25CZDFYSjFMTGJhLUtqYk0tNnZ5YkFpZmE1T1cwZmhwT05WYno?oc=5",
-                "source": "Gematsu",
-                "publisherUrl": "https://www.gematsu.com/",
-                "publishedAt": "2026-12-31T16:40:50.000Z",
+                "title": "《Butcher Hero》靠钩取与吞噬串起成长",
+                "url": "https://www.youxituoluo.com/535196.html",
+                "source": "游戏陀螺分析 Multicast Games",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-31T02:12:39Z",
+                "evidenceType": "媒体原文"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "66c1bd9c1b1cf6b6a73e",
-            "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
-            "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-            "summary": "Kingdom Come: Deliverance 2 director Daniel V&aacute;vra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more",
+            "id": "2027-01-012",
+            "title": "腾讯新年内部信谈长线游戏和 AI",
+            "summary": "游戏陀螺刊载腾讯内部信，2026 年 12 月 31 日。腾讯把核心技术与 AI 创新列为维持长青游戏活力的方向。信中没有给出单款游戏的提升幅度。适合选一条重复任务，对照有无助手时的完成时间和中途退出率。",
+            "url": "https://www.youxituoluo.com/535199.html",
             "actorIds": [
-              "epicgames"
+              "tencent-games"
             ],
             "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
+              "行业"
             ],
-            "publishedAt": "2026-12-31T14:13:40.000Z",
-            "discoveredAt": "2026-12-31T16:19:26.433Z",
-            "firstAt": "2026-12-31T14:13:40.000Z",
-            "heat": 0.73,
+            "publishedAt": "2026-12-31T07:49:30Z",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T07:49:30Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
-                "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-                "source": "Eurogamer",
-                "publishedAt": "2026-12-31T14:13:40.000Z",
+                "title": "腾讯新年内部信谈长线游戏和 AI",
+                "url": "https://www.youxituoluo.com/535199.html",
+                "source": "游戏陀螺刊载腾讯内部信",
                 "origin": "discovery",
-                "evidenceType": "媒体报道 · 尚未独立核实"
+                "publishedAt": "2026-12-31T07:49:30Z",
+                "evidenceType": "媒体原文"
               }
-            ],
-            "verification": "媒体报道；事实待核查"
+            ]
           },
           {
-            "id": "3665fec85e65af39e541",
-            "title": "Epic Games Boss Expects AI-Equipped Game Developers With 10x+ Productivity Boosts to Outcompete Both Old-School Studios (Who Have Only Months to Adapt) and ‘AI Slop’ - Wccftech",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHNWTXNUdFhkTEFNekxZS2I1RVFhX2g0U0tRTFZPWHVJc0lNQ0pvaDJLRTBENVJRM21CdDN6X3BZWFUwRXlHTEpEbVhYY1U2TWdvemljY0RqOXlpVlhidDJfcnlPUHdOcnBCMi1UQ2dRMEFlcjk1NkhIZEhqbllDM2thZ9IBiAFBVV95cUxPaFYzQ2lGMXFJb2thVlhzZUpoeUtLVXI5VjFkc1VMZXpPdEd1cWpGLXdrR3pvQlpNakFucXhhTG5hVmRNdDlQSThIeUdlM1lvZzFhMVhQcG1jWXdiWlZCYndoZzlqMGFOX3hzRlk5YlpJYVpZRkpLeGx2bkJ1V1FhS0V3WEFkOXJm?oc=5",
-            "summary": "Epic Games Boss Expects AI-Equipped Game Developers With 10x+ Productivity Boosts to Outcompete Both Old-School Studios (Who Have Only Months to Adapt) and ‘AI Slop’ Wccftech",
-            "actorIds": [
-              "epicgames"
-            ],
-            "tags": [
-              "行业",
-              "PC主机",
-              "技术工具",
-              "手游"
-            ],
-            "publishedAt": "2026-12-31T13:30:00.000Z",
-            "discoveredAt": "2026-12-31T16:19:29.025Z",
-            "firstAt": "2026-12-31T13:30:00.000Z",
-            "heat": 0.715,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "Epic Games Boss Expects AI-Equipped Game Developers With 10x+ Productivity Boosts to Outcompete Both Old-School Studios (Who Have Only Months to Adapt) and ‘AI Slop’ - Wccftech",
-                "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHNWTXNUdFhkTEFNekxZS2I1RVFhX2g0U0tRTFZPWHVJc0lNQ0pvaDJLRTBENVJRM21CdDN6X3BZWFUwRXlHTEpEbVhYY1U2TWdvemljY0RqOXlpVlhidDJfcnlPUHdOcnBCMi1UQ2dRMEFlcjk1NkhIZEhqbllDM2thZ9IBiAFBVV95cUxPaFYzQ2lGMXFJb2thVlhzZUpoeUtLVXI5VjFkc1VMZXpPdEd1cWpGLXdrR3pvQlpNakFucXhhTG5hVmRNdDlQSThIeUdlM1lvZzFhMVhQcG1jWXdiWlZCYndoZzlqMGFOX3hzRlk5YlpJYVpZRkpLeGx2bkJ1V1FhS0V3WEFkOXJm?oc=5",
-                "source": "Wccftech",
-                "publisherUrl": "https://wccftech.com/",
-                "publishedAt": "2026-12-31T13:30:00.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "47b2c99dfa9cba511aba",
-            "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon - Digiday",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzh2bVhaRDlUV2Q2bTMzdE0xNmdVaTB0MEFHVjRVbnZzWmdZTlV2cEFRSDFmZkhhVmdLUEUwNTJHS18xM0s1Q3RUT2N1T2pVdEliS3Q2VXkyMnN2VzJ4RDgxek5wOU1nNHlrYmt5Ym92MVpHUElaMTY4eUt4Rm5tT1hpTXJiZUFEbjRNS0pNdXhVX3RqZ05ycENtOGhwcDAwV3JJYXNWcUtFVGJj?oc=5",
-            "summary": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon Digiday",
-            "actorIds": [
-              "applovin"
-            ],
-            "tags": [
-              "行业",
-              "IAA",
-              "买量"
-            ],
-            "publishedAt": "2026-12-31T05:04:28.000Z",
-            "discoveredAt": "2026-12-31T07:54:36.927Z",
-            "firstAt": "2026-12-31T05:04:28.000Z",
-            "heat": 0.561,
-            "participants": 1,
-            "reportCount": 1,
-            "ruleScore": 35,
-            "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
-            "evidence": [
-              {
-                "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon - Digiday",
-                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzh2bVhaRDlUV2Q2bTMzdE0xNmdVaTB0MEFHVjRVbnZzWmdZTlV2cEFRSDFmZkhhVmdLUEUwNTJHS18xM0s1Q3RUT2N1T2pVdEliS3Q2VXkyMnN2VzJ4RDgxek5wOU1nNHlrYmt5Ym92MVpHUElaMTY4eUt4Rm5tT1hpTXJiZUFEbjRNS0pNdXhVX3RqZ05ycENtOGhwcDAwV3JJYXNWcUtFVGJj?oc=5",
-                "source": "Digiday",
-                "publisherUrl": "https://digiday.com/",
-                "publishedAt": "2026-12-31T05:04:28.000Z",
-                "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
-              }
-            ],
-            "verification": "媒体报道；事实待核查"
-          },
-          {
-            "id": "7c695323abab102022b2",
-            "title": "Project Zomboid developers say no complaints about Steam commission, helped by server support - 게임메카",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc3hFcklMT2tobVAyd0p1Q1dhTVlTQjhXYlQ2dWtnS3lVM2k2X0ZaUzdrTkJpbXBSSHNhYXVZNVZnSHRoMHQ5U2l2VTAxN2dEalZzSDFUNTZ0QV9W?oc=5",
-            "summary": "Project Zomboid developers say no complaints about Steam commission, helped by server support 게임메카",
+            "id": "2027-01-013",
+            "title": "《Thick as Thieves》停止主动开发后公开源代码",
+            "summary": "Eurogamer 报道 OtherSide Entertainment，2026 年 12 月 31 日。团队保留 Steam 版本。媒体说明代码与素材使用不同许可，第三方组件另计。可用于研究潜行关卡如何传达视野边界，资料库应分别登记代码、素材与外部组件的来源。",
+            "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
             "actorIds": [
               "steam"
             ],
             "tags": [
-              "行业",
-              "PC主机"
+              "行业"
             ],
-            "publishedAt": "2026-12-31T01:47:21.000Z",
-            "discoveredAt": "2026-12-31T07:54:36.927Z",
-            "firstAt": "2026-12-31T01:47:21.000Z",
-            "heat": 0.51,
+            "publishedAt": "2026-12-31T14:57:00.000Z",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T14:57:00.000Z",
+            "heat": 0,
             "participants": 1,
             "reportCount": 1,
-            "ruleScore": 35,
+            "ruleScore": 55,
             "officialCount": 0,
-            "grouping": "标题相似规则候选，尚未人工确认事件一致性",
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
             "evidence": [
               {
-                "title": "Project Zomboid developers say no complaints about Steam commission, helped by server support - 게임메카",
-                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc3hFcklMT2tobVAyd0p1Q1dhTVlTQjhXYlQ2dWtnS3lVM2k2X0ZaUzdrTkJpbXBSSHNhYXVZNVZnSHRoMHQ5U2l2VTAxN2dEalZzSDFUNTZ0QV9W?oc=5",
-                "source": "게임메카",
-                "publisherUrl": "https://www.gamemeca.com/",
-                "publishedAt": "2026-12-31T01:47:21.000Z",
+                "title": "《Thick as Thieves》停止主动开发后公开源代码",
+                "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+                "source": "Eurogamer 报道 OtherSide Entertainment",
                 "origin": "discovery",
-                "evidenceType": "媒体发现 · 原文及事实待核查"
+                "publishedAt": "2026-12-31T14:57:00.000Z",
+                "evidenceType": "媒体原文"
               }
+            ]
+          },
+          {
+            "id": "2027-01-014",
+            "title": "Game UI Database 创办人质疑竞品批量复制截图",
+            "summary": "PC Gamer 报道 Edd Coates 发言，2026 年 12 月 31 日。创办人称界面截图被复制并改动，报道呈现的是其指控。积累竞品时建议记录原链接、界面用途和具体操作步骤，单独绘制自己的交互方案。",
+            "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+            "actorIds": [],
+            "tags": [
+              "行业"
             ],
-            "verification": "媒体报道；事实待核查"
+            "publishedAt": "2026-12-31T03:06:04.000Z",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T03:06:04.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "Game UI Database 创办人质疑竞品批量复制截图",
+                "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+                "source": "PC Gamer 报道 Edd Coates 发言",
+                "origin": "discovery",
+                "publishedAt": "2026-12-31T03:06:04.000Z",
+                "evidenceType": "媒体原文"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-015",
+            "title": "《GTA 6》两平台累计销量获第三方估算",
+            "summary": "Eurogamer 引述 Alinea Analytics，2026 年 12 月 31 日。分析机构估计自 11 月 19 日推出以来，PlayStation 与 Xbox 合计约售出 6540 万份。属于第三方估算。比较主机与免费手游时，应把付费售出份数和免费安装分栏。",
+            "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-31T17:24:40.000Z",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T17:24:40.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "《GTA 6》两平台累计销量获第三方估算",
+                "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+                "source": "Eurogamer 引述 Alinea Analytics",
+                "origin": "discovery",
+                "publishedAt": "2026-12-31T17:24:40.000Z",
+                "evidenceType": "媒体原文"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-016",
+            "title": "《Queen’s Domain》团队谈共享世界观的新品计划",
+            "summary": "PC Gamer 采访 Freshly Baked Games，2026 年 12 月 31 日。开发者希望在同一世界观里尝试不同类型作品，尚未公布下一款的发售时间。小团队可先保留角色与场景，只替换一条核心规则，比较老玩家重新学会操作的时间。",
+            "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2026-12-31T20:43:37.000Z",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T20:43:37.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "《Queen’s Domain》团队谈共享世界观的新品计划",
+                "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+                "source": "PC Gamer 采访 Freshly Baked Games",
+                "origin": "discovery",
+                "publishedAt": "2026-12-31T20:43:37.000Z",
+                "evidenceType": "媒体原文"
+              }
+            ]
           }
         ],
-        "briefs": [],
+        "briefs": [
+          {
+            "id": "2027-01-01-charts",
+            "title": "五款竞品与十四张榜单",
+            "summary": "今天先看《疯狂水世界》。它把广告里出现的物件变成游戏内可领的材料。最值得验证的是玩家领完之后，是否知道下一步该做什么。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2027-01-01.html",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T01:09:23.826191+00:00",
+            "discoveredAt": "2027-01-01T01:09:23.826191+00:00",
+            "firstAt": "2026-12-31T07:50:14Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对媒体原文",
+            "evidence": [
+              {
+                "title": "查看完整简报",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2027-01-01.html",
+                "source": "Game Hot",
+                "origin": "editorial",
+                "publishedAt": "2027-01-01T01:09:23.826191+00:00",
+                "evidenceType": "榜单对照"
+              }
+            ]
+          }
+        ],
         "quiet": false
       },
       {
