@@ -103004,6 +103004,295 @@
     "digests": [
       {
         "editorialVerified": true,
+        "date": "2027-01-02",
+        "windowStart": "2027-01-01T01:00:00Z",
+        "windowEnd": "2027-01-02T01:00:00Z",
+        "publishedAt": "2027-01-02T01:01:32.492734Z",
+        "generatedAt": "2027-01-02T01:01:32.492734Z",
+        "mode": "中文核查版，北京时间上午九点截止",
+        "dataCutoff": "2027-01-02T00:57:55.147Z",
+        "entries": [
+          {
+            "id": "2027-01-02-0",
+            "title": "Google Ads 受限广告缺少认证可能触发账户暂停",
+            "summary": "ContentGrip 媒体解读，Google News 线索。报道回顾了去年 12 月 30 日的政策更新，称 1 月分批执行。买量前先核对投放地区和广告类别，再查对应认证。不能据此认定所有游戏账户都要补证。",
+            "url": "https://www.contentgrip.com/google-ads-certification-account-pausing/",
+            "actorIds": [
+              "google-ads"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T08:24:26Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T08:24:26Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "Google Ads 受限广告缺少认证可能触发账户暂停",
+                "url": "https://www.contentgrip.com/google-ads-certification-account-pausing/",
+                "source": "ContentGrip 媒体解读，Google News 线索",
+                "origin": "discovery",
+                "publishedAt": "2027-01-01T08:24:26Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-02-1",
+            "title": "enish 用旧作账号为《五等分的新娘》新作引流",
+            "summary": "gamebiz 媒体报道，营销活动。原解谜游戏的 X 账号改作新作入口，关注并转发可参加礼卡抽奖。50 名中奖者，最高面额 1 万日元。评估活动要分开看抽奖参与、预约和首日进入游戏的人数。",
+            "url": "https://gamebiz.jp/news/437351",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T03:30:00Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T03:30:00Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "enish 用旧作账号为《五等分的新娘》新作引流",
+                "url": "https://gamebiz.jp/news/437351",
+                "source": "gamebiz 媒体报道，营销活动",
+                "origin": "discovery",
+                "publishedAt": "2027-01-01T03:30:00Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-02-2",
+            "title": "Cygames 提高《赛马娘》三星角色总概率，特定角色概率保持原值",
+            "summary": "gamebiz 媒体报道。新卡池的三星总概率为常规精选池的 1.5 倍，新登场角色的精选概率未同步提高。策划做奖励翻倍活动时，应在同一屏写清翻倍对象和例外。",
+            "url": "https://gamebiz.jp/news/437400",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T07:09:00Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T07:09:00Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "Cygames 提高《赛马娘》三星角色总概率，特定角色概率保持原值",
+                "url": "https://gamebiz.jp/news/437400",
+                "source": "gamebiz 媒体报道",
+                "origin": "discovery",
+                "publishedAt": "2027-01-01T07:09:00Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-02-3",
+            "title": "一月休闲新品里，整理类游戏依然扎堆",
+            "summary": "PC Gamer 媒体选品。编辑在新品清单中特别提到整理题材密集，也选入了结合布置和经营的 D&D Long Rest Tavern。建议对照测试收拾完就过关和收拾后开店两种结算，比较再开一局的比例。",
+            "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T15:00:00.000Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T15:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "一月休闲新品里，整理类游戏依然扎堆",
+                "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+                "source": "PC Gamer 媒体选品",
+                "origin": "discovery",
+                "publishedAt": "2027-01-01T15:00:00.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-02-4",
+            "title": "PlayStation 公布年初关注名单，《Stranger Than Heaven》列在 1 月 15 日",
+            "summary": "PlayStation Blog 官方 RSS。RGG Studio 以音乐制作人的招募经历串起五座城市和五个年代。可把新地图解锁改成组建下一场演出的具体目标，观察玩家能否复述下一步。",
+            "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+            "actorIds": [
+              "playstation"
+            ],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T16:00:00.000Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T16:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 1,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "PlayStation 公布年初关注名单，《Stranger Than Heaven》列在 1 月 15 日",
+                "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+                "source": "PlayStation Blog 官方 RSS",
+                "origin": "official",
+                "publishedAt": "2027-01-01T16:00:00.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-02-5",
+            "title": "Skyblivion 团队公布 3 月 20 日发布计划",
+            "summary": "PC Gamer 媒体报道。团队同时给出超过半小时的新画面。长期开发项目可以用同一任务的连续演示说明进展，让玩家看到实际可操作的部分。",
+            "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T17:50:25.000Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T17:50:25.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "Skyblivion 团队公布 3 月 20 日发布计划",
+                "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+                "source": "PC Gamer 媒体报道",
+                "origin": "discovery",
+                "publishedAt": "2027-01-01T17:50:25.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-02-6",
+            "title": "《EverQuest Legends》和《WoW Forever》为何吸引一名不爱 MMO 的玩家",
+            "summary": "PC Gamer 作者评论。作者认为省掉部分自动化便利后，玩家更愿意主动探索。休闲关卡可试着把自动指路改成卡住后主动点提示，观察自行解题率和退出率。单篇体验无法代表整体留存。",
+            "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T14:00:00.000Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T14:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "《EverQuest Legends》和《WoW Forever》为何吸引一名不爱 MMO 的玩家",
+                "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+                "source": "PC Gamer 作者评论",
+                "origin": "discovery",
+                "publishedAt": "2027-01-01T14:00:00.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          },
+          {
+            "id": "2027-01-02-7",
+            "title": "《GTA 6》位列 Eurogamer 年度读者票选第一",
+            "summary": "Eurogamer 媒体票选。部分读者提到双主角关系带来的投入感。剧情小游戏可测试让上一关选择影响下一关对话。票选结果只代表参与读者。",
+            "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-01T10:00:00.000Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-01T10:00:00.000Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "《GTA 6》位列 Eurogamer 年度读者票选第一",
+                "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+                "source": "Eurogamer 媒体票选",
+                "origin": "discovery",
+                "publishedAt": "2027-01-01T10:00:00.000Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          }
+        ],
+        "briefs": [
+          {
+            "id": "2027-01-02-8",
+            "title": "1 月 2 日竞品实测清单",
+            "summary": "Game Hot 榜单对照。美国 iOS 免费榜上，Guessly 从第 50 升到第 10。日本 Google Play 畅销榜上，LINE 迪士尼消消看从第 44 升到第 15。今天优先测积分游戏首次兑换要投入多少时间。",
+            "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2027-01-02.html",
+            "actorIds": [],
+            "tags": [
+              "行业"
+            ],
+            "publishedAt": "2027-01-02T00:57:55.147Z",
+            "discoveredAt": "2027-01-02T01:01:32.492734Z",
+            "firstAt": "2027-01-02T00:57:55.147Z",
+            "heat": 0,
+            "participants": 1,
+            "reportCount": 1,
+            "ruleScore": 55,
+            "officialCount": 0,
+            "grouping": "逐条核对",
+            "verification": "已核对原文",
+            "evidence": [
+              {
+                "title": "1 月 2 日竞品实测清单",
+                "url": "https://creepergreg4-tech.github.io/game-hot/data/reports/2027-01-02.html",
+                "source": "Game Hot 榜单对照",
+                "origin": "discovery",
+                "publishedAt": "2027-01-02T00:57:55.147Z",
+                "evidenceType": "原文已核"
+              }
+            ]
+          }
+        ],
+        "quiet": false
+      },
+      {
+        "editorialVerified": true,
         "date": "2027-01-01",
         "windowStart": "2026-12-31T01:00:00Z",
         "windowEnd": "2027-01-01T01:00:00Z",
